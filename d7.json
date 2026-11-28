@@ -1,0 +1,1015 @@
+[
+  {
+    "id":  "cat-d7-01",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Process Chronology",
+    "fluff":  "The regional hospital system recently completed a multi-campus administrative renovation and published its annual community health impact report ahead of quarterly board briefings.",
+    "clue":  "During a live ransomware outbreak across the hospital network, active lateral encryption is spreading from a compromised administrative jump server; the clinical IT director urges wiping and rebuilding it immediately to restore maintenance access, while Legal anticipates regulatory and law-enforcement inquiries.",
+    "question":  "Which incident-response action <span class='qual-highlight'>BEST</span> balances rapid harm reduction with forensic preservation?",
+    "plainStem":  "<span class='fluff-zone'>Fresh off a multi-campus administrative renovation and the release of its annual community health impact report, a regional hospital system is preparing for quarterly board briefings.</span> During a live ransomware outbreak across the hospital network, incident responders confirm active lateral encryption spreading from a compromised administrative jump server. The clinical IT director urges wiping and rebuilding the jump server immediately to restore maintenance access, while Legal anticipates regulatory and law-enforcement inquiries. Which incident-response action <span class='qual-highlight'>BEST</span> balances rapid harm reduction with forensic preservation?",
+    "legaleseStem":  "<span class='fluff-zone'>Shortly after publishing its annual community health report and concluding routine board-packet preparations, a regional healthcare organization faces an unscheduled crisis.</span> Active lateral ransomware encryption is propagating from a compromised administrative jump server across clinical subnets; operations leadership demands immediate wiping and reimaging to restore maintenance connectivity, whereas Corporate Legal anticipates formal regulatory and law-enforcement evidentiary inquiries. Which incident-response action is <span class='qual-highlight'>PRIMARY</span> prior to eradication and system reconstruction?",
+    "archaicStem":  "<span class='fluff-zone'>Having scarcely concluded its seasonal community report and routine hospital trustees' correspondence, the medical network confronts grave peril.</span> Active lateral ransomware encryption spreads swiftly from a compromised administrative jump server; the clinical IT director presses to wipe and rebuild the host forthwith for maintenance restoration, while Legal Counsel anticipates regulatory and criminal inquiries. Which response step must leadership <span class='qual-highlight'>NOT</span> bypass before eradication?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "BYPASS"
+                         ],
+                    "result":  "CONTAIN & PRESERVE FIRST"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Isolate affected hosts from the network while capturing volatile memory and preserving forensic artifacts.",
+              "isCorrect":  true,
+              "tag":  "Correct — Isolating affected hosts halts lateral encryption immediately while capturing volatile memory and preserving disk evidence before eradication."
+            },
+            {
+              "text":  "Wipe and reimage the jump server immediately to halt encryption and resume clinical maintenance.",
+              "isCorrect":  false,
+              "tag":  "Premature-Wipe Trap — Reimaging before containment and volatile capture destroys RAM and disk artifacts needed for root-cause analysis and legal inquiries."
+            },
+            {
+              "text":  "Leave the jump server connected temporarily to observe attacker tactics and gather threat attribution.",
+              "isCorrect":  false,
+              "tag":  "Delayed-Containment Trap — Letting an actively encrypting ransomware jump server stay connected expands clinical outage and patient-safety harm."
+            },
+            {
+              "text":  "Notify external media and affected patients immediately before confirming containment or breach scope.",
+              "isCorrect":  false,
+              "tag":  "Premature-Disclosure Trap — Issuing unverified public or patient notices before confirming containment and Legal scope creates legal liability."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Incident response follows strict chronology: containment stops ongoing damage while preserving volatile memory and disk evidence before eradication and recovery. Premature wiping destroys root-cause and legal evidence, whereas delayed containment widens operational harm."
+  },
+  {
+    "id":  "cat-d7-02",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1,
+                6
+              ],
+    "difficulty":  4,
+    "lengthTier":  "double",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The continuity team recently relocated to a newly remodeled downtown wing and reserved conference catering for visiting business-unit observers.",
+    "clue":  "A financial institution's annual DR exercise targets a real-time payment settlement platform with a two-hour Recovery Time Objective; executive leadership strictly prohibits any unplanned outage or live transaction disruption while requiring stronger technical validation than a conference-room walkthrough.",
+    "question":  "Which disaster recovery test type <span class='qual-highlight'>BEST</span> satisfies both technical-validation and zero-disruption constraints?",
+    "plainStem":  "Under a strict executive mandate prohibiting any unplanned outage or live transaction disruption, a financial institution must run its annual disaster recovery test for a real-time payment settlement platform carrying a two-hour Recovery Time Objective. <span class='fluff-zone'>The continuity team recently relocated to a remodeled downtown wing and arranged catering for visiting business-unit observers.</span> Leadership explicitly requires stronger technical proof of alternate-site processing than a verbal conference-room walkthrough can provide. Which disaster recovery test type <span class='qual-highlight'>BEST</span> satisfies both technical-validation and zero-disruption constraints?",
+    "legaleseStem":  "Bound by an executive prohibition against unplanned service interruption or live transaction degradation, a financial institution must execute annual disaster recovery testing for a real-time payment settlement platform governed by a two-hour Recovery Time Objective. <span class='fluff-zone'>Administrative staff recently updated departmental stationery and reserved adjacent observation suites for visiting branch directors.</span> Senior management mandates demonstrable technical validation of alternate-site workload processing exceeding a conference-room tabletop review. Which DR exercise type is <span class='qual-highlight'>MOST</span> appropriate under these dual constraints?",
+    "archaicStem":  "Subordinate to an executive decree forbidding any unplanned outage or disruption to live payment settlements, a banking institution prepares its annual recovery exercise for a core clearing platform bound to a two-hour Recovery Time Objective. <span class='fluff-zone'>Planners have newly furnished an observation gallery and printed commemorative exercise binders for senior guests.</span> Yet leadership deems mere conference-room discourse insufficient to prove alternate-site failover capability. Which DR exercise is <span class='qual-highlight'>LEAST</span> contrary to both technical assurance and uninterrupted production?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "CONTRARY TO"
+                         ],
+                    "result":  "MOST ALIGNED"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Execute a full-interruption test shutting down primary production servers during peak settlement hours.",
+              "isCorrect":  false,
+              "tag":  "Constraint Violation — Full-interruption testing shuts down live payment settlement servers, directly breaching leadership's zero-outage mandate."
+            },
+            {
+              "text":  "Conduct a parallel test running mirrored workloads at the alternate site alongside active production.",
+              "isCorrect":  true,
+              "tag":  "Correct — Parallel testing validates real alternate-site workloads and output parity concurrently while keeping primary production completely online."
+            },
+            {
+              "text":  "Perform a checklist review confirming backup tapes and contact rosters exist in binders.",
+              "isCorrect":  false,
+              "tag":  "Insufficient-Assurance Trap — Checklist reviews verify binder completeness only and fail to validate technical failover readiness."
+            },
+            {
+              "text":  "Run a tabletop discussion walking department heads verbally through a simulated regional outage.",
+              "isCorrect":  false,
+              "tag":  "Discussion-Only Trap — Tabletop exercises walk leadership verbally through scenarios without proving alternate-site technical processing works."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Disaster recovery tests progress from checklist and tabletop reviews through simulation, parallel, and full-interruption exercises. Parallel testing validates live alternate-site processing and output parity without disrupting primary production operations."
+  },
+  {
+    "id":  "cat-d7-03",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1,
+                8
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Process Chronology",
+    "fluff":  "The billing operations team had celebrated a 90-day incident-free streak with a catered Friday afternoon lunch just hours before the alert.",
+    "clue":  "At 02:00 on a Saturday, a critical zero-day vulnerability with active public exploitation affects an internet-facing customer billing appliance; standard Change Advisory Board meetings convene on Wednesdays, and an on-call engineer proposes pushing an untested hotfix directly to production without logging a ticket.",
+    "question":  "Which change-management governance action <span class='qual-highlight'>BEST</span> addresses this urgent security exposure?",
+    "plainStem":  "At 02:00 on a Saturday, a critical zero-day vulnerability with active public exploitation is disclosed for an internet-facing customer billing appliance. Standard Change Advisory Board meetings convene only on Wednesdays, and the on-call engineer proposes pushing an untested hotfix straight into production without logging a change ticket. <span class='fluff-zone'>Just hours earlier on Friday afternoon, the billing operations squad had celebrated a 90-day incident-free streak with a catered team lunch.</span> Which change-management governance action <span class='qual-highlight'>BEST</span> addresses this urgent security exposure?",
+    "legaleseStem":  "During an out-of-hours Saturday 02:00 threat advisory, active public exploitation is confirmed against a critical zero-day flaw in an internet-facing customer billing appliance. Routine Change Advisory Board sessions occur strictly on Wednesdays, prompting an on-call engineer to advocate deploying an unvalidated hotfix directly to production without formal ticketing. <span class='fluff-zone'>The infrastructure group had recently received an internal recognition plaque for maintaining ninety consecutive days of zero unplanned billing interruptions.</span> Which change-control workflow <span class='qual-highlight'>BEST</span> preserves remediation velocity alongside operational accountability?",
+    "archaicStem":  "At the second hour of Saturday morning, active public exploitation strikes a grave zero-day flaw in an internet-facing customer billing appliance. Ordinary Change Advisory Board assemblies sit only on Wednesdays, and an on-call engineer urges dispatching an untested hotfix straight into production bereft of ticket or audit record. <span class='fluff-zone'>Only the preceding afternoon had operations toasted ninety tranquil days without a single billing disturbance.</span> Which change-governance discipline must operations <span class='qual-highlight'>NOT</span> abandon?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "ABANDON"
+                         ],
+                    "result":  "MUST ENFORCE"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Wait until Wednesday's standard Change Advisory Board cycle to avoid introducing unauthorized configuration drift.",
+              "isCorrect":  false,
+              "tag":  "Unacceptable-Delay Trap — Waiting days for a routine weekly CAB on an actively exploited public zero-day leaves customer billing exposed."
+            },
+            {
+              "text":  "Push the patch directly to production undocumented and reconcile tickets during Monday morning review.",
+              "isCorrect":  false,
+              "tag":  "Governance-Bypass Trap — Pushing an untested, undocumented hotfix directly into production risks a self-inflicted billing outage with no rollback trail."
+            },
+            {
+              "text":  "Invoke the Emergency CAB process with rapid staging validation, rollback plan, and post-change audit.",
+              "isCorrect":  true,
+              "tag":  "Correct — Emergency CAB expedites critical security patches while preserving risk sign-off, minimal staging validation, rollback plans, and post-change audit."
+            },
+            {
+              "text":  "Disable external billing access indefinitely without executive approval until full regression testing finishes.",
+              "isCorrect":  false,
+              "tag":  "Authority-Overreach Trap — Unilaterally disabling revenue-critical billing indefinitely bypasses executive business risk decision-making."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Emergency change management accelerates approval for urgent security patches without discarding governance. Rapid risk sign-off, minimal staging validation, documented rollback procedures, and retrospective auditing preserve both stability and compliance."
+  },
+  {
+    "id":  "cat-d7-04",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                2,
+                3
+              ],
+    "difficulty":  4,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The logistics enterprise operates fourteen regional freight depots and recently completed a fleet livery rebranding campaign.",
+    "clue":  "Ransomware attackers compromised Domain Administrator credentials and erased all online network-attached backup vaults before encrypting production hosts; executive leadership demands a backup architecture redesign guaranteeing clean recovery copies even if enterprise Active Directory is completely compromised.",
+    "question":  "Which backup governance architecture <span class='qual-highlight'>MOST</span> reliably preserves recoverability against domain-admin takeover?",
+    "plainStem":  "Following a ransomware intrusion in which attackers compromised Domain Administrator credentials and wiped all online network-attached backup vaults before encrypting production hosts, a logistics enterprise <span class='fluff-zone'>— fresh off rebranding its freight fleet livery across fourteen regional depots — </span>must redesign its recovery architecture. Executive leadership requires guaranteed clean recovery copies even if enterprise Active Directory is completely taken over again. Which backup governance architecture <span class='qual-highlight'>MOST</span> reliably preserves recoverability against domain-admin takeover?",
+    "legaleseStem":  "After adversaries exploited compromised Domain Administrator credentials to purge all online network-attached backup repositories prior to encrypting production workloads, a logistics enterprise <span class='fluff-zone'>— spanning fourteen regional freight hubs that recently underwent corporate signage modernization — </span>commissions a comprehensive recovery redesign. Executive management mandates demonstrable recovery-point survivability even under total enterprise Active Directory compromise. Which backup architecture is <span class='qual-highlight'>PRIMARY</span> to fulfill this mandate?",
+    "archaicStem":  "Having witnessed ransomware adversaries seize Domain Administrator privileges and obliterate every online network-attached backup vault before encrypting production systems, a logistics enterprise <span class='fluff-zone'>— lately occupied with repainting its fourteen regional freight depots in updated corporate colors — </span>seeks a resilient recovery design. Leadership demands incorruptible recovery copies surviving total Active Directory subversion. Which recovery safeguard is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DISPENSABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Increase snapshot frequency on the existing Active Directory-joined SAN storage array to hourly intervals.",
+              "isCorrect":  false,
+              "tag":  "Same-Plane Trap — Hourly snapshots inside an Active Directory-joined SAN remain reachable and erasable by compromised Domain Administrators."
+            },
+            {
+              "text":  "Store uncompressed daily database exports on a hidden internal file share restricted to IT.",
+              "isCorrect":  false,
+              "tag":  "Obscurity Trap — Hidden internal network shares are trivially discovered and encrypted by privileged adversaries."
+            },
+            {
+              "text":  "Replicate encrypted backups continuously across two corporate data centers sharing identical admin accounts.",
+              "isCorrect":  false,
+              "tag":  "Shared-Credential Trap — Replicating backups to a second site sharing identical admin accounts lets attackers wipe both repositories."
+            },
+            {
+              "text":  "Maintain immutable, air-gapped backups using isolated non-domain credentials with periodic restore testing.",
+              "isCorrect":  true,
+              "tag":  "Correct — Write-once immutability, air-gapping, isolated non-domain credentials, and periodic restore testing ensure recovery survives full AD takeover."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Ransomware-resilient backups require write-once immutability, physical or logical air-gapping, and separate authentication planes independent of corporate directories. Routine restoration testing confirms recoverability before a crisis occurs."
+  },
+  {
+    "id":  "cat-d7-05",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1,
+                6
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Process Chronology",
+    "fluff":  "Product marketing wants to showcase a redesigned loyalty dashboard at next month's retail expo, and facilities staff are already clearing whiteboards and rented espresso machines from the temporary war room.",
+    "clue":  "After containment and full service restoration from a major credential-stuffing breach, executive leadership asks the incident commander to close the incident immediately, even though cross-team escalation delays, firewall telemetry blind spots, and outdated playbook contacts surfaced during response.",
+    "question":  "Which closing incident-response phase is <span class='qual-highlight'>MOST</span> critical before formally retiring the incident?",
+    "plainStem":  "Service restoration and containment are complete following a major credential-stuffing breach, and executive leadership asks the incident commander to close the incident file immediately so engineers can return to feature delivery. <span class='fluff-zone'>Product marketing is eager to unveil a refreshed loyalty dashboard at next month's retail expo.</span> During the response, however, teams uncovered cross-team escalation delays, firewall telemetry blind spots, and outdated playbook contacts. <span class='fluff-zone'>Facilities staff have already begun clearing whiteboards and removing rented espresso machines from the temporary war room.</span> Which closing incident-response phase is <span class='qual-highlight'>MOST</span> critical before formally retiring the incident?",
+    "legaleseStem":  "Full containment and operational service restoration have been verified following a material credential-stuffing breach, prompting executive leadership to request immediate formal closure so engineering resources return to roadmap deliverables. <span class='fluff-zone'>Commercial marketing leadership has scheduled a high-visibility loyalty interface demonstration for an upcoming industry convention.</span> Operational response logs nonetheless documented cross-team escalation bottlenecks, missing firewall telemetry visibility, and obsolete playbook contact rosters. <span class='fluff-zone'>Corporate facilities personnel are concurrently dismantling temporary conference-room seating arranged during the crisis.</span> Which closing incident-response lifecycle step must leadership <span class='qual-highlight'>NOT</span> omit?",
+    "archaicStem":  "Operational services stand fully restored after a severe credential-stuffing breach, and executive officers press the incident commander to seal the dossier forthwith so feature releases resume. <span class='fluff-zone'>Meanwhile, marketing stewards prepare promotional banners for a forthcoming commercial exhibition.</span> Yet the crisis exposed cross-team escalation lags, firewall telemetry blind spots, and superannuated playbook contacts. <span class='fluff-zone'>Building attendants already pack away temporary war-room furnishings and beverage urns.</span> Which final governance discipline is <span class='qual-highlight'>LEAST</span> expendable before closing the incident?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "EXPENDABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Conduct a blameless post-incident lessons-learned review to update playbooks, controls, and training gaps.",
+              "isCorrect":  true,
+              "tag":  "Correct — A blameless lessons-learned review turns escalation delays and telemetry gaps into updated playbooks, stronger controls, and better training."
+            },
+            {
+              "text":  "Archive all collected forensic disk images immediately and delete temporary incident chat channels.",
+              "isCorrect":  false,
+              "tag":  "Premature-Cleanup Trap — Deleting incident channels and archiving evidence before debriefing loses critical root-cause and workflow lessons."
+            },
+            {
+              "text":  "Issue formal disciplinary warnings to analysts who experienced escalation delays during initial triage.",
+              "isCorrect":  false,
+              "tag":  "Punitive-Culture Trap — Blaming analysts discourages rapid reporting and hides systemic escalation and outdated-contact flaws."
+            },
+            {
+              "text":  "Purchase additional perimeter monitoring appliances before reviewing why existing alerts were missed.",
+              "isCorrect":  false,
+              "tag":  "Tool-First Trap — Buying new perimeter hardware before reviewing why existing telemetry failed wastes budget on unaddressed root causes."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "The lessons-learned phase converts operational crisis findings into lasting maturity by updating playbooks, closing telemetry gaps, and refining escalation paths. Blameless reviews foster candid root-cause reporting rather than defensive concealment."
+  },
+  {
+    "id":  "cat-d7-06",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                2
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Process Chronology",
+    "fluff":  "The colocation cage features color-coded fiber patch panels installed during last year's multi-year real-estate lease renewal.",
+    "clue":  "Forensic responders arrive at a live, powered-on financial trading server suspected of hosting fileless in-memory malware and active outbound command-and-control sockets; Legal Counsel expects criminal prosecution and requires strict adherence to forensic order of volatility so ephemeral runtime artifacts are not lost.",
+    "question":  "Which evidence artifact should responders acquire <span class='qual-highlight'>FIRST</span> according to the order of volatility?",
+    "plainStem":  "Forensic responders arrive at a live, powered-on financial trading server suspected of hosting fileless in-memory malware and active outbound command-and-control sockets. <span class='fluff-zone'>The colocation cage features color-coded fiber patch panels installed during last year's real-estate lease renewal.</span> Legal Counsel anticipates criminal prosecution and mandates strict compliance with forensic evidence-collection order so ephemeral runtime artifacts are preserved intact. Which evidence artifact should responders acquire <span class='qual-highlight'>FIRST</span> according to the order of volatility?",
+    "legaleseStem":  "Digital forensics personnel have assumed physical custody of a live, powered-on financial trading server suspected of executing fileless in-memory malware and maintaining active outbound command-and-control sockets. <span class='fluff-zone'>The server cabinet resides in an upgraded colocation aisle outfitted with custom color-coded cabling following a prior lease extension.</span> Because Legal Counsel anticipates criminal referral, acquisition must strictly follow forensic volatility precedence to avoid destroying transient runtime evidence. Which data source must responders capture <span class='qual-highlight'>FIRST</span>?",
+    "archaicStem":  "Investigators confront a live, energized financial trading server suspected of harboring fileless in-memory malware alongside active outbound command-and-control sockets. <span class='fluff-zone'>Its steel rack stands inside a newly leased colocation aisle distinguished by tidy color-coded fiber harnesses.</span> Anticipating criminal prosecution, Legal Counsel insists upon rigid observance of volatility precedence lest fleeting runtime artifacts perish. Which evidentiary layer shall responders capture <span class='qual-highlight'>FIRST</span>?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "CAPTURE",
+                           "FIRST"
+                         ],
+                    "result":  "MOST VOLATILE FIRST"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Offline archival backup tapes stored inside the secondary regional vault facility.",
+              "isCorrect":  false,
+              "tag":  "Least-Volatile Trap — Offline archival tapes in a secondary vault are stable and non-volatile; capturing them first loses ephemeral live-host evidence."
+            },
+            {
+              "text":  "System memory (RAM), active network connections, and running process tables on the live host.",
+              "isCorrect":  true,
+              "tag":  "Correct — Order of volatility (RFC 3227) requires acquiring RAM, active network sockets, and running processes first before ephemeral state vanishes."
+            },
+            {
+              "text":  "Physical hard-drive bit-stream images captured after powering down the server chassis.",
+              "isCorrect":  false,
+              "tag":  "Power-Down Trap — Shutting down the live server before RAM capture permanently destroys fileless in-memory malware and active C2 socket evidence."
+            },
+            {
+              "text":  "Printed server-room visitor sign-in sheets and badge access logs from last month.",
+              "isCorrect":  false,
+              "tag":  "Physical-Logs Trap — Historical paper visitor sheets and badge logs will not vanish and should be collected after volatile digital state."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Forensic acquisition follows the order of volatility (RFC 3227), capturing the most ephemeral data first—CPU/cache, RAM, active network sockets, and running processes—before imaging persistent disks or reviewing archival backups."
+  },
+  {
+    "id":  "cat-d7-07",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                2,
+                1
+              ],
+    "difficulty":  4,
+    "lengthTier":  "double",
+    "trapType":  "Constraint Violation",
+    "fluff":  "Upon departure, the former employee also surrendered a suburban R&D annex parking transponder and a spare ergonomic keyboard to reception.",
+    "clue":  "An internal investigator seizes a departed employee's corporate laptop suspected of intellectual property theft and prepares to examine its solid-state storage for civil litigation; opposing counsel will challenge digital evidence if original drive metadata is altered or custody transfers lack unbroken documentation.",
+    "question":  "Which forensic handling procedure <span class='qual-highlight'>BEST</span> preserves evidentiary integrity and admissibility?",
+    "plainStem":  "To withstand civil litigation challenges, an internal investigator must examine the solid-state storage of a seized corporate laptop belonging to a departed employee suspected of intellectual property theft. Opposing counsel will move to exclude any digital evidence if original drive metadata is altered during examination or if custody transfers lack unbroken documentation. <span class='fluff-zone'>At departure, the employee had also surrendered a suburban R&D annex parking transponder and a spare ergonomic keyboard to reception.</span> Which forensic handling procedure <span class='qual-highlight'>BEST</span> preserves evidentiary integrity and admissibility?",
+    "legaleseStem":  "Preserving courtroom admissibility for impending civil intellectual-property litigation governs an internal investigator's examination of a departed employee's seized corporate laptop and solid-state drive. Opposing counsel will challenge evidentiary validity if original storage metadata suffers modification or if custody transfers lack continuous verifiable documentation. <span class='fluff-zone'>Human Resources separately cataloged the former employee's suburban annex parking pass and peripheral desk accessories during routine offboarding.</span> Which forensic acquisition and handling workflow is <span class='qual-highlight'>PRIMARY</span>?",
+    "archaicStem":  "Should opposing counsel contest seized solid-state media in civil intellectual-property proceedings, any alteration of original drive metadata or lapse in documented custody will taint the internal investigator's examination of a departed employee's corporate laptop. <span class='fluff-zone'>Reception clerks likewise boxed the former staffer's suburban annex parking transponder and ergonomic desktop accessories upon exit.</span> Which forensic safeguard must investigators <span class='qual-highlight'>NOT</span> omit?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "OMIT"
+                         ],
+                    "result":  "MANDATORY FORENSIC WORKFLOW"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Boot the seized laptop normally to copy suspect folders onto an investigator's USB drive.",
+              "isCorrect":  false,
+              "tag":  "Evidence-Taint Trap — Booting the seized laptop modifies timestamps, swap space, and system logs, undermining courtroom admissibility."
+            },
+            {
+              "text":  "Run an enterprise antivirus scan across the original drive to remove any hidden malware first.",
+              "isCorrect":  false,
+              "tag":  "Modification Trap — Running antivirus on the original drive alters files and metadata before a forensic baseline is preserved."
+            },
+            {
+              "text":  "Create a bit-stream image via hardware write-blocker, verify cryptographic hashes, and log custody.",
+              "isCorrect":  true,
+              "tag":  "Correct — Hardware write-blocked bit-stream imaging, SHA-256 hash verification, analysis on copies, and chain-of-custody logs preserve legal admissibility."
+            },
+            {
+              "text":  "Email compressed copies of suspicious files directly to Legal before securing the physical laptop.",
+              "isCorrect":  false,
+              "tag":  "Chain-of-Custody Trap — Ad-hoc zipping and emailing files breaks forensic provenance and omits slack-space/metadata context."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Forensic integrity requires capturing a bit-stream image through a hardware write-blocker, validating cryptographic hashes (SHA-256) against the original media, performing all analysis on working copies, and maintaining an unbroken chain of custody."
+  },
+  {
+    "id":  "cat-d7-08",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The headquarters atrium had recently unveiled a modernized glass cafeteria and was featured in an annual investor brochure earlier that week.",
+    "clue":  "A sudden severe earthquake damages a primary corporate headquarters housing 400 on-site staff and the main regional server room; automated monitoring shows critical revenue applications going offline at the exact moment building smoke alarms and structural evacuation sirens activate.",
+    "question":  "Which disaster-recovery action takes <span class='qual-highlight'>HIGHEST</span> immediate priority during the initial response?",
+    "plainStem":  "A sudden severe earthquake damages a primary corporate headquarters building <span class='fluff-zone'>(whose atrium had just unveiled a modernized glass cafeteria earlier in the week) </span>housing both 400 on-site staff and the main regional server room. Automated monitoring reports critical revenue applications dropping offline at the exact moment building smoke alarms and structural evacuation sirens activate. Which disaster-recovery action takes <span class='qual-highlight'>HIGHEST</span> immediate priority during the initial response?",
+    "legaleseStem":  "Simultaneous structural evacuation sirens, smoke alarms, and critical revenue-application telemetry failures erupt after a severe earthquake strikes a primary corporate headquarters <span class='fluff-zone'>(recently featured in an annual investor brochure showcasing its renovated glass atrium) </span>housing 400 on-site personnel and the main regional server room. Which immediate response objective takes <span class='qual-highlight'>PRIMARY</span> operational precedence?",
+    "archaicStem":  "Severe seismic tremors strike the principal corporate headquarters <span class='fluff-zone'>(newly celebrated in shareholder pamphlets for its glazed atrium and dining hall) </span>sheltering 400 on-site personnel alongside the regional server room, triggering structural evacuation sirens and smoke alarms even as core revenue applications fail. Which operational duty shall leadership <span class='qual-highlight'>LEAST</span> subordinate in the opening moments?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "SUBORDINATE"
+                         ],
+                    "result":  "HIGHEST PRIORITY"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Enter the server room immediately to unmount and carry out unbacked-up storage drives.",
+              "isCorrect":  false,
+              "tag":  "Life-Safety Violation — Entering a damaged building to salvage drives directly endangers human life, violating the highest security priority."
+            },
+            {
+              "text":  "Notify external cloud insurers and regulatory liaisons to document the initial outage timestamp.",
+              "isCorrect":  false,
+              "tag":  "Administrative-First Trap — Calling insurers and regulators never precedes accounting for employee life safety during an active structural emergency."
+            },
+            {
+              "text":  "Initiate remote DNS failover to the alternate disaster-recovery site before accounting for staff.",
+              "isCorrect":  false,
+              "tag":  "Priority-Inversion Trap — Technical DNS failover occurs only after human evacuation and personnel accountability are secured."
+            },
+            {
+              "text":  "Execute personnel evacuation, emergency life-safety protocols, and employee muster accountability first.",
+              "isCorrect":  true,
+              "tag":  "Correct — Personnel evacuation, life safety, and employee muster accountability always outrank hardware salvage or IT failover during disasters."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Personnel safety and life preservation always take absolute precedence over hardware salvage, data recovery, or IT failover in disaster recovery operations. Technical continuity steps begin only after staff evacuation and accountability are assured."
+  },
+  {
+    "id":  "cat-d7-09",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                3,
+                1
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The e-commerce company recently refreshed its seasonal mobile storefront palette, and real-estate brokers circulated brochures highlighting suburban office parks with shaded visitor parking.",
+    "clue":  "A mid-sized e-commerce company needs an alternate DR facility for its core order-processing platform carrying a 24-hour BIA Recovery Time Objective (RTO); the CFO rejects a fully mirrored active-active hot site as cost-prohibitive, while operations confirms a bare cold site requires at least 10 days to procure and configure server hardware.",
+    "question":  "Which alternate recovery site model <span class='qual-highlight'>BEST</span> balances the 24-hour RTO with budget constraints?",
+    "plainStem":  "An e-commerce company <span class='fluff-zone'>— having just refreshed its seasonal mobile storefront color palette — </span>needs an alternate disaster recovery facility for its core order-processing platform carrying a 24-hour Business Impact Analysis Recovery Time Objective (RTO). The CFO rejects a fully mirrored active-active hot site as cost-prohibitive, whereas operations confirms a bare cold site requires at least 10 days to procure and configure server hardware. <span class='fluff-zone'>Commercial real-estate brokers have already sent glossy brochures touting suburban office parks with shaded visitor parking.</span> Which alternate recovery site model <span class='qual-highlight'>BEST</span> balances the 24-hour RTO with budget constraints?",
+    "legaleseStem":  "A core e-commerce order-processing platform governed by a twenty-four-hour Business Impact Analysis Recovery Time Objective (RTO) <span class='fluff-zone'>— operated by a merchant that recently refreshed its seasonal mobile storefront styling — </span>requires an alternate disaster recovery facility. Executive finance prohibits a continuously mirrored active-active hot site on capital-cost grounds, while engineering confirms a bare cold site requires a minimum of ten days for hardware procurement and staging. <span class='fluff-zone'>Regional leasing agents concurrently pitched suburban campus properties emphasizing proximity to commuter rail lines.</span> Which alternate-site tier <span class='qual-highlight'>BEST</span> satisfies both cost and recovery-time constraints?",
+    "archaicStem":  "Whereas a bare cold site demands at least ten days to procure and stage hardware and a fully mirrored active-active hot site exceeds the CFO's approved capital ceiling, an e-commerce merchant <span class='fluff-zone'>— lately engrossed in seasonal storefront typography updates — </span>must secure an alternate recovery facility meeting a twenty-four-hour Recovery Time Objective for core order processing. <span class='fluff-zone'>Property brokers meanwhile tout suburban business parks boasting landscaped courtyards.</span> Which alternate-site option is <span class='qual-highlight'>LEAST</span> misaligned with both budget and recovery targets?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "MISALIGNED"
+                         ],
+                    "result":  "BEST FIT"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Contract a warm site pre-equipped with power, network, and core hardware ready for backup restoration.",
+              "isCorrect":  true,
+              "tag":  "Correct — A warm site pre-stages power, network, and core servers so backup restoration meets the 24-hour RTO within budget."
+            },
+            {
+              "text":  "Lease a bare cold site containing power and cooling without pre-staged servers or network gear.",
+              "isCorrect":  false,
+              "tag":  "RTO-Breach Trap — A bare cold site takes 10+ days to procure and stage hardware, far exceeding the 24-hour RTO."
+            },
+            {
+              "text":  "Build a continuously synchronized active-active hot site despite exceeding executive budget limits.",
+              "isCorrect":  false,
+              "tag":  "Budget-Violation Trap — An active-active hot site delivers near-zero RTO but violates the CFO's explicit cost constraint."
+            },
+            {
+              "text":  "Rely solely on an informal reciprocal verbal arrangement with a competing local retailer.",
+              "isCorrect":  false,
+              "tag":  "Unreliable-Agreement Trap — Informal verbal reciprocal agreements lack guaranteed capacity, legal enforceability, and dedicated hardware."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Alternate site selection matches recovery speed against cost: cold sites are cheapest but slowest (days/weeks), hot sites offer near-zero RTO at peak expense, and warm sites provide pre-staged infrastructure ready for data restoration within hours to a day."
+  },
+  {
+    "id":  "cat-d7-10",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                6
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "Management recently mounted three curved threat-map wall monitors near the glass lobby and revised evening shift meal stipends.",
+    "clue":  "A SOC receives 12,000 daily SIEM alerts, causing severe Tier-1 alert fatigue and a missed legitimate credential-abuse attack buried in low-priority noise; 80% of daily alerts are repetitive false positives from untuned scanners and routine administrative scripts lacking automated enrichment.",
+    "question":  "Which SOC operational improvement <span class='qual-highlight'>MOST</span> directly reduces alert fatigue and improves true-positive detection?",
+    "plainStem":  "Daily SIEM ingestion generates 12,000 alerts in an enterprise SOC, causing severe Tier-1 analyst alert fatigue and allowing a legitimate credential-abuse attack to go unnoticed in low-priority noise. <span class='fluff-zone'>Management had recently installed three curved threat-map wall monitors near the glass lobby and upgraded evening meal stipends.</span> Operational review shows that 80% of daily alerts are repetitive false positives triggered by untuned scanners and routine administrative scripts lacking automated enrichment. Which SOC operational improvement <span class='qual-highlight'>MOST</span> directly reduces alert fatigue and improves true-positive detection?",
+    "legaleseStem":  "An operational telemetry review documents 12,000 daily SIEM alerts overwhelming Tier-1 SOC analysts and obscuring a confirmed credential-abuse intrusion amid low-severity noise. <span class='fluff-zone'>The facility recently upgraded its public viewing corridor with widescreen visual threat maps and ergonomic standing desks.</span> Audit findings attribute 80% of daily alert volume to repetitive false positives from untuned scanners and benign administrative scripts devoid of automated triage enrichment. Which SOC optimization measure is <span class='qual-highlight'>MOST</span> impactful?",
+    "archaicStem":  "Twelve thousand daily SIEM alerts inundate Tier-1 analysts, inducing grave alert fatigue and masking a genuine credential-abuse intrusion beneath low-priority clamor. <span class='fluff-zone'>Only last quarter had executives adorned the watch floor with panoramic threat-map screens and revised shift meal allowances.</span> Investigation reveals that 80% of daily alerts stem from repetitive false positives generated by untuned scanners and routine administrative scripts bereft of automated enrichment. Which SOC refinement is <span class='qual-highlight'>PRIMARY</span>?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "SOC REFINEMENT"
+                         ],
+                    "result":  "USE-CASE TUNING & SOAR AUTOMATION"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Ingest every verbose debug log from all corporate printers into the SIEM for complete visibility.",
+              "isCorrect":  false,
+              "tag":  "Noise-Amplifier Trap — Ingesting verbose printer debug logs floods the SIEM with even more irrelevant noise and worsens alert fatigue."
+            },
+            {
+              "text":  "Tune high-fidelity detection use cases, suppress verified false positives, and automate enrichment via SOAR.",
+              "isCorrect":  true,
+              "tag":  "Correct — Tuning high-fidelity use cases, suppressing validated false positives, and automating enrichment via SOAR restores signal quality."
+            },
+            {
+              "text":  "Disable SIEM alerting during overnight shifts so analysts can catch up on daytime ticket queues.",
+              "isCorrect":  false,
+              "tag":  "Blind-Spot Trap — Turning off overnight SIEM alerting leaves a wide unmonitored window for attackers to operate undetected."
+            },
+            {
+              "text":  "Require Tier-1 analysts to manually close five hundred alerts per shift regardless of investigation depth.",
+              "isCorrect":  false,
+              "tag":  "Quota-Theater Trap — Forcing analysts to rush-close 500 alerts per shift guarantees superficial triage and missed real intrusions."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Effective SOC operations prioritize signal quality over raw log volume by iteratively tuning detection rules, baselining benign administrative noise, and using SOAR playbooks to automate triage enrichment and repetitive containment tasks."
+  },
+  {
+    "id":  "cat-d7-11",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1,
+                8
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The airline's brand team recently launched refreshed mobile boarding-pass artwork following favorable scores in a regional passenger cabin-cleanliness survey.",
+    "clue":  "Every second Tuesday, a regional airline's customer booking portal suffers brief authentication outages resolved quickly by restarting an identity-cache microservice; Incident Management MTTR stays under ten minutes, yet the recurring outage keeps frustrating travelers and consuming on-call hours.",
+    "question":  "Which IT service-management discipline <span class='qual-highlight'>MOST</span> directly eliminates this recurring outage pattern?",
+    "plainStem":  "Every second Tuesday, a regional airline's customer booking portal suffers brief authentication outages that operations resolves quickly by restarting an identity-cache microservice. Incident Management dashboards remain green because Mean Time to Restore stays under ten minutes, yet the recurring outage continues frustrating travelers and draining on-call hours. <span class='fluff-zone'>Meanwhile, the carrier's brand team just launched refreshed mobile boarding-pass graphics following favorable scores in a regional cabin-cleanliness survey.</span> Which IT service-management discipline <span class='qual-highlight'>MOST</span> directly eliminates this recurring outage pattern?",
+    "legaleseStem":  "Recurring biweekly Tuesday authentication outages disrupt a regional airline's customer booking portal and are repeatedly mitigated via rapid restarts of an identity-cache microservice. Although Incident Management reporting remains nominally compliant with Mean Time to Restore below ten minutes, persistent service interruptions continue degrading traveler confidence and exhausting on-call staff. <span class='fluff-zone'>Commercial communications simultaneously highlighted newly styled digital boarding passes and positive regional cabin-cleanliness ratings.</span> Which IT service-management process is <span class='qual-highlight'>PRIMARY</span> to eradicate the underlying defect?",
+    "archaicStem":  "Biweekly Tuesday authentication failures repeatedly strike a regional airline's customer booking portal, each transiently remedied by restarting an identity-cache microservice so Mean Time to Restore remains beneath ten minutes. Despite verdant Incident Management dashboards, recurring disruptions vex travelers and consume on-call labor. <span class='fluff-zone'>In the same season, marketing lauded redesigned boarding-pass emblems and favorable cabin-cleanliness polls.</span> Which operational discipline is <span class='qual-highlight'>LEAST</span> dispensable to cure this systemic fault?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DISPENSABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Automate a scheduled script restarting the identity-cache microservice every Tuesday morning proactively.",
+              "isCorrect":  false,
+              "tag":  "Workaround Trap — Automating scheduled restarts masks the recurring symptom permanently without diagnosing or fixing the underlying defect."
+            },
+            {
+              "text":  "Lower the incident severity classification so recurring Tuesday outages stop appearing on executive dashboards.",
+              "isCorrect":  false,
+              "tag":  "Metric-Gaming Trap — Downgrading incident severity hides real customer friction from leadership without resolving the outage."
+            },
+            {
+              "text":  "Escalate the trend into Problem Management to perform root-cause analysis and deploy a permanent fix.",
+              "isCorrect":  true,
+              "tag":  "Correct — Problem Management investigates recurring incidents to perform root-cause analysis and deploy a permanent code or architectural fix."
+            },
+            {
+              "text":  "Hire additional Tier-1 help-desk staff to answer customer complaints faster during Tuesday restarts.",
+              "isCorrect":  false,
+              "tag":  "Symptom-Staffing Trap — Adding help-desk headcount absorbs complaint calls rather than eliminating the recurring authentication failure."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Incident Management focuses on restoring normal service as rapidly as possible, whereas Problem Management investigates recurring incidents to uncover underlying root causes and implement permanent architectural or code fixes."
+  },
+  {
+    "id":  "cat-d7-12",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                3,
+                4
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The hospital radiology wing recently repainted its patient waiting lounge and installed digital parking-validation kiosks near the lobby.",
+    "clue":  "A critical remote-code-execution vulnerability is published for a legacy vendor medical-imaging server running an end-of-life OS in a hospital radiology department; the vendor confirms no official security patch will ever be released, and replacing the $1.2 million certified platform requires nine months of clinical procurement and certification.",
+    "question":  "Which operational risk-mitigation strategy <span class='qual-highlight'>BEST</span> protects the unpatchable server until replacement?",
+    "plainStem":  "A legacy vendor medical-imaging server running an end-of-life operating system inside a hospital radiology department <span class='fluff-zone'>— whose waiting lounge was just repainted alongside newly added lobby parking-validation kiosks — </span>is exposed to a newly published critical remote-code-execution vulnerability, and the vendor confirms no official patch will ever be released. Replacing the $1.2 million certified imaging platform requires nine months of clinical procurement and regulatory certification. Which operational risk-mitigation strategy <span class='qual-highlight'>BEST</span> protects the unpatchable server until replacement?",
+    "legaleseStem":  "A legacy vendor medical-imaging server operating on an end-of-life OS within a hospital radiology unit <span class='fluff-zone'>— a clinical wing recently refurbished with updated waiting-room decor and digital parking kiosks — </span>faces a critical remote-code-execution vulnerability for which the manufacturer confirms no official security patch will ever be issued. Substituting the $1.2 million certified clinical system requires a fixed nine-month procurement and certification cycle. Which operational mitigation strategy is <span class='qual-highlight'>MOST</span> effective for this unpatchable system during the interim period?",
+    "archaicStem":  "Notwithstanding vendor confirmation that no official security patch shall ever issue for a critical remote-code-execution flaw, an end-of-life radiology imaging server <span class='fluff-zone'>— situated in a newly repainted clinical wing outfitted with lobby parking kiosks — </span>requires nine full months of clinical procurement and certification to replace the $1.2 million certified platform. Which compensating control set is <span class='qual-highlight'>PRIMARY</span> for safeguarding this unpatchable system until retirement?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "UNPATCHABLE SYSTEM"
+                         ],
+                    "result":  "VIRTUAL PATCHING + ISOLATION + EXCEPTION"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Power off the radiology imaging server immediately until procurement finishes certifying a replacement system.",
+              "isCorrect":  false,
+              "tag":  "Clinical-Impact Trap — Shutting down a certified $1.2M radiology server for nine months disrupts patient diagnostics and care continuity."
+            },
+            {
+              "text":  "Install unofficial community-compiled kernel patches onto the certified medical device without vendor approval.",
+              "isCorrect":  false,
+              "tag":  "Certification-Violation Trap — Applying unofficial community patches breaks medical-device regulatory certification and risks clinical malfunction."
+            },
+            {
+              "text":  "Leave the server on the general hospital subnet while accepting the vulnerability informally within IT.",
+              "isCorrect":  false,
+              "tag":  "Informal-Acceptance Trap — Leaving an unpatched RCE host on the general subnet without compensating controls or risk-owner sign-off invites hospital-wide breach."
+            },
+            {
+              "text":  "Isolate the server on a restricted VLAN, apply IPS/WAF virtual patching, heighten monitoring, and log exception.",
+              "isCorrect":  true,
+              "tag":  "Correct — Layering VLAN isolation, IPS/WAF virtual patching, heightened monitoring, and a formal time-bound risk exception mitigates risk until replacement."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "When vendor patches are unavailable for critical legacy or certified systems, operations apply layered compensating controls—strict network segmentation, IPS/WAF virtual patching, heightened behavioral monitoring—and track a formal time-bound risk exception."
+  },
+  {
+    "id":  "cat-d7-13",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                6
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The enterprise recently concluded its annual cybersecurity awareness poster contest and mailed branded webcam covers to remote employees across branch offices.",
+    "clue":  "An enterprise SOC relies exclusively on signature-based SIEM alerts and antivirus detections while threat intelligence warns of advanced adversaries using legitimate PowerShell and built-in administrative tools ('living off the land'); security leadership wants a proactive operational capability to uncover stealthy, already-present threats evading static signatures.",
+    "question":  "Which security operations practice <span class='qual-highlight'>MOST</span> directly addresses stealthy threats evading automated alerts?",
+    "plainStem":  "<span class='fluff-zone'>Following its annual cybersecurity awareness poster contest and a company-wide shipment of branded webcam covers to remote staff, the security organization reviews its defensive posture.</span> Its SOC currently relies exclusively on signature-based SIEM alerts and antivirus detections, yet threat intelligence warns of advanced adversaries using legitimate PowerShell and built-in administrative tools ('living off the land'). Security leadership wants a proactive operational capability to uncover stealthy, already-present threats that evade static alert signatures. Which security operations practice <span class='qual-highlight'>MOST</span> directly addresses stealthy threats evading automated alerts?",
+    "legaleseStem":  "<span class='fluff-zone'>Subsequent to concluding an employee awareness poster campaign and distributing branded webcam shields across branch offices, security leadership evaluates detection maturity.</span> Current SOC monitoring depends solely upon signature-based SIEM rules and antivirus detections, whereas threat intelligence indicates advanced adversaries leveraging legitimate PowerShell and native administrative utilities ('living off the land'). Management mandates a proactive operational capability to detect latent, already-present intrusions bypassing static signatures. Which proactive SOC capability is <span class='qual-highlight'>PRIMARY</span>?",
+    "archaicStem":  "<span class='fluff-zone'>Having lately awarded prizes in its annual staff poster contest and dispatched branded webcam covers to distant branches, leadership examines SOC readiness.</span> Relying wholly upon signature-based SIEM alerts and antivirus hashes leaves the enterprise blind to disciplined adversaries abusing legitimate PowerShell and native administrative tools ('living off the land'). Leadership requires a proactive discipline to uncover stealthy, already-resident intruders evading static alert signatures. Which proactive operations practice is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DISPENSABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Hypothesis-driven proactive threat hunting analyzing behavioral telemetry and threat intelligence for covert anomalies.",
+              "isCorrect":  true,
+              "tag":  "Correct — Hypothesis-driven proactive threat hunting searches endpoint, identity, and network telemetry for stealthy living-off-the-land anomalies that evade signatures."
+            },
+            {
+              "text":  "Annual external black-box port scanning across corporate perimeter internet IP addresses.",
+              "isCorrect":  false,
+              "tag":  "Wrong-Cadence Trap — Annual external port scans check perimeter exposure once a year, not active internal living-off-the-land attackers."
+            },
+            {
+              "text":  "Waiting for antivirus vendors to publish updated file-hash signatures for known malware binaries.",
+              "isCorrect":  false,
+              "tag":  "Signature-Lag Trap — Waiting for static malware hashes fails against adversaries abusing legitimate native PowerShell and admin tools."
+            },
+            {
+              "text":  "Extending SIEM log retention from ninety days to five years without analyzing active telemetry.",
+              "isCorrect":  false,
+              "tag":  "Storage-Only Trap — Keeping logs for five years without actively analyzing behavioral telemetry does not detect stealthy intrusions."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Proactive threat hunting assumes breach and uses threat-intelligence-informed hypotheses to search endpoint, identity, and network telemetry for subtle behavioral anomalies and living-off-the-land tactics that bypass signature alerts."
+  },
+  {
+    "id":  "cat-d7-14",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                3,
+                6
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "During the same quarter, the infrastructure group adopted themed sprint names and migrated its staff directory onto a redesigned intranet homepage.",
+    "clue":  "Six months after deploying hardened CIS-benchmark server images across 800 cloud virtual machines, auditors discover wide discrepancies in open ports, host firewall rules, and local admin groups caused by operations engineers making undocumented manual troubleshooting edits directly on production servers without updating baselines.",
+    "question":  "Which operational control <span class='qual-highlight'>BEST</span> prevents and remediates ongoing configuration drift?",
+    "plainStem":  "Six months after a global financial enterprise deploys hardened CIS-benchmark server images across 800 cloud virtual machines, auditors uncover wide discrepancies in open ports, host firewall rules, and local admin groups. <span class='fluff-zone'>During the same quarter, the infrastructure group adopted themed sprint names and migrated its staff directory to a redesigned intranet homepage.</span> Investigation shows operations engineers made undocumented manual troubleshooting edits directly on production servers without updating configuration baselines. Which operational control <span class='qual-highlight'>BEST</span> prevents and remediates ongoing configuration drift?",
+    "legaleseStem":  "A compliance audit conducted six months after deploying hardened CIS-benchmark images across 800 cloud virtual machines exposes material deviations in open ports, host firewall rules, and local administrative group memberships. <span class='fluff-zone'>Concurrently, platform administration refreshed its internal team-directory graphics and adopted seasonal naming motifs for staff town halls.</span> Forensic review attributes these baseline regressions to undocumented manual troubleshooting modifications executed directly on production hosts. Which operational discipline is <span class='qual-highlight'>MOST</span> effective to prevent configuration drift?",
+    "archaicStem":  "Six months after establishing hardened CIS-benchmark baselines across 800 cloud virtual machines, auditors discover glaring divergence in open ports, firewall rules, and local administrative memberships. <span class='fluff-zone'>Meanwhile, department coordinators introduced themed sprint titles and moved staff rosters onto a refurbished intranet portal.</span> Inquiry confirms that engineers performed undocumented manual interventions directly upon production servers without reconciling baselines. Which configuration-governance safeguard is <span class='qual-highlight'>PRIMARY</span> to prevent drift?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "PREVENT DRIFT"
+                         ],
+                    "result":  "AUTOMATED CONFIGURATION MANAGEMENT & FIM"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Annual manual spreadsheet audits asking system administrators to self-report server configuration edits.",
+              "isCorrect":  false,
+              "tag":  "Manual-Lag Trap — Annual self-reported spreadsheets miss ad-hoc edits for months and rely on admins remembering undocumented fixes."
+            },
+            {
+              "text":  "Automated configuration management (Infrastructure-as-Code) enforcing immutable baselines paired with continuous drift monitoring.",
+              "isCorrect":  true,
+              "tag":  "Correct — Declarative Infrastructure-as-Code enforces immutable baselines automatically while continuous drift/FIM monitoring catches unauthorized edits fast."
+            },
+            {
+              "text":  "Purchasing higher-capacity firewall appliances at the internet perimeter without touching server configurations.",
+              "isCorrect":  false,
+              "tag":  "Wrong-Layer Trap — Larger perimeter firewalls do not fix drifted host firewall rules, open ports, or unauthorized local admin accounts."
+            },
+            {
+              "text":  "Rebuilding all 800 production servers manually from scratch every twelve months during holiday weekends.",
+              "isCorrect":  false,
+              "tag":  "Periodic-Rebuild Trap — Manual annual rebuilds leave drifted configurations exposed all year and introduce fresh human errors."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Preventing configuration drift requires declarative Infrastructure-as-Code and automated configuration management (enforcing immutable baselines) coupled with File Integrity Monitoring (FIM) and continuous compliance scanning to detect unauthorized changes immediately."
+  },
+  {
+    "id":  "cat-d7-15",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1,
+                2
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Double Negatives",
+    "fluff":  "The MSSP displayed framed industry awards in its headquarters lobby during vendor selection, and client procurement recently switched to a new corporate travel portal for quarterly business reviews.",
+    "clue":  "An organization contracts a 24/7 MSSP to monitor SIEM telemetry and triage endpoint alerts across global subsidiaries; during a weekend ransomware test, the MSSP detected malicious encryption within six minutes but waited three hours for internal client approval before isolating affected hosts because escalation authority was never defined.",
+    "question":  "Which MSSP governance control is <span class='qual-highlight'>LEAST</span> expendable to prevent delayed containment during real incidents?",
+    "plainStem":  "Six minutes into a weekend ransomware exercise across global subsidiaries, a contracted 24/7 Managed Security Service Provider (MSSP) detected active malicious encryption via SIEM and endpoint telemetry. <span class='fluff-zone'>The MSSP had impressed procurement during vendor selection with framed industry awards displayed throughout its headquarters lobby.</span> Despite rapid detection, the MSSP waited three hours for internal client approval before isolating affected hosts because containment and escalation authority had never been defined. <span class='fluff-zone'>Separately, vendor management had just transitioned to a new corporate travel portal for upcoming quarterly business reviews.</span> Which MSSP governance control is <span class='qual-highlight'>LEAST</span> expendable to prevent delayed containment during real incidents?",
+    "legaleseStem":  "During a weekend ransomware readiness test spanning global subsidiaries, an external 24/7 Managed Security Service Provider (MSSP) tasked with SIEM monitoring and endpoint alert triage identified active encryption within six minutes. <span class='fluff-zone'>The provider had previously featured framed customer-satisfaction plaques during executive vendor-selection tours.</span> Nevertheless, responders delayed host isolation for three hours awaiting internal client sign-off owing to undefined containment and escalation authority. <span class='fluff-zone'>Procurement administration had separately standardized hotel reimbursement guidelines ahead of next quarter's vendor review.</span> Which contractual governance element is <span class='qual-highlight'>LEAST</span> expendable to assure rapid containment?",
+    "archaicStem":  "Inasmuch as an outsourced 24/7 Managed Security Service Provider (MSSP) monitoring global subsidiaries detected weekend ransomware encryption within six minutes yet halted three hours awaiting internal approval because escalation authority stood undefined, rapid containment failed completely. <span class='fluff-zone'>During prior contract courtship, the vendor's reception hall had displayed gleaming industry trophies.</span> Without predefined authorization boundaries, outsourced responders remain paralyzed during fast-moving attacks. <span class='fluff-zone'>Meanwhile, procurement clerks updated travel-booking guidelines for quarterly vendor summits.</span> Which MSSP governance covenant must management <span class='qual-highlight'>NOT</span> omit?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "OMIT"
+                         ],
+                    "result":  "MANDATORY"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Restricting the MSSP to email-only monthly summary reports to avoid waking internal staff.",
+              "isCorrect":  false,
+              "tag":  "Notification-Delay Trap — Monthly email summaries completely defeat the purpose of 24/7 MSSP monitoring during fast-moving ransomware."
+            },
+            {
+              "text":  "Granting the MSSP unlimited unilateral authority to wipe production databases without predefined playbooks.",
+              "isCorrect":  false,
+              "tag":  "Unbounded-Risk Trap — Giving an MSSP unilateral authority to wipe production databases without scoped playbooks risks catastrophic outages."
+            },
+            {
+              "text":  "Pre-authorized containment playbooks, explicit escalation SLAs, clear decision authority, and regular joint drills.",
+              "isCorrect":  true,
+              "tag":  "Correct — Pre-authorized containment criteria, clear escalation SLAs, explicit decision authority, and joint drills eliminate crisis hesitation."
+            },
+            {
+              "text":  "Mandate weekly executive status calls with the MSSP account manager without updating escalation playbooks.",
+              "isCorrect":  false,
+              "tag":  "Governance-Miss Trap — Weekly account status calls do not pre-authorize rapid weekend host isolation or clarify operational containment authority."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Outsourcing SOC monitoring requires explicit contractual SLAs, pre-authorized containment criteria (defining exactly what the MSSP may isolate immediately vs. escalate), clear 24/7 escalation contacts, and joint tabletop drills to eliminate crisis hesitation."
+  },
+  {
+    "id":  "cat-d7-16",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The department manager pulled the analyst aside near the third-floor coffee bar immediately after a quarterly staff town hall.",
+    "clue":  "During suspected corporate embezzlement, a department manager informally asks an IT security analyst to quietly monitor a suspect employee's private email and personal phone messages; neither Legal Counsel nor Human Resources has formally authorized the surveillance request, and local privacy laws strictly govern workplace monitoring.",
+    "question":  "Which governance action should the security analyst take <span class='qual-highlight'>FIRST</span>?",
+    "plainStem":  "A department manager <span class='fluff-zone'>(pulling an IT security analyst aside near the third-floor coffee bar right after a quarterly town hall) </span>asks the analyst to quietly monitor a suspect employee's private email and personal phone messages over suspected corporate embezzlement. Neither Legal Counsel nor Human Resources has formally authorized the surveillance request, and local privacy laws strictly govern workplace monitoring. Which governance action should the security analyst take <span class='qual-highlight'>FIRST</span>?",
+    "legaleseStem":  "An IT security analyst receives an informal request from a department manager <span class='fluff-zone'>(delivered casually outside a third-floor coffee lounge following a quarterly staff briefing) </span>to initiate covert monitoring of a suspect employee's private email and personal mobile communications regarding alleged corporate embezzlement. Neither Legal Counsel nor Human Resources has issued formal written authorization, and statutory privacy regulations strictly constrain workplace surveillance. Which governance step is <span class='qual-highlight'>FIRST</span> required?",
+    "archaicStem":  "Before acting upon an informal departmental manager's plea <span class='fluff-zone'>(whispered beside the third-floor coffee bar after a quarterly assembly) </span>to covertly intercept a suspect employee's private email and personal telephone messages amid embezzlement suspicions, an IT security analyst notes that neither Legal Counsel nor Human Resources has granted formal sanction under strict local privacy statutes. Which governance escalation step must security <span class='qual-highlight'>NOT</span> bypass?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "BYPASS"
+                         ],
+                    "result":  "EXECUTE FIRST"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Begin covert monitoring immediately to preserve surprise before the suspect employee destroys evidence.",
+              "isCorrect":  false,
+              "tag":  "Legal-Liability Trap — Running unauthorized covert surveillance on personal email and phones violates privacy/labor laws and taints any evidence."
+            },
+            {
+              "text":  "Monitor only the employee's corporate network traffic for forty-eight hours before informing HR.",
+              "isCorrect":  false,
+              "tag":  "Unauthorized-Scope Trap — Even monitoring corporate traffic covertly for an HR investigation requires formal HR/Legal authorization first."
+            },
+            {
+              "text":  "Warn the suspect employee privately that their department manager suspects corporate embezzlement.",
+              "isCorrect":  false,
+              "tag":  "Tip-Off Violation — Warning the suspect destroys investigative integrity, enables evidence destruction, and breaches confidentiality."
+            },
+            {
+              "text":  "Decline informal execution and route the request through Legal Counsel, HR, and formal policy authorization.",
+              "isCorrect":  true,
+              "tag":  "Correct — Routing requests through Legal Counsel, HR, and formal policy authorization ensures lawful scope and admissible investigative handling."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Internal administrative investigations require formal written authorization coordinated with Legal Counsel and Human Resources aligned to Acceptable Use Policies and labor/privacy laws. Unauthorized covert surveillance creates severe legal liability and taints evidence."
+  },
+  {
+    "id":  "cat-d7-17",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                3
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The cloud SaaS provider recently unveiled a dark-mode developer documentation portal and sponsored a local cloud-native engineering meetup.",
+    "clue":  "A cloud SaaS provider guarantees 99.99% uptime for a global customer API and must survive both individual disk failures and a complete regional availability-zone power outage without manual intervention; operations currently relies solely on single-zone RAID-5 storage arrays paired with nightly off-site tape backups.",
+    "question":  "Which operational resilience architecture <span class='qual-highlight'>BEST</span> meets both local fault tolerance and regional-outage continuity?",
+    "plainStem":  "Sustaining a contractual 99.99% uptime guarantee for a global customer API <span class='fluff-zone'>— recently accompanied by a new dark-mode developer documentation portal — </span>requires a cloud SaaS provider to survive both individual disk failures and a complete availability-zone power outage without manual intervention. Operations currently relies solely on single-zone RAID-5 storage arrays paired with nightly tape backups shipped to an off-site warehouse. <span class='fluff-zone'>Developer relations also just sponsored a well-attended cloud-native engineering meetup downtown.</span> Which operational resilience architecture <span class='qual-highlight'>BEST</span> meets both local fault tolerance and regional-outage continuity?",
+    "legaleseStem":  "Contractual 99.99% availability commitments for a global customer API <span class='fluff-zone'>— marketed alongside a redesigned dark-mode developer reference portal — </span>obligate a cloud SaaS provider to sustain automated continuity across both individual storage-drive faults and total cloud availability-zone power failure. Existing infrastructure depends exclusively on single-zone RAID-5 arrays supplemented by nightly off-site magnetic tape shipments. <span class='fluff-zone'>The engineering advocacy team simultaneously hosted a regional developer meetup showcasing API code samples.</span> Which availability architecture is <span class='qual-highlight'>MOST</span> resilient?",
+    "archaicStem":  "Guaranteeing 99.99% uptime for a global customer API <span class='fluff-zone'>— newly paired with a dark-themed developer documentation portal — </span>demands automated survival across both isolated disk failures and complete availability-zone power loss. Yet current infrastructure rests solely upon single-zone RAID-5 arrays and nightly magnetic tapes carted off-site. <span class='fluff-zone'>Developer advocates meanwhile celebrated strong attendance at a local cloud-native symposium.</span> Which availability architecture is <span class='qual-highlight'>PRIMARY</span> for automated multi-zone resilience?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "MULTI-ZONE RESILIENCE"
+                         ],
+                    "result":  "MULTI-REGION ACTIVE-ACTIVE & LOAD BALANCING"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Deploy geographically distributed multi-zone active-active clusters behind automated global load balancing.",
+              "isCorrect":  true,
+              "tag":  "Correct — Multi-zone active-active clusters with automated global load balancing survive both local hardware faults and entire zone power failures."
+            },
+            {
+              "text":  "Upgrade local RAID-5 arrays to RAID-10 inside the same single availability zone.",
+              "isCorrect":  false,
+              "tag":  "Single-Zone Trap — RAID-10 protects against local disk failure only; a single availability-zone power outage still takes the entire API offline."
+            },
+            {
+              "text":  "Increase off-site magnetic tape courier pickups from nightly to every six hours.",
+              "isCorrect":  false,
+              "tag":  "RTO-Mismatch Trap — Shipping magnetic tapes every six hours cannot sustain automated 99.99% high-availability API uptime."
+            },
+            {
+              "text":  "Add a second identical power supply unit to the single database server chassis.",
+              "isCorrect":  false,
+              "tag":  "Component-Only Trap — Redundant power supplies inside one chassis fail simultaneously when the entire availability zone loses power."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Local fault tolerance (RAID, dual power supplies) protects against component failure inside one facility, whereas surviving an entire availability-zone or regional outage requires geographically dispersed multi-zone active-active clustering and automated failover."
+  },
+  {
+    "id":  "cat-d7-18",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                3,
+                5
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "Facilities staff recently decorated the reception entrance with potted ferns and ordered newly branded lanyards for full-time employees.",
+    "clue":  "A data center operations audit reveals third-party HVAC technicians and equipment delivery couriers routinely enter restricted server aisles unescorted after signing a paper lobby clipboard, violating policy requiring strict physical visitor accountability and preventing unauthorized access to production server racks and removable media.",
+    "question":  "Which physical security operations control <span class='qual-highlight'>BEST</span> remedies unescorted vendor access in restricted zones?",
+    "plainStem":  "A data center operations audit reveals that third-party HVAC technicians and equipment delivery couriers routinely enter restricted server aisles unescorted after signing a paper lobby clipboard. <span class='fluff-zone'>Facilities staff had recently decorated the reception entrance with potted ferns and ordered branded lanyards for permanent employees.</span> Corporate policy mandates strict physical visitor accountability and preventing unauthorized physical contact with production server racks and removable media. Which physical security operations control <span class='qual-highlight'>BEST</span> remedies unescorted vendor access in restricted zones?",
+    "legaleseStem":  "Physical operations auditing confirms that external HVAC technicians and equipment delivery couriers routinely gain unescorted entry to restricted production server aisles solely by signing an unverified paper lobby clipboard. <span class='fluff-zone'>Site administration recently refreshed the lobby waiting area with indoor greenery and rebranded staff lanyard colors.</span> Governing facilities policy mandates verifiable physical visitor accountability and prevention of unauthorized access to live server racks and removable media. Which operational control is <span class='qual-highlight'>MOST</span> effective?",
+    "archaicStem":  "Audit inspections disclose that third-party HVAC technicians and equipment couriers routinely enter restricted server aisles unescorted upon scribbling names onto a paper lobby clipboard. <span class='fluff-zone'>Meanwhile, reception stewards placed potted ferns beside the entrance desk and issued fresh corporate lanyards to permanent staff.</span> Facilities statutes require strict physical visitor accountability and defense of production racks and removable media against tampering. Which physical operations safeguard is <span class='qual-highlight'>PRIMARY</span> for visitor accountability?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "VISITOR ACCOUNTABILITY"
+                         ],
+                    "result":  "ID VERIFICATION + TIME-BOUND BADGE + CONTINUOUS ESCORT"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Replace the paper lobby clipboard with a self-service digital tablet while keeping aisles unescorted.",
+              "isCorrect":  false,
+              "tag":  "Escort-Gap Trap — Digitizing the lobby sign-in improves record keeping slightly but still leaves external vendors unescorted among live server racks."
+            },
+            {
+              "text":  "Require government ID verification, visually distinct time-bound visitor badges, logged entry/exit, and continuous escort.",
+              "isCorrect":  true,
+              "tag":  "Correct — Government ID checks, visually distinct time-bound badges, audited logs, and continuous authorized escort enforce physical accountability."
+            },
+            {
+              "text":  "Issue permanent employee proximity badges to frequent HVAC contractors to streamline lobby check-ins.",
+              "isCorrect":  false,
+              "tag":  "Over-Privilege Trap — Issuing permanent employee badges to contractors violates least privilege and eliminates visitor-escort boundaries."
+            },
+            {
+              "text":  "Post warning signs inside server aisles instructing external visitors not to touch production racks.",
+              "isCorrect":  false,
+              "tag":  "Weak-Deterrent Trap — Warning signs rely on voluntary compliance and neither prevent nor audit unauthorized physical tampering."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Physical security operations govern third-party access through identity verification, visually distinct time-limited visitor badges, audited entry/exit logs, and continuous authorized escort inside restricted facilities."
+  },
+  {
+    "id":  "cat-d7-19",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                1,
+                5
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "Colleagues frequently praise the engineer for organizing the annual office charity bowling league and celebrating a ten-year service anniversary.",
+    "clue":  "One senior backup and storage engineer holds sole custody of both production SAN administration and off-site disaster-recovery vault credentials and has declined vacation for four consecutive years, creating both single-point-of-failure key-person risk and undetected insider sabotage or backup fraud risk.",
+    "question":  "Which operational administrative control pairing <span class='qual-highlight'>BEST</span> mitigates both key-person and insider-fraud risks?",
+    "plainStem":  "One senior backup and storage engineer holds sole custody of both production SAN administration and off-site disaster-recovery vault credentials—and has declined vacation for four consecutive years. Leadership is concerned about both single-point-of-failure key-person risk and undetected insider sabotage or fraud across enterprise backups. <span class='fluff-zone'>Colleagues frequently praise the engineer for organizing the annual office charity bowling league and celebrating a ten-year service anniversary.</span> Which operational administrative control pairing <span class='qual-highlight'>BEST</span> mitigates both key-person and insider-fraud risks?",
+    "legaleseStem":  "An operational privilege review discloses that one senior backup and storage engineer maintains undivided custody over both production SAN administration and off-site disaster-recovery vault credentials while declining vacation for four consecutive years. Executive management identifies concurrent exposure to single-point-of-failure key-person dependency and concealed insider sabotage or backup fraud. <span class='fluff-zone'>Human Resources recently presented the engineer with a ten-year tenure pin and recognition for coordinating company charity bowling events.</span> Which administrative safeguard pairing is <span class='qual-highlight'>MOST</span> effective?",
+    "archaicStem":  "Solitary custody over both production SAN administration and off-site disaster-recovery vault credentials rests with a single senior engineer who has refused vacation for four uninterrupted years, exposing the enterprise to both key-person fragility and concealed insider sabotage or fraud. <span class='fluff-zone'>Peers warmly commend the veteran engineer for directing the office charity bowling league and earning a decade-service emblem.</span> Which administrative pairing is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DISPENSABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Require the engineer to rotate SAN administrative passwords every thirty days without sharing documentation.",
+              "isCorrect":  false,
+              "tag":  "Solitary-Custody Trap — Rotating passwords while keeping documentation unshared actually deepens single-person operational fragility."
+            },
+            {
+              "text":  "Grant the engineer a retention bonus in exchange for signing an updated non-disclosure agreement.",
+              "isCorrect":  false,
+              "tag":  "Paper-Control Trap — Bonuses and updated NDAs do not mitigate single-point-of-failure key-person risk or uncover hidden administrative abuse."
+            },
+            {
+              "text":  "Enforce job rotation, cross-trained separation of duties, and mandatory consecutive vacations with audited handovers.",
+              "isCorrect":  true,
+              "tag":  "Correct — Job rotation and separation of duties eliminate single-person fragility, while mandatory consecutive vacations force independent handovers that expose concealed fraud."
+            },
+            {
+              "text":  "Archive the engineer's workstation browser history monthly while keeping solitary vault custody intact.",
+              "isCorrect":  false,
+              "tag":  "Wrong-Telemetry Trap — Reviewing browser history does not eliminate undivided custody over SAN storage and off-site DR vault credentials."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Job rotation and separation of duties eliminate single-person operational fragility and prevent unilateral sabotage, while mandatory consecutive vacations force another trained administrator to assume duties and uncover concealed anomalies."
+  },
+  {
+    "id":  "cat-d7-20",
+    "bank":  "study",
+    "domainNum":  7,
+    "secondaryDomains":  [
+                6,
+                1
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Double Negatives",
+    "fluff":  "The original binders had been custom-printed with color-tabbed vinyl dividers for an earlier board audit, and corporate communications recently standardized regional email signatures across branch offices.",
+    "clue":  "A multinational enterprise wrote a 200-page Disaster Recovery Plan three years ago and never updated it after migrating 60% of production workloads to public cloud microservices; during a surprise regional outage, IP addresses, vendor escalation contacts, and runbooks no longer match live production infrastructure.",
+    "question":  "Which operational continuity governance practice must leadership <span class='qual-highlight'>NOT</span> neglect to keep recovery plans viable?",
+    "plainStem":  "Three years ago, a multinational enterprise published a 200-page Disaster Recovery Plan, yet never updated it after migrating 60% of production workloads to public cloud microservices. <span class='fluff-zone'>The original binders had been custom-printed with color-tabbed vinyl dividers to impress an earlier executive audit committee.</span> When a surprise regional outage strikes, recovery teams discover that documented IP addresses, vendor escalation contacts, and runbooks no longer match live production infrastructure. <span class='fluff-zone'>Earlier that month, corporate communications had finished standardizing regional email signature templates across branch offices.</span> Which operational continuity governance practice must leadership <span class='qual-highlight'>NOT</span> neglect to keep recovery plans viable?",
+    "legaleseStem":  "A 200-page Disaster Recovery Plan finalized three years prior by a multinational enterprise remained completely unrevised after migrating 60% of production workloads to public cloud microservices. <span class='fluff-zone'>Facilities had originally bound the document in embossed covers with color-coded vinyl section tabs for board distribution.</span> Upon a sudden regional outage, recovery personnel discover that archived IP addresses, vendor escalation rosters, and procedural runbooks no longer correspond to live infrastructure. <span class='fluff-zone'>Corporate marketing concurrently completed a global rollout of uniform branch email signatures.</span> Which continuity lifecycle governance control is <span class='qual-highlight'>LEAST</span> expendable?",
+    "archaicStem":  "Three years after publishing a 200-page Disaster Recovery Plan and subsequently migrating 60% of production workloads to public cloud microservices without revising the documentation, a multinational enterprise confronts an unannounced regional outage. <span class='fluff-zone'>Those original volumes had been lavishly bound with color-tabbed dividers for past board inspections.</span> Recovery crews promptly discover that documented IP addresses, vendor escalation rosters, and runbooks no longer match live production infrastructure. <span class='fluff-zone'>Only weeks before, corporate offices had harmonized regional email footers across subsidiaries.</span> Which continuity maintenance discipline must operations <span class='qual-highlight'>NOT</span> neglect?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "NEGLECT"
+                         ],
+                    "result":  "MUST MAINTAIN"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Store printed copies of the original three-year-old binder inside fireproof safes at every branch.",
+              "isCorrect":  false,
+              "tag":  "Static-Archive Trap — Storing fireproof copies of an outdated three-year-old binder preserves obsolete IP addresses and contacts."
+            },
+            {
+              "text":  "Rewrite the disaster recovery plan once every five years strictly prior to insurance renewal.",
+              "isCorrect":  false,
+              "tag":  "Stale-Cadence Trap — Five-year rewrites lag far behind cloud migrations and leave recovery teams blind during real outages."
+            },
+            {
+              "text":  "Restrict DR plan read permissions exclusively to the CISO until an actual disaster is declared.",
+              "isCorrect":  false,
+              "tag":  "Access-Restriction Trap — Locking plans away until a disaster strikes prevents operations teams from reviewing, updating, and rehearsing procedures."
+            },
+            {
+              "text":  "Integrate DR plan updates into change management alongside scheduled periodic testing and exercise reviews.",
+              "isCorrect":  true,
+              "tag":  "Correct — Coupling DR plan updates to enterprise Change Management and validating runbooks via scheduled exercises keeps plans operationally accurate."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Disaster recovery plans are living operational artifacts that rapidly decay unless tied directly to enterprise Change Management (updating runbooks whenever architecture or contacts change) and validated through scheduled periodic testing."
+  }
+]

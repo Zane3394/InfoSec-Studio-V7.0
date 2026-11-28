@@ -1,0 +1,1020 @@
+[
+  {
+    "id": "cat-d5-01",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      4,
+      7
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Double Negatives",
+    "fluff": "Executive communications teams are simultaneously drafting an investor-relations briefing ahead of next week's earnings call.",
+    "clue": "Despite enforcing corporate mobile push multifactor authentication workforce-wide, a SaaS provider suffered two executive account takeovers in one quarter; forensic review confirms attackers ran a real-time Adversary-in-the-Middle (AiTM) reverse proxy on a lookalike domain that relayed credentials, MFA approvals, and captured authenticated session cookies.",
+    "question": "Which authentication upgrade is <span class='qual-highlight'>LEAST</span> prone to fail against real-time AiTM reverse-proxy phishing?",
+    "plainStem": "Despite enforcing corporate mobile push multifactor authentication workforce-wide, a SaaS provider suffered two executive account takeovers over the past quarter. <span class='fluff-zone'>Executive communications teams are simultaneously drafting an investor-relations briefing ahead of next week's earnings call.</span> Forensic review confirms attackers operated a real-time Adversary-in-the-Middle (AiTM) reverse proxy on a lookalike domain that relayed credentials, MFA approvals, and captured authenticated session cookies. Which authentication upgrade is <span class='qual-highlight'>LEAST</span> prone to fail against real-time AiTM reverse-proxy phishing?",
+    "legaleseStem": "Forensic examination establishes that despite workforce-wide mobile push multifactor authentication, two executive accounts at a publicly traded SaaS provider were compromised within a single quarter. <span class='fluff-zone'>Corporate investor-relations counsel is concurrently preparing disclosure talking points for next week's earnings release.</span> Evidence confirms that threat actors interposed a real-time Adversary-in-the-Middle (AiTM) reverse proxy on a lookalike domain, relaying interactive credentials and push approvals while harvesting valid authenticated session cookies. Which authentication control is <span class='qual-highlight'>LEAST</span> susceptible to live reverse-proxy token harvesting?",
+    "archaicStem": "Forensic inquiry reveals that, notwithstanding workforce-wide mobile push multifactor authentication, two executive accounts at a SaaS enterprise fell prey to takeover within a single quarter. <span class='fluff-zone'>Meanwhile, executive heralds busy themselves drafting reassuring quarterly remarks for shareholders.</span> The adversaries maintained a live Adversary-in-the-Middle (AiTM) reverse-proxy contrivance upon a counterfeit lookalike domain, relaying credentials and push approvals in real time whilst seizing authenticated session cookies. Which authentication control is <span class='qual-highlight'>LEAST</span> prone to fail against such live reverse-proxy deception?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "LEAST PRONE",
+          "TO FAIL"
+        ],
+        "result": "MOST RELIABLE"
+      }
+    ],
+    "options": [
+      {
+        "text": "Replace standard push alerts with authenticator apps enforcing two-digit number-matching challenge prompts.",
+        "isCorrect": false,
+        "tag": "Prompt-Fatigue-Only Trap — Number-matching stops blind push fatigue, but a deceived user typing the valid number into a live AiTM reverse proxy still hands over the session cookie."
+      },
+      {
+        "text": "Deploy FIDO2/WebAuthn hardware authenticators enforcing cryptographic TLS domain origin binding at login.",
+        "isCorrect": true,
+        "tag": "Correct — FIDO2/WebAuthn binds the cryptographic challenge directly to the authentic TLS origin, causing authentication to fail automatically on any lookalike AiTM proxy domain."
+      },
+      {
+        "text": "Shorten single sign-on idle session timeouts to thirty minutes and require twenty-character passphrases.",
+        "isCorrect": false,
+        "tag": "Wrong-Vector Trap — Longer passphrases and shorter idle timeouts do not stop an AiTM proxy from relaying credentials and immediately abusing the live session cookie."
+      },
+      {
+        "text": "Expand monthly executive phishing simulations paired with mandatory remedial training for credential submitters.",
+        "isCorrect": false,
+        "tag": "Human-Layer-Only Trap — Awareness training helps reduce clicks, but cannot provide deterministic cryptographic protection against sophisticated real-time AiTM proxies."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Phishing-resistant authentication (FIDO2/WebAuthn) cryptographically binds credentials to the legitimate TLS origin so lookalike Adversary-in-the-Middle reverse proxies automatically fail verification, whereas TOTP codes and number-matching pushes can still be relayed live."
+  },
+  {
+    "id": "cat-d5-02",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      1,
+      6
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Governance vs. Technical",
+    "fluff": "Touted in last month's internal newsletter as a model of operational efficiency.",
+    "clue": "During quarterly user access reviews across a commercial bank's core treasury and wire platforms, external SOX auditors rated the control ineffective after observing 99% bulk approvals completed inside ninety seconds; business managers report cryptic technical entitlement strings are unreadable and reviewing hundreds of benign permissions alongside high-risk wire roles causes severe fatigue.",
+    "question": "Which IAM governance redesign <span class='qual-highlight'>MOST</span> directly resolves access-review rubber-stamping?",
+    "plainStem": "During quarterly user access reviews across a commercial bank's core treasury and wire platforms <span class='fluff-zone'>—touted in last month's internal newsletter as a model of operational efficiency—</span> external SOX auditors classified the control as ineffective after observing 99% bulk approvals completed inside ninety seconds, while business managers reported that cryptic technical entitlement strings are unreadable and reviewing hundreds of benign permissions alongside high-risk wire roles causes severe fatigue. Which IAM governance redesign <span class='qual-highlight'>MOST</span> directly resolves access-review rubber-stamping?",
+    "legaleseStem": "External SOX examiners auditing quarterly user entitlement recertifications across a commercial bank's treasury and wire-transfer platforms <span class='fluff-zone'>—recently commended internally for rapid sign-off turnaround—</span> rendered an ineffective-control finding after documenting 99% bulk approvals executed within ninety seconds, citing manager testimony that opaque technical entitlement strings and hundreds of routine permissions bundled alongside high-risk wire authorities induce acute review fatigue. Which IAM governance remedy is <span class='qual-highlight'>MOST</span> effective at restoring substantive recertification assurance?",
+    "archaicStem": "External SOX auditors inspecting quarterly entitlement reviews across a commercial bank's core treasury and wire systems <span class='fluff-zone'>—heralded in an internal circular for swift administrative dispatch—</span> pronounced the safeguard ineffective upon witnessing 99% bulk attestations sealed inside ninety seconds, whilst business stewards protested that cryptic technical strings and hundreds of benign permissions mingled with high-risk wire authorities inflict severe review fatigue. Which IAM governance redesign shall audit leadership deem <span class='qual-highlight'>LEAST</span> deficient?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "LEAST",
+          "DEFICIENT"
+        ],
+        "result": "MOST EFFECTIVE"
+      }
+    ],
+    "options": [
+      {
+        "text": "Increase review frequency from quarterly to monthly so business managers stay familiar with entitlements.",
+        "isCorrect": false,
+        "tag": "Fatigue-Amplifier Trap — Tripling the frequency of opaque, cluttered reviews makes rubber-stamping worse rather than improving review quality."
+      },
+      {
+        "text": "Reassign quarterly business entitlement approvals exclusively to central IT identity administrators for accuracy.",
+        "isCorrect": false,
+        "tag": "Role-Boundary Trap — IT administrators do not know who has a valid business need for treasury access; Data/Business Owners must remain accountable."
+      },
+      {
+        "text": "Translate entitlements into business terms, highlight high-risk or dormant access, and revoke non-responses.",
+        "isCorrect": true,
+        "tag": "Correct — Plain business labels, risk-prioritized queues (toxic/dormant access), and revoke-by-default enforcement restore meaningful Data Owner accountability."
+      },
+      {
+        "text": "Require managers to type an electronic attestation phrase before clicking the bulk approval button.",
+        "isCorrect": false,
+        "tag": "Cosmetic-Friction Trap — Adding a typed attestation phrase still permits blind bulk approval of unreadable technical entitlement strings."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Meaningful access recertification eliminates review fatigue by translating technical permissions into clear business risk descriptions, highlighting dormant or toxic entitlements, and enforcing revoke-by-default on unreviewed items while keeping Data Owners accountable."
+  },
+  {
+    "id": "cat-d5-03",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      4,
+      7
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Double Negatives",
+    "fluff": "An escalation speed initially praised during the morning executive briefing; meanwhile, regional sales managers are pressing IT for reassurance before Friday's quarterly forecast call.",
+    "clue": "During an active credential-compromise investigation, IAM responders disabled a senior sales director's account in the centralized corporate Identity Provider within ten minutes of detection, yet threat hunters still observed the adversary exporting sensitive CRM pipeline records over SaaS REST APIs for three additional hours using previously minted OAuth bearer and refresh tokens.",
+    "question": "Which session-governance control is <span class='qual-highlight'>NOT</span> optional for closing this post-revocation access window?",
+    "plainStem": "During an active credential-compromise investigation, IAM responders disabled a senior sales director's account in the centralized corporate Identity Provider within ten minutes of detection <span class='fluff-zone'>—an escalation speed initially praised during the morning executive briefing—</span> yet threat hunters still observed the adversary exporting sensitive CRM pipeline records over SaaS REST APIs for three additional hours using previously minted OAuth bearer and refresh tokens. <span class='fluff-zone'>Meanwhile, regional sales managers are pressing IT for reassurance before Friday's quarterly forecast call.</span> Which session-governance control is <span class='qual-highlight'>NOT</span> optional for closing this post-revocation access window?",
+    "legaleseStem": "Within ten minutes of confirming credential compromise for a senior sales director, IAM responders disabled the subject's directory object inside the centralized corporate Identity Provider <span class='fluff-zone'>—a containment interval subsequently highlighted in an internal SLA summary—</span> yet forensic telemetry documented three additional hours of unauthorized CRM pipeline extraction over SaaS REST APIs sustained by previously issued OAuth bearer and refresh tokens. <span class='fluff-zone'>Separately, commercial leadership inquired whether the incident will alter Friday's quarterly revenue-forecast slide deck.</span> Which session-lifecycle control is <span class='qual-highlight'>LEAST</span> expendable for closing this post-revocation exposure?",
+    "archaicStem": "Barely ten minutes after detecting a senior sales director's compromised credentials, IAM responders struck the account from active standing within the central Identity Provider <span class='fluff-zone'>—a briskness initially applauded in the morning council—</span> yet threat hunters still beheld the intruder siphoning sensitive CRM pipeline ledgers via SaaS REST APIs for three further hours upon previously minted OAuth bearer and refresh tokens. <span class='fluff-zone'>Elsewhere, regional sales captains clamour for assurances ahead of Friday's quarterly reckoning.</span> Which session-governance safeguard is <span class='qual-highlight'>NOT</span> optional for closing this post-revocation breach?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "NOT",
+          "OPTIONAL"
+        ],
+        "result": "MANDATORY"
+      }
+    ],
+    "options": [
+      {
+        "text": "Enforce short-lived access tokens with centralized refresh-token revocation and Continuous Access Evaluation.",
+        "isCorrect": true,
+        "tag": "Correct — Short access-token lifetimes paired with active refresh-token revocation and CAE signals terminate compromised SaaS sessions in near real time."
+      },
+      {
+        "text": "Mandate stronger password complexity and history policies on the centralized Identity Provider directory.",
+        "isCorrect": false,
+        "tag": "Pre-Compromise Trap — Password policies do nothing to invalidate already-issued stateless bearer and refresh tokens after account disablement."
+      },
+      {
+        "text": "Extend OAuth access-token lifetimes to twenty-four hours to reduce Identity Provider validation load.",
+        "isCorrect": false,
+        "tag": "Opposite-Effect Trap — Longer stateless access-token lifetimes widen the post-revocation exposure window dramatically."
+      },
+      {
+        "text": "Instruct the compromised employee to clear browser cookies manually across all personal mobile devices.",
+        "isCorrect": false,
+        "tag": "Client-Side Myth — Clearing the victim's browser does not revoke tokens already exfiltrated to the attacker's own infrastructure."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Disabling a directory user does not automatically kill stateless federated bearer tokens until they expire. Short access-token lifetimes, centralized refresh-token revocation, and Continuous Access Evaluation (CAE) close the post-revocation gap."
+  },
+  {
+    "id": "cat-d5-04",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      2,
+      8
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Governance vs. Technical",
+    "fluff": "Seeking to accelerate regional supplier onboarding ahead of its autumn logistics expo, a global manufacturing group recently rebranded its partner extranet.",
+    "clue": "A B2B supply-chain portal permits thirty independent partner enterprises to authenticate users via each partner's own SAML 2.0 Identity Provider to manage confidential procurement bids; security architects warn that if one smaller supplier's IdP is compromised, attackers could mint forged SAML assertions claiming executive email identities belonging to a competing manufacturer.",
+    "question": "Which federation trust-boundary control <span class='qual-highlight'>MOST</span> reliably prevents cross-tenant assertion spoofing?",
+    "plainStem": "<span class='fluff-zone'>Seeking to accelerate regional supplier onboarding ahead of its autumn logistics expo, a global manufacturing group recently rebranded its partner extranet.</span> The B2B supply-chain portal permits thirty independent partner enterprises to authenticate users via each partner's own SAML 2.0 Identity Provider to manage confidential procurement bids, and security architects warn that compromising one smaller supplier's IdP would allow attackers to mint forged SAML assertions claiming executive email identities belonging to a competing manufacturer. Which federation trust-boundary control <span class='qual-highlight'>MOST</span> reliably prevents cross-tenant assertion spoofing?",
+    "legaleseStem": "<span class='fluff-zone'>Ahead of an autumn supplier symposium, a global industrial consortium unveiled a refreshed visual identity for its external procurement portal.</span> Thirty independent partner enterprises authenticate directly to this multi-tenant B2B relying party through their respective SAML 2.0 Identity Providers to submit confidential procurement bids, creating an exposure wherein compromise of any single subordinate supplier's IdP could enable forged SAML assertions impersonating executive identities of a rival manufacturer. Which relying-party federation safeguard is <span class='qual-highlight'>PRIMARY</span> against cross-tenant impersonation?",
+    "archaicStem": "<span class='fluff-zone'>Eager to herald its newly adorned partner exchange prior to an autumn trade convocation, a manufacturing house refreshed its outward portal banners.</span> Thirty sovereign supply-chain enterprises authenticate to this multi-tenant procurement portal via their own SAML 2.0 Identity Providers to tender confidential bids, and architects warn that a single subverted supplier IdP might mint counterfeit assertions claiming executive identities belonging to a rival house. Which federation trust-boundary control is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "LEAST",
+          "DISPENSABLE"
+        ],
+        "result": "MOST ESSENTIAL"
+      }
+    ],
+    "options": [
+      {
+        "text": "Distribute one shared enterprise SAML signing certificate across all participating supply-chain partner IdPs.",
+        "isCorrect": false,
+        "tag": "Shared-Trust Catastrophe — Sharing one signing key across all thirty partners lets any single compromised partner forge assertions for every other tenant."
+      },
+      {
+        "text": "Validate the email-domain string typed in the browser login form before redirecting to SAML.",
+        "isCorrect": false,
+        "tag": "Client-Input Trap — Home-realm discovery in the browser only chooses where to redirect; without server-side issuer scoping, an IdP-initiated assertion can still spoof another domain."
+      },
+      {
+        "text": "Require partner organizations to rotate internal Active Directory passwords every sixty days.",
+        "isCorrect": false,
+        "tag": "Off-Target Control — Partner password rotation does not isolate cross-tenant SAML trust boundaries if a partner IdP server itself is compromised."
+      },
+      {
+        "text": "Bind each partner IdP's unique signing certificate strictly to its authorized domain and tenant scope.",
+        "isCorrect": true,
+        "tag": "Correct — Isolating each issuer's unique signing certificate and strictly restricting accepted identity claims to that partner's authorized domains blocks cross-tenant spoofing."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Multi-tenant SAML/OIDC Service Providers must isolate trust per external Identity Provider by validating each issuer's distinct cryptographic signing key and enforcing strict domain/tenant claim scoping so a compromised IdP cannot assert identities outside its own tenant."
+  },
+  {
+    "id": "cat-d5-05",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      1,
+      3
+    ],
+    "difficulty": 3,
+    "lengthTier": "double",
+    "trapType": "Constraint Violation",
+    "fluff": "The proposal is slated for presentation during next week's IT architecture town hall alongside a refreshed operational metrics dashboard.",
+    "clue": "An enterprise maintains two emergency break-glass cloud super-administrator accounts strictly for disaster recovery if its primary federated Identity Provider suffers a prolonged regional outage; an IAM engineer proposes routing break-glass logins through the corporate federated SSO portal so all authentication telemetry stays consolidated in one login path.",
+    "question": "Which governance flaw makes routing break-glass accounts through federated SSO unacceptable?",
+    "plainStem": "An enterprise maintains two emergency 'break-glass' cloud super-administrator accounts strictly for disaster recovery in case its primary federated Identity Provider suffers a prolonged regional outage, yet during a standardization push an IAM engineer proposes routing break-glass logins through the corporate federated SSO portal to consolidate authentication telemetry into one login path. <span class='fluff-zone'>The proposal is slated for presentation during next week's IT architecture town hall alongside a refreshed operational metrics dashboard.</span> Which governance flaw is the <span class='qual-highlight'>PRIMARY</span> reason routing break-glass accounts through federated SSO is unacceptable?",
+    "legaleseStem": "To preserve administrative recovery during a prolonged regional outage of its primary federated Identity Provider, an enterprise maintains two dedicated emergency 'break-glass' cloud super-administrator accounts; however, an IAM standardization proposal recommends routing those break-glass authentications through the corporate federated SSO portal solely to unify login telemetry. <span class='fluff-zone'>Operations managers simultaneously plan to showcase the consolidated telemetry layout at next week's internal engineering forum.</span> Which availability dependency must cloud governance <span class='qual-highlight'>NOT</span> introduce into emergency break-glass architecture?",
+    "archaicStem": "Expressly forged to restore cloud control-plane custody should the primary federated Identity Provider endure a prolonged regional collapse, two emergency 'break-glass' super-administrator accounts are now proposed by an IAM engineer to traverse the corporate federated SSO portal solely to unify sign-in telemetry. <span class='fluff-zone'>The engineer intends to display the tidy unified telemetry charts before next week's architecture convocation.</span> Which architectural flaw renders routing break-glass recovery accounts through federated SSO <span class='qual-highlight'>MOST</span> self-defeating?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "MOST",
+          "SELF-DEFEATING"
+        ],
+        "result": "CIRCULAR AVAILABILITY DEPENDENCY"
+      }
+    ],
+    "options": [
+      {
+        "text": "It creates a circular dependency that locks out emergency recovery whenever the Identity Provider fails.",
+        "isCorrect": true,
+        "tag": "Correct — Break-glass accounts must be cloud-native and independent of federated SSO so admins can still recover the tenant during an IdP outage or misconfiguration."
+      },
+      {
+        "text": "It prevents cloud providers from forwarding break-glass login events to external enterprise SIEM platforms.",
+        "isCorrect": false,
+        "tag": "Factual Error — Cloud control-plane audit logs capture both native and federated sign-ins and stream them to SIEMs."
+      },
+      {
+        "text": "It prohibits protecting emergency cloud accounts with hardware-backed FIDO2 multifactor authentication tokens.",
+        "isCorrect": false,
+        "tag": "Factual Error — Hardware FIDO2 tokens work on both federated and cloud-native break-glass accounts."
+      },
+      {
+        "text": "It forces security teams to store break-glass credentials inside unencrypted shared operations spreadsheets.",
+        "isCorrect": false,
+        "tag": "False-Causality Trap — Credential vaulting and split-custody storage are independent of whether an account uses federated SSO."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Emergency break-glass accounts must remain cloud-native and decoupled from federated SSO to eliminate circular availability dependencies during an Identity Provider outage, compensated by hardware MFA, split-custody vaulting, and immediate high-severity alerting."
+  },
+  {
+    "id": "cat-d5-06",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      7,
+      1
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Governance vs. Technical",
+    "fluff": "Engineering leadership credits its flat operational culture for shipping forty-two minor feature releases over the last two quarters.",
+    "clue": "A cloud-native fintech assigns thirty senior site-reliability engineers permanent, standing Global Administrator privileges across production cloud accounts around the clock; an external security review flags that compromising any single engineer's laptop outside maintenance windows would immediately expose production encryption keys, IAM policies, and backups.",
+    "question": "Which Privileged Access Management redesign <span class='qual-highlight'>MOST</span> directly eliminates standing privilege exposure?",
+    "plainStem": "A cloud-native fintech currently assigns thirty senior site-reliability engineers permanent, standing Global Administrator privileges across production cloud accounts around the clock. <span class='fluff-zone'>Engineering leadership credits its flat operational culture for shipping forty-two minor feature releases over the last two quarters.</span> An external security review flags that compromising any single engineer's laptop outside maintenance windows would immediately expose production encryption keys, IAM policies, and backups. Which Privileged Access Management redesign <span class='qual-highlight'>MOST</span> directly eliminates standing privilege exposure?",
+    "legaleseStem": "Under current cloud-operations practice at a fintech issuer, thirty senior site-reliability engineers retain perpetual, twenty-four-hour standing Global Administrator authority across production cloud accounts. <span class='fluff-zone'>Internal delivery reports cite this informal operating model while celebrating forty-two incremental product releases across two quarters.</span> An independent security assessment warns that compromise of any single engineer's workstation outside approved maintenance windows would immediately expose production encryption keys, IAM policies, and immutable backups. Which Privileged Access Management control is <span class='qual-highlight'>PRIMARY</span> for eliminating this standing super-administrator blast radius?",
+    "archaicStem": "Thirty senior site-reliability engineers presently wield perpetual, round-the-clock standing Global Administrator authority across a cloud-native fintech's production accounts. <span class='fluff-zone'>Product officers meantime extol their unencumbered engineering ethos after dispatching forty-two minor feature updates in half a year.</span> Independent assessors warn that the subverting of even one engineer's workstation beyond maintenance hours would instantly lay bare production cryptographic keys, IAM policies, and backups. Which Privileged Access Management safeguard is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "LEAST",
+          "DISPENSABLE"
+        ],
+        "result": "MOST ESSENTIAL (JUST-IN-TIME PAM)"
+      }
+    ],
+    "options": [
+      {
+        "text": "Require all thirty engineers to rotate their permanent Global Administrator passphrases every thirty days.",
+        "isCorrect": false,
+        "tag": "Standing-Privilege Trap — Password rotation does not shrink the 24/7 standing privilege blast radius if an active workstation or session token is hijacked."
+      },
+      {
+        "text": "Enforce Just-in-Time privileged elevation with approval workflows, time-bound sessions, vaulting, and session recording.",
+        "isCorrect": true,
+        "tag": "Correct — Zero Standing Privileges (JIT PAM) keeps routine accounts unprivileged and grants audited, time-boxed elevation only when justified and approved."
+      },
+      {
+        "text": "Transfer all thirty standing Global Administrator entitlements exclusively to engineering directors rather than engineers.",
+        "isCorrect": false,
+        "tag": "Wrong-Target Trap — Moving standing root privileges to executives increases phishing value while forcing awkward workarounds for actual operations."
+      },
+      {
+        "text": "Restrict cloud console logins to corporate VPN exit IP addresses while maintaining permanent admin roles.",
+        "isCorrect": false,
+        "tag": "Perimeter-Only Trap — A compromised corporate laptop already rides the VPN and still wields full 24/7 standing admin rights."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Modern Privileged Access Management enforces Zero Standing Privileges through Just-in-Time (JIT) elevation, approval workflows, time-bound tokens, credential vaulting, and full session recording—minimizing the attack window of high-impact administrative roles."
+  },
+  {
+    "id": "cat-d5-07",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      8,
+      7
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Governance vs. Technical",
+    "fluff": "Built across four cloud-migration waves over the last three years; product managers separately worry that credential cleanup could distract developers from next sprint's minor UI refresh.",
+    "clue": "An enterprise IAM audit discovers over 450 non-human service accounts and long-lived static API keys embedded across CI/CD build pipelines and microservices; most hold broad cloud wildcard permissions, lack any recorded human owner, and have not been rotated since deployment three years ago.",
+    "question": "Which governance strategy <span class='qual-highlight'>BEST</span> brings non-human machine identities under durable IAM lifecycle control?",
+    "plainStem": "An enterprise IAM audit discovers over 450 non-human service accounts and long-lived static API keys embedded across CI/CD build pipelines and microservices <span class='fluff-zone'>(built across four cloud-migration waves over the last three years)</span> where most machine identities hold broad cloud wildcard permissions, lack any recorded human owner, and have not been rotated in three years. <span class='fluff-zone'>Product managers separately worry that credential cleanup could distract developers from next sprint's minor UI refresh.</span> Which governance strategy <span class='qual-highlight'>BEST</span> brings non-human machine identities under durable IAM lifecycle control?",
+    "legaleseStem": "An enterprise identity audit has cataloged over 450 non-human service accounts and static long-lived API keys embedded throughout automated CI/CD pipelines and production microservices <span class='fluff-zone'>(provisioned incrementally during four multi-year cloud-migration waves)</span> confirming that most machine principals carry broad wildcard cloud permissions, possess no accountable human custodian, and have remained unrotated for three years. <span class='fluff-zone'>Concurrently, application product leads expressed concern over unrelated user-interface sprint deadlines.</span> Which IAM governance framework is <span class='qual-highlight'>MOST</span> durable for remediating ownerless static machine credentials?",
+    "archaicStem": "Enterprise auditors have unearthed upward of 450 non-human service accounts and static API keys entrenched across CI/CD build pipelines and microservices <span class='fluff-zone'>(accumulated across four successive cloud-migration campaigns)</span> wherein most machine identities wield sweeping wildcard permissions, acknowledge no accountable human steward, and have endured unrotated for three full years. <span class='fluff-zone'>Product overseers meanwhile fret lest remediation divert craftspersons from an upcoming cosmetic interface release.</span> Which non-human identity lifecycle discipline is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "LEAST",
+          "DISPENSABLE"
+        ],
+        "result": "MOST ESSENTIAL"
+      }
+    ],
+    "options": [
+      {
+        "text": "Consolidate all 450 microservices onto three shared enterprise service keys to simplify quarterly rotation.",
+        "isCorrect": false,
+        "tag": "Blast-Radius Trap — Consolidating onto shared keys destroys per-service accountability and turns any single service leak into a platform-wide compromise."
+      },
+      {
+        "text": "Exempt automated CI/CD service identities from periodic access reviews to prevent unintended build outages.",
+        "isCorrect": false,
+        "tag": "Blind-Spot Trap — Exempting non-human identities—which often outnumber human accounts and hold higher privileges—leaves permanent shadow attack paths."
+      },
+      {
+        "text": "Assign accountable human owners, enforce least-privilege scopes, adopt short-lived workload identity tokens, and audit usage.",
+        "isCorrect": true,
+        "tag": "Correct — Establishes named ownership, tight least-privilege scoping, and ephemeral OIDC workload federation/vaulting instead of static long-lived API keys."
+      },
+      {
+        "text": "Store all existing static API keys inside a restricted internal wiki page monitored by quarterly audits.",
+        "isCorrect": false,
+        "tag": "Secrets-Sprawl Trap — Wikis are not secrets vaults, and storing static wildcard keys centrally fails to fix over-privileging or key longevity."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Non-human identity governance requires assigning an accountable human owner to every service identity, enforcing granular least-privilege scopes, replacing static secrets with short-lived federated workload identities or automated vaults, and auditing lifecycle usage."
+  },
+  {
+    "id": "cat-d5-08",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      3
+    ],
+    "difficulty": 3,
+    "lengthTier": "double",
+    "trapType": "Constraint Violation",
+    "fluff": "Facility planners are simultaneously finalizing lobby lighting upgrades and branded visitor lanyards for the main campus entrance.",
+    "clue": "A sovereign pharmaceutical research facility is calibrating biometric iris scanners guarding its restricted bio-containment laboratory where excluding unauthorized impostors is paramount; physical security leadership accepts occasional legitimate-scientist retry friction provided impostor admission probability stays minimized and printed high-resolution iris photos are rejected.",
+    "question": "Which biometric configuration <span class='qual-highlight'>BEST</span> meets both sensitivity and anti-spoofing constraints?",
+    "plainStem": "A sovereign pharmaceutical research facility is calibrating biometric iris scanners guarding its restricted bio-containment laboratory where excluding unauthorized impostors is paramount, and physical security leadership accepts occasional legitimate-scientist retry friction as long as impostor admission probability stays minimized and printed high-resolution iris photos are rejected. <span class='fluff-zone'>Facility planners are simultaneously finalizing lobby lighting upgrades and branded visitor lanyards for the main campus entrance.</span> Which biometric configuration <span class='qual-highlight'>BEST</span> meets both sensitivity and anti-spoofing constraints?",
+    "legaleseStem": "Physical-security governance for a sovereign pharmaceutical bio-containment laboratory requires calibrating biometric iris scanners so that unauthorized impostor admission is strictly minimized and high-resolution photographic presentation spoofing is rejected, while formally tolerating occasional legitimate-scientist retry delays. <span class='fluff-zone'>Campus facilities staff are independently completing lobby illumination retrofits and redesigned visitor lanyards at the public reception wing.</span> Which biometric access-control configuration is <span class='qual-highlight'>MOST</span> appropriate under these high-assurance tolerances?",
+    "archaicStem": "Tasked with barring unauthorized impostors from a sovereign pharmaceutical bio-containment chamber, physical-security stewards are calibrating biometric iris scanners to keep impostor admission minimal and foil high-resolution printed iris photographs, willingly bearing modest retry inconvenience for legitimate scientists. <span class='fluff-zone'>Campus wardens separately oversee decorative lobby lanterns and freshly embossed visitor badges at the outer gate.</span> Which high-security biometric calibration shall physical-security leadership deem <span class='qual-highlight'>BEST</span>?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "BEST",
+          "HIGH-SECURITY BIOMETRIC"
+        ],
+        "result": "MINIMIZE FAR + LIVENESS DETECTION"
+      }
+    ],
+    "options": [
+      {
+        "text": "Loosen matching sensitivity to minimize the False Rejection Rate so scientists never face retry delays.",
+        "isCorrect": false,
+        "tag": "Constraint Violation — Minimizing FRR (Type I error) loosens matching thresholds and raises False Acceptance Rate (FAR), letting impostors into a restricted lab."
+      },
+      {
+        "text": "Tighten sensitivity strictly to the Crossover Error Rate while disabling secondary presentation-attack sensors.",
+        "isCorrect": false,
+        "tag": "CER-Misuse Trap — CER is a benchmark for comparing competing biometric devices, not the optimal operating threshold for a high-security vault—and disabling liveness invites photo spoofing."
+      },
+      {
+        "text": "Replace iris scanners entirely with magnetic-stripe proximity badges to eliminate false rejection anomalies.",
+        "isCorrect": false,
+        "tag": "Downgrade Trap — Magnetic-stripe badges are trivially cloned or shared and fail high-assurance identity binding."
+      },
+      {
+        "text": "Tighten matching sensitivity to minimize False Acceptance Rate paired with active physiological liveness detection.",
+        "isCorrect": true,
+        "tag": "Correct — High-security zones minimize FAR (Type II error) while accepting slightly higher FRR, and liveness detection defeats photographic presentation attacks."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Biometric systems trade off False Rejection Rate (Type I) against False Acceptance Rate (Type II). High-assurance environments tighten thresholds to minimize FAR and layer physiological liveness detection to block presentation spoofing."
+  },
+  {
+    "id": "cat-d5-09",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      4,
+      2
+    ],
+    "difficulty": 3,
+    "lengthTier": "double",
+    "trapType": "Governance vs. Technical",
+    "fluff": "Clinical IT recently rolled out a refreshed dark-mode physician portal interface that earned high usability marks in a quarterly nurse survey.",
+    "clue": "A national hospital network needs dynamic authorization across its electronic health record platform to prevent unauthorized snooping on VIP and off-shift patient records; policies must simultaneously evaluate clinician specialty, assigned hospital ward, active shift schedule, managed device health, and patient consent flags without creating thousands of static roles.",
+    "question": "Which access-control architecture <span class='qual-highlight'>BEST</span> satisfies these dynamic multi-variable policy rules?",
+    "plainStem": "A national hospital network requires dynamic authorization across its electronic health record platform to prevent unauthorized snooping on VIP and off-shift patient records. <span class='fluff-zone'>Clinical IT recently rolled out a refreshed dark-mode physician portal interface that earned high usability marks in a quarterly nurse survey.</span> Policies must simultaneously evaluate the clinician's specialty, assigned hospital ward, active shift schedule, managed device health, and patient consent flags without creating thousands of static roles. Which access-control architecture <span class='qual-highlight'>BEST</span> satisfies these dynamic multi-variable policy rules?",
+    "legaleseStem": "Authorization enforcement across a national hospital network's electronic health record system must prevent unauthorized access to VIP and off-shift patient records while strictly prohibiting static role proliferation. <span class='fluff-zone'>Hospital informatics teams recently deployed a redesigned dark-mode clinician interface that received favorable quarterly usability feedback.</span> Access decisions must concurrently evaluate clinician specialty, assigned ward, active shift schedule, managed endpoint compliance state, and patient consent flags at runtime. Which access-control model is <span class='qual-highlight'>MOST</span> capable of enforcing these concurrent dynamic policy criteria?",
+    "archaicStem": "To curb unauthorized prying into VIP and off-shift patient dossiers across a national hospital network's electronic health record platform, authorization rules must avoid spawning thousands of rigid static roles. <span class='fluff-zone'>Hospital clerks recently celebrated a newly styled clinician display interface praised in a quarterly nursing poll.</span> Instead, each access adjudication must weigh clinician specialty, assigned ward, active shift hours, managed device health, and patient consent flags simultaneously. Which dynamic multi-variable access paradigm shall architects deem <span class='qual-highlight'>BEST</span>?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "BEST",
+          "DYNAMIC MULTI-VARIABLE"
+        ],
+        "result": "ATTRIBUTE-BASED ACCESS CONTROL (ABAC)"
+      }
+    ],
+    "options": [
+      {
+        "text": "Attribute-Based Access Control evaluating dynamic rules across subject, object, action, and environmental attributes.",
+        "isCorrect": true,
+        "tag": "Correct — ABAC natively combines user specialty, ward, shift time, device posture, and record consent attributes at decision time without role explosion."
+      },
+      {
+        "text": "Pure Role-Based Access Control creating separate static roles for every ward, shift, and specialty permutation.",
+        "isCorrect": false,
+        "tag": "Role-Explosion Trap — Encoding shift times, wards, and device states into static RBAC roles creates thousands of unmanageable roles, violating the stem constraint."
+      },
+      {
+        "text": "Discretionary Access Control allowing individual attending physicians to maintain ad-hoc file access lists.",
+        "isCorrect": false,
+        "tag": "Governance-Loss Trap — DAC delegates inconsistent ad-hoc sharing to individuals and cannot centrally enforce shift-hour or device-posture policies."
+      },
+      {
+        "text": "Mandatory Access Control relying exclusively on static military clearance levels enforced by kernel labels.",
+        "isCorrect": false,
+        "tag": "Rigidity Trap — Static hierarchical clearance labels do not dynamically evaluate hospital shift schedules, device health, or patient consent flags."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Attribute-Based Access Control (ABAC) evaluates fine-grained policies combining subject, resource, action, and environmental attributes dynamically—solving complex context-aware authorization without the role explosion of pure RBAC."
+  },
+  {
+    "id": "cat-d5-10",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      8,
+      4
+    ],
+    "difficulty": 3,
+    "lengthTier": "double",
+    "trapType": "Governance vs. Technical",
+    "fluff": "Recently recognized for its mobile brokerage interface ahead of peak tax season.",
+    "clue": "A digital wealth platform must let customers authorize third-party tax-preparation apps to read annual dividend statements via API without ever sharing brokerage passwords, while internal mobile apps simultaneously require verifiable federated user identity assertions confirming exactly who logged in.",
+    "question": "Which open-standards pairing <span class='qual-highlight'>MOST</span> accurately separates delegated API authorization from user authentication?",
+    "plainStem": "A digital wealth platform <span class='fluff-zone'>(recently recognized for its mobile brokerage interface ahead of peak tax season)</span> wants customers to authorize third-party tax-preparation apps to read annual dividend statements via API without ever sharing their brokerage passwords, while internal mobile apps simultaneously require verifiable federated user identity assertions confirming exactly who logged in. Which open-standards pairing <span class='qual-highlight'>MOST</span> accurately separates delegated API authorization from user authentication?",
+    "legaleseStem": "A regulated digital wealth platform <span class='fluff-zone'>(recently commended in retail-banking press for its mobile brokerage layout ahead of tax filing season)</span> must enable customers to grant scoped third-party tax-preparation applications API read access to annual dividend statements without credential disclosure, while simultaneously supplying internal mobile applications with cryptographically verifiable federated assertions of authenticated user identity. Which open-standards alignment <span class='qual-highlight'>BEST</span> avoids token-conflation vulnerabilities?",
+    "archaicStem": "A digital wealth house <span class='fluff-zone'>(lately acclaimed for its handsome mobile brokerage ledger on the eve of tax season)</span> must empower patrons to grant third-party tax applications scoped API access to annual dividend records without divulging brokerage passwords, whilst internal mobile apps concurrently demand verifiable federated proof of exactly who signed in. Which standards separation is <span class='qual-highlight'>MOST</span> accurate?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "MOST",
+          "ACCURATE"
+        ],
+        "result": "OAUTH 2.0 (AUTHORIZATION) + OIDC (AUTHENTICATION)"
+      }
+    ],
+    "options": [
+      {
+        "text": "Use OAuth 2.0 alone as both the delegated authorization standard and standalone user authentication proof.",
+        "isCorrect": false,
+        "tag": "Token-Conflation Trap — OAuth 2.0 is an authorization framework, not an authentication protocol; treating raw access tokens as identity proof creates serious security flaws."
+      },
+      {
+        "text": "Use OAuth 2.0 for scoped API delegation and layer OpenID Connect for verifiable user authentication.",
+        "isCorrect": true,
+        "tag": "Correct — OAuth 2.0 issues scoped access tokens for delegated API access without password sharing, while OIDC adds signed ID tokens specifically for user authentication."
+      },
+      {
+        "text": "Use RADIUS accounting packets to govern external third-party tax API permissions across mobile clients.",
+        "isCorrect": false,
+        "tag": "Wrong-Domain Protocol — RADIUS is a network-access AAA protocol (VPN/802.1X), not a modern web/mobile API delegation standard."
+      },
+      {
+        "text": "Use Kerberos service tickets issued directly over public internet connections to external tax-prep vendors.",
+        "isCorrect": false,
+        "tag": "Wrong-Environment Trap — Kerberos is designed for trusted internal enterprise domains with direct KDC reachability, not federated public internet API delegation."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "OAuth 2.0 governs scoped delegated authorization (granting apps access without exposing passwords), while OpenID Connect (OIDC) layers standardized, cryptographically signed authentication (ID tokens) on top of OAuth 2.0."
+  },
+  {
+    "id": "cat-d5-11",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      1,
+      2
+    ],
+    "difficulty": 3,
+    "lengthTier": "double",
+    "trapType": "Process Chronology",
+    "fluff": "Agency communications staff are concurrently scheduling the governor's ribbon-cutting press event and finalizing multilingual landing-page graphics.",
+    "clue": "A state workforce agency is launching an online unemployment-benefits portal disbursing $400 million annually directly to verified citizens; fraud investigators warn organized crime rings use stolen personal data from prior retail breaches to register synthetic accounts and bind their own MFA apps before legitimate citizens enroll.",
+    "question": "Which upfront IAM lifecycle stage <span class='qual-highlight'>FIRST</span> prevents fraudulent account creation before authentication occurs?",
+    "plainStem": "A state workforce agency is launching an online unemployment-benefits portal that will disburse $400 million annually directly to verified citizens, and fraud investigators warn that organized crime rings use stolen personal data from prior retail breaches to register synthetic accounts and bind their own MFA apps before legitimate citizens enroll. <span class='fluff-zone'>Agency communications staff are concurrently scheduling the governor's ribbon-cutting press event and finalizing multilingual landing-page graphics.</span> Which upfront IAM lifecycle stage <span class='qual-highlight'>FIRST</span> prevents fraudulent account creation before authentication occurs?",
+    "legaleseStem": "Disbursing $400 million annually directly to verified citizens via a new state unemployment-benefits portal exposes the agency to organized fraud syndicates that exploit breached retail personal data to register synthetic accounts and bind attacker-controlled MFA authenticators before genuine claimants enroll. <span class='fluff-zone'>Public-affairs coordinators are simultaneously arranging the governor's launch ceremony and updated multilingual web banners.</span> Which upfront IAM lifecycle phase is <span class='qual-highlight'>FIRST</span> required to establish high assurance that an online applicant matches a real-world individual prior to credential issuance?",
+    "archaicStem": "Ere strong authenticators be bound to newly enrolled citizen accounts on a state unemployment-benefits portal disbursing $400 million annually, fraud investigators warn that criminal syndicates wield stolen retail-breach dossiers to register synthetic identities and affix their own MFA devices before rightful citizens enroll. <span class='fluff-zone'>Public heralds meantime prepare the governor's ribbon-cutting ceremony and newly illustrated portal banners.</span> Which foundational IAM lifecycle stage must governance enforce <span class='qual-highlight'>FIRST</span>?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "ENFORCE",
+          "FIRST"
+        ],
+        "result": "IDENTITY PROOFING & REGISTRATION"
+      }
+    ],
+    "options": [
+      {
+        "text": "Enforce FIDO2 hardware MFA on all subsequent portal sign-ins after initial self-service enrollment completes.",
+        "isCorrect": false,
+        "tag": "Wrong-Stage Trap — Strong MFA only proves the same attacker holds the key they bound during fraudulent registration; it cannot catch a fake identity upfront."
+      },
+      {
+        "text": "Shorten web portal idle session timeouts to fifteen minutes and enforce breached-password screening.",
+        "isCorrect": false,
+        "tag": "Post-Enrollment Trap — Session timeouts and password hygiene protect valid accounts, not initial synthetic account registration."
+      },
+      {
+        "text": "Implement rigorous identity proofing and registration verification aligned to high Identity Assurance Levels.",
+        "isCorrect": true,
+        "tag": "Correct — NIST SP 800-63A Identity Proofing (IAL2/IAL3) verifies the applicant's real-world identity and blocks synthetic impersonation before credentials are ever issued."
+      },
+      {
+        "text": "Execute quarterly user access recertification reviews across existing citizen benefit portal accounts.",
+        "isCorrect": false,
+        "tag": "Too-Late Trap — Quarterly reviews occur months after fraudulent benefits have already been disbursed."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Authentication proves a user controls a credential, whereas identity proofing during initial registration proves the credential belongs to the genuine real-world individual. High-value portals require strong upfront identity proofing (IAL) before issuing authenticators."
+  },
+  {
+    "id": "cat-d5-12",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      1,
+      6
+    ],
+    "difficulty": 3,
+    "lengthTier": "double",
+    "trapType": "Governance vs. Technical",
+    "fluff": "The rapidly expanding retail group recently opened twelve flagship stores and reorganized its regional merchandising teams; store directors have also complained about unrelated printer-queue delays at the service desk.",
+    "clue": "An annual compliance audit identifies 64 active accounts belonging to departed contractors plus 38 transferred employees still holding legacy payroll-write privileges because IT relies on manual help-desk emails from busy managers to revoke or modify entitlements upon role transfers or contract completion.",
+    "question": "Which governance redesign <span class='qual-highlight'>MOST</span> sustainably eliminates both orphaned accounts and privilege creep?",
+    "plainStem": "During an annual compliance audit, auditors identify 64 active accounts belonging to departed contractors plus 38 transferred employees still holding legacy payroll-write privileges. <span class='fluff-zone'>The rapidly expanding retail group recently opened twelve flagship stores and reorganized its regional merchandising teams.</span> Investigation reveals IT relies on manual help-desk emails from busy managers to revoke or modify entitlements whenever staff transfer departments or complete contracts. <span class='fluff-zone'>Store directors have also complained about unrelated printer-queue delays at the service desk.</span> Which governance redesign <span class='qual-highlight'>MOST</span> sustainably eliminates both orphaned accounts and privilege creep?",
+    "legaleseStem": "Annual statutory compliance testing identified 64 active directory accounts belonging to departed third-party contractors alongside 38 internally transferred employees retaining obsolete payroll-write entitlements. <span class='fluff-zone'>Over the preceding fiscal year, the retail enterprise opened twelve flagship outlets and realigned regional merchandising territories.</span> Root-cause review confirms IT provisioning relies upon ad-hoc manual help-desk emails from department managers whenever transfers or contract terminations occur. <span class='fluff-zone'>Branch leadership separately logged service-desk complaints regarding point-of-sale receipt printer queues.</span> Which IAM lifecycle governance control is <span class='qual-highlight'>MOST</span> durable for eliminating orphaned accounts and accumulated privilege creep?",
+    "archaicStem": "An annual compliance reckoning has exposed 64 active accounts belonging to departed contractors alongside 38 transferred staff still retaining legacy payroll-write authority. <span class='fluff-zone'>The thriving retail house lately inaugurated twelve flagship storefronts and reshuffled its regional merchandising guilds.</span> Inquiry reveals that IT depends upon manual help-desk dispatches from overburdened managers to strip or amend entitlements whenever personnel transfer roles or conclude contracts. <span class='fluff-zone'>Store stewards have likewise grumbled over unrelated printer-queue tardiness at the service desk.</span> Which identity lifecycle governance redesign is <span class='qual-highlight'>PRIMARY</span> to prevent orphaned accounts and privilege creep?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "PRIMARY",
+          "PREVENT ORPHAN & CREEP"
+        ],
+        "result": "HR-DRIVEN AUTOMATED JML + PERIODIC REVIEWS"
+      }
+    ],
+    "options": [
+      {
+        "text": "Send quarterly reminder emails urging department managers to submit help-desk tickets promptly for transfers.",
+        "isCorrect": false,
+        "tag": "Manual-Process Trap — Relying on busy managers to remember ad-hoc manual emails is the exact fragile workflow causing orphaned accounts today."
+      },
+      {
+        "text": "Disable any user account automatically after seven days without outbound email activity.",
+        "isCorrect": false,
+        "tag": "Operational-Disruption Trap — Auto-disabling after seven quiet days locks out vacationing staff, field technicians, and service accounts while missing active transferred insiders."
+      },
+      {
+        "text": "Enforce stricter twenty-character password rotation policies across all contractor and finance user accounts.",
+        "isCorrect": false,
+        "tag": "Wrong-Control Trap — Password complexity does not remove obsolete payroll privileges or deprovision departed contractors."
+      },
+      {
+        "text": "Integrate IAM provisioning directly with authoritative HR and vendor records paired with scheduled recertification.",
+        "isCorrect": true,
+        "tag": "Correct — Authoritative HR/VMS-driven Joiner-Mover-Leaver automation revokes obsolete permissions upon role transfer or contract end, verified by periodic reviews."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Preventing orphaned accounts and privilege creep sustainably requires tying automated IAM provisioning/deprovisioning directly to authoritative HR and vendor-management systems (Joiner-Mover-Leaver lifecycle), reinforced by periodic access recertification."
+  },
+  {
+    "id": "cat-d5-13",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      4,
+      7
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Constraint Violation",
+    "fluff": "The security operations center had just received an internal excellence award following last quarter's ransomware tabletop exercise.",
+    "clue": "During an internal Active Directory intrusion, adversaries used a compromised standard workstation to harvest Service Principal Name (SPN) Kerberos tickets, cracked a weak SQL service-account password offline, escalated to Domain Admin, and extracted the domain's `krbtgt` hash to forge Golden Tickets across the entire forest.",
+    "question": "Which combined IAM remediation sequence <span class='qual-highlight'>MOST</span> completely evicts Golden Ticket persistence and prevents repeat Kerberoasting?",
+    "plainStem": "Incident responders investigating an internal Active Directory intrusion confirm adversaries used a compromised standard workstation to harvest Service Principal Name (SPN) Kerberos tickets and crack a weak SQL service-account password offline. <span class='fluff-zone'>The security operations center had just received an internal excellence award following last quarter's ransomware tabletop exercise.</span> Using that cracked service account, the attacker escalated to Domain Admin and extracted the domain's `krbtgt` hash, enabling forged Golden Tickets across the entire forest. Which combined IAM remediation sequence <span class='qual-highlight'>MOST</span> completely evicts Golden Ticket persistence and prevents repeat Kerberoasting?",
+    "legaleseStem": "Following an internal Active Directory intrusion in which adversaries exploited a compromised workstation to harvest Service Principal Name (SPN) Kerberos tickets and crack a weak SQL service-account credential offline, forensic logs confirm escalation to Domain Admin. <span class='fluff-zone'>Incident leadership had recently been recognized internally after completing last quarter's routine tabletop readiness drill.</span> Evidence further establishes exfiltration of the domain's `krbtgt` password hash, enabling forest-wide forged Golden Ticket persistence because Active Directory retains both current and prior `krbtgt` keys. Which combined IAM remediation sequence is <span class='qual-highlight'>MOST</span> complete for evicting Golden Tickets and preventing repeat Kerberoasting?",
+    "archaicStem": "Having harvested Service Principal Name (SPN) Kerberos tickets from a compromised workstation and cracked a weak SQL service-account password offline, intruders within an enterprise Active Directory ascended to Domain Admin. <span class='fluff-zone'>Only weeks prior, the watchmen of the security operations center had earned commendation in a quarterly tabletop drill.</span> Thereupon the adversaries seized the domain's `krbtgt` hash to forge forest-wide Golden Tickets, which a solitary `krbtgt` reset leaves valid through prior-key history. Which combined Active Directory remediation discipline must responders <span class='qual-highlight'>NOT</span> omit?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "NOT",
+          "OMIT"
+        ],
+        "result": "DOUBLE KRBTGT RESET + gMSA / AES HARDENING"
+      }
+    ],
+    "options": [
+      {
+        "text": "Rotate the krbtgt password twice with replication intervals and migrate service accounts to gMSAs.",
+        "isCorrect": true,
+        "tag": "Correct — Active Directory retains the current and previous krbtgt hash, so two spaced resets invalidate all forged Golden Tickets, while gMSAs with strong 120-char random keys defeat Kerberoasting."
+      },
+      {
+        "text": "Reset the krbtgt password once immediately and enforce standard user password complexity across workstations.",
+        "isCorrect": false,
+        "tag": "Single-Reset Trap — Because Active Directory still honors the previous krbtgt hash after a single reset, existing forged Golden Tickets remain valid."
+      },
+      {
+        "text": "Disable Kerberos authentication enterprise-wide and force all Windows servers back to NTLMv1 authentication.",
+        "isCorrect": false,
+        "tag": "Severe-Downgrade Trap — NTLMv1 is cryptographically broken and far more vulnerable to relay and offline cracking than hardened Kerberos."
+      },
+      {
+        "text": "Block outbound internet traffic from domain controllers while retaining existing static SQL service passwords.",
+        "isCorrect": false,
+        "tag": "Incomplete-Eradication Trap — Does not evict active internal Golden Tickets or replace the weak crackable SQL SPN credential."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Evicting Kerberos Golden Ticket persistence requires resetting the `krbtgt` account password twice (spaced for AD replication and ticket lifetime) to flush both current and previous hashes, while migrating SPN services to Group Managed Service Accounts (gMSAs) with AES defeats Kerberoasting."
+  },
+  {
+    "id": "cat-d5-14",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      7,
+      1
+    ],
+    "difficulty": 3,
+    "lengthTier": "double",
+    "trapType": "Governance vs. Technical",
+    "fluff": "A convenience habit inherited from the legacy ERP vendor's initial deployment; senior finance leadership separately asked whether the database server's storage arrays are due for capacity expansion.",
+    "clue": "During forensic review of an unauthorized payroll-table export, investigators discover seven database administrators routinely connected directly via one shared `db_root` login from jump hosts, leaving logs unable to prove which individual executed the export command.",
+    "question": "Which IAM redesign <span class='qual-highlight'>BEST</span> restores individual accountability while supporting necessary administrative work?",
+    "plainStem": "During forensic review of an unauthorized payroll-table export, investigators discover that seven database administrators routinely connected directly via one shared `db_root` login from jump hosts <span class='fluff-zone'>—a convenience habit inherited from the legacy ERP vendor's initial deployment—</span> so audit logs cannot prove which individual executed the export command. <span class='fluff-zone'>Senior finance leadership separately asked whether the database server's storage arrays are due for capacity expansion.</span> Which IAM redesign <span class='qual-highlight'>BEST</span> restores individual accountability while supporting necessary administrative work?",
+    "legaleseStem": "Post-incident forensic examination of an unauthorized payroll-table export reveals that seven database administrators routinely authenticated from jump hosts using a single generic `db_root` credential <span class='fluff-zone'>—an operational shortcut retained since the legacy ERP vendor's original installation—</span> rendering database audit trails incapable of attributing the export command to a specific natural person. <span class='fluff-zone'>Finance controllers independently requested a quarterly forecast covering database disk-array capacity expansion.</span> Which IAM remediation is <span class='qual-highlight'>PRIMARY</span> for restoring non-repudiable individual accountability without halting administration?",
+    "archaicStem": "Forensic scrutiny of an illicit payroll-table export reveals that seven database administrators habitually entered from jump hosts under a single shared `db_root` login <span class='fluff-zone'>—a convenient custom bequeathed by the legacy ERP vendor's founding installation—</span> whereby collective root credentials obliterate individual audit attribution for the export command. <span class='fluff-zone'>Treasury officers separately enquired whether the database storage arrays await capacity enlargement next fiscal quarter.</span> Which individual-accountability control shall governance deem <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "LEAST",
+          "DISPENSABLE"
+        ],
+        "result": "MOST ESSENTIAL"
+      }
+    ],
+    "options": [
+      {
+        "text": "Rotate the shared db_root password weekly and email the new value exclusively to senior DBAs.",
+        "isCorrect": false,
+        "tag": "Shared-Account Trap — Rotating a shared password still leaves seven people logging in as the same anonymous identity with zero individual attribution."
+      },
+      {
+        "text": "Mandate unique named administrator accounts with audited privilege elevation or vaulted PAM checkout tracking.",
+        "isCorrect": true,
+        "tag": "Correct — Unique individual logins paired with audited elevation (`sudo`/RBAC) or PAM credential checkout tie every privileged command cleanly to one accountable person."
+      },
+      {
+        "text": "Disable database query audit logging during routine maintenance windows to reduce log correlation ambiguity.",
+        "isCorrect": false,
+        "tag": "Audit-Destruction Trap — Turning off audit logs eliminates visibility completely and violates compliance and forensic readiness."
+      },
+      {
+        "text": "Require all seven DBAs to sign an annual statement promising to log commands in a notebook.",
+        "isCorrect": false,
+        "tag": "Honor-System Trap — Manual self-reported notebooks are easily falsified by a malicious insider and cannot satisfy non-repudiation or accountability."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Accountability—the cornerstone of IAAA governance—requires unique personal identification so every privileged action maps unambiguously to a single individual via named accounts, audited elevation, or PAM vaulted checkout."
+  },
+  {
+    "id": "cat-d5-15",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      1,
+      7
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Constraint Violation",
+    "fluff": "Following an internal workplace-modernization survey in which branch agents complained about routine IT friction, a global insurance carrier formed a cross-functional user-experience task force.",
+    "clue": "Help-desk analytics at a global insurance carrier show 40% of support calls stem from legacy 90-day forced password resets; while modernizing its authentication standard to NIST SP 800-63B, compliance auditors question whether retiring arbitrary 90-day expiration weakens defenses against credential-stuffing and brute-force attacks.",
+    "question": "Which modernized credential policy <span class='qual-highlight'>BEST</span> replaces arbitrary periodic rotation while strengthening real security?",
+    "plainStem": "<span class='fluff-zone'>Following an internal workplace-modernization survey in which branch agents complained about routine IT friction, a global insurance carrier formed a cross-functional user-experience task force.</span> Help-desk analytics show 40% of support calls stem from legacy 90-day forced password resets, and as the carrier aligns its authentication standard with NIST SP 800-63B, compliance auditors question whether retiring arbitrary 90-day expiration weakens defenses against credential-stuffing and brute-force attacks. Which modernized credential policy <span class='qual-highlight'>BEST</span> replaces arbitrary periodic rotation while strengthening real security?",
+    "legaleseStem": "<span class='fluff-zone'>In conjunction with an enterprise-wide employee-satisfaction review addressing branch administrative friction, a global insurer convened a workplace-modernization committee.</span> Help-desk records attribute 40% of support tickets to legacy ninety-day mandatory password expiration, prompting the carrier to transition toward NIST SP 800-63B credential governance while compliance auditors question whether eliminating periodic rotation increases exposure to credential-stuffing and online brute-force attacks. Which policy combination <span class='qual-highlight'>MOST</span> strengthens actual authentication resilience when replacing arbitrary ninety-day rotation?",
+    "archaicStem": "<span class='fluff-zone'>Moved by branch grievances lodged during an internal workplace poll, a global insurance house convened a user-experience council.</span> With 40% of help-desk pleas arising from legacy 90-day forced password resets—whose unprovoked periodic expiration drives predictable human patterns—the carrier seeks NIST SP 800-63B alignment whilst compliance auditors ask whether retiring periodic rotation weakens defenses against credential-stuffing and brute-force assaults. Which modernized credential control set shall compliance auditors deem <span class='qual-highlight'>LEAST</span> deficient?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "LEAST",
+          "DEFICIENT"
+        ],
+        "result": "MOST EFFECTIVE"
+      }
+    ],
+    "options": [
+      {
+        "text": "Eliminate password expiration and drop minimum length to eight characters to minimize user friction.",
+        "isCorrect": false,
+        "tag": "Weak-Entropy Trap — Removing rotation without enforcing longer passphrases, breach-list screening, and MFA leaves weak passwords exposed indefinitely."
+      },
+      {
+        "text": "Keep 90-day rotation alongside mandatory special-character composition rules and three personal security questions.",
+        "isCorrect": false,
+        "tag": "Legacy-Anti-Pattern Trap — Forced periodic rotation and arbitrary character composition rules cause predictable incremental passwords (`Summer2026!`) and sticky notes, while security questions are weak."
+      },
+      {
+        "text": "Enforce longer passphrases screened against breached lists, phishing-resistant MFA, and compromise-triggered resets.",
+        "isCorrect": true,
+        "tag": "Correct — Follows NIST SP 800-63B: prioritize length over arbitrary composition, block known breached passwords, enforce MFA, and force rotation immediately upon evidence of compromise."
+      },
+      {
+        "text": "Allow unlimited login attempts without rate limiting while requiring users to alternate uppercase letters.",
+        "isCorrect": false,
+        "tag": "Brute-Force Trap — Removing rate limiting invites online password spraying regardless of character casing rules."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "NIST SP 800-63B discourages arbitrary periodic password rotation because it induces predictable patterns and workarounds. Stronger modern governance combines longer passphrases, breached-password blocklists, rate limiting, MFA, and immediate rotation upon suspected compromise."
+  },
+  {
+    "id": "cat-d5-16",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      3,
+      4
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Double Negatives",
+    "fluff": "Whose annual global partner summit convenes in Zurich next month; executive travel coordinators have also circulated updated hotel-booking reimbursement guidelines.",
+    "clue": "A distributed consulting enterprise supports 14,000 traveling staff accessing hybrid cloud applications across thirty countries and requires low login friction during normal workdays, while security operations must automatically escalate scrutiny or block access upon impossible-travel logins, anonymous proxy IPs, or unmanaged device posture.",
+    "question": "Which IAM governance capability is <span class='qual-highlight'>LEAST</span> dispensable for delivering this dynamic balance?",
+    "plainStem": "A distributed consulting enterprise supports 14,000 traveling staff accessing hybrid cloud applications across thirty countries <span class='fluff-zone'>(whose annual global partner summit convenes in Zurich next month)</span> and requires low login friction during normal workdays, while security operations must automatically escalate scrutiny or block access whenever an account exhibits impossible-travel logins, anonymous proxy IPs, or unmanaged device posture. <span class='fluff-zone'>Executive travel coordinators have also circulated updated hotel-booking reimbursement guidelines.</span> Which IAM governance capability is <span class='qual-highlight'>LEAST</span> dispensable for delivering this dynamic balance?",
+    "legaleseStem": "Enterprise identity governance must preserve low-friction daily authentication for 14,000 traveling consultants accessing hybrid cloud applications across thirty jurisdictions <span class='fluff-zone'>(with the firm's annual global partner convocation scheduled in Zurich next month)</span> while empowering security operations to automatically step up verification or block sessions exhibiting impossible-travel geolocation, anonymous proxy egress, or non-compliant unmanaged endpoints. <span class='fluff-zone'>Corporate travel administration separately distributed revised lodging-reimbursement limits for European itineraries.</span> Which real-time risk-driven IAM architecture is <span class='qual-highlight'>NOT</span> inconsistent with Zero Trust?",
+    "archaicStem": "Whereas static sign-in barriers either encumber 14,000 traveling consultants across thirty realms needlessly <span class='fluff-zone'>(ahead of next month's annual partner gathering in Zurich)</span> or fail to arrest covert takeovers, security operations must preserve smooth workday access whilst automatically escalating scrutiny or barring sessions marked by impossible travel, anonymous proxy addresses, or unmanaged devices. <span class='fluff-zone'>Travel stewards have likewise dispatched revised hotel-stipend circulars across regional offices.</span> Which adaptive IAM governance capability is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "LEAST",
+          "DISPENSABLE"
+        ],
+        "result": "MOST ESSENTIAL"
+      }
+    ],
+    "options": [
+      {
+        "text": "Mandate manual telephone verification with the SOC for every morning login across all thirty countries.",
+        "isCorrect": false,
+        "tag": "Usability-Failure Trap — Constant manual verification violates the low-friction business requirement and fails to scale to 14,000 users."
+      },
+      {
+        "text": "Disable MFA on managed corporate laptops permanently while relying on static country IP blocklists.",
+        "isCorrect": false,
+        "tag": "Static-Control Trap — Static country lists break legitimate traveling consultants and removing MFA exposes stolen or compromised corporate laptops."
+      },
+      {
+        "text": "Grant persistent ninety-day trusted browser cookies across both corporate and unmanaged hotel kiosk devices.",
+        "isCorrect": false,
+        "tag": "Exposure Trap — Long persistent tokens on unmanaged kiosk devices invite trivial session hijacking and credential theft."
+      },
+      {
+        "text": "Deploy risk-based Conditional Access evaluating identity telemetry, device compliance, and location to trigger step-up checks.",
+        "isCorrect": true,
+        "tag": "Correct — Risk-based (adaptive) Conditional Access keeps trusted, healthy sessions smooth while automatically forcing step-up MFA or blocking anomalous/unmanaged logins."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Risk-based (adaptive) authentication and Conditional Access evaluate real-time identity risk, device compliance, and geolocation anomalies per session—preserving smooth usability for normal traffic while dynamically enforcing step-up verification or blocks on suspicious activity."
+  },
+  {
+    "id": "cat-d5-17",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      1,
+      3
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Process Chronology",
+    "fluff": "Wall Street analysts praised the acquisition's projected route synergies and fleet consolidation savings; corporate communications has already printed co-branded employee welcome kits for Monday morning.",
+    "clue": "A publicly traded logistics enterprise acquires a regional freight competitor running a separate legacy Active Directory forest with weak password hygiene and undocumented service accounts; integration leads push to enable a Day-1 bidirectional transitive forest trust so both companies can immediately share internal portals and file shares.",
+    "question": "Which IAM integration step should the security manager require <span class='qual-highlight'>BEFORE</span> establishing cross-forest directory trust?",
+    "plainStem": "A publicly traded logistics enterprise acquires a regional freight competitor running a separate legacy Active Directory forest with weak password hygiene and undocumented service accounts. <span class='fluff-zone'>Wall Street analysts praised the acquisition's projected route synergies and fleet consolidation savings.</span> Integration leads push to enable a Day-1 bidirectional transitive forest trust so both companies can immediately share internal portals and file shares. <span class='fluff-zone'>Corporate communications has already printed co-branded employee welcome kits for Monday morning.</span> Which IAM integration step should the security manager require <span class='qual-highlight'>BEFORE</span> establishing cross-forest directory trust?",
+    "legaleseStem": "Pursuant to acquiring a regional freight competitor operating an unassessed legacy Active Directory forest characterized by weak password hygiene and undocumented service accounts, the parent logistics enterprise must define its cross-directory trust posture. <span class='fluff-zone'>Equity analysts favorably cited projected route efficiencies and combined fleet utilization targets in post-announcement briefings.</span> Merger-integration leads nevertheless advocate enabling a Day-1 bidirectional transitive forest trust to permit immediate mutual access to internal portals and file repositories. <span class='fluff-zone'>Internal communications has already distributed co-branded welcome packets ahead of Monday's closing ceremony.</span> Which IAM integration step is <span class='qual-highlight'>FIRST</span> warranted before interconnecting these unequal directory trust boundaries?",
+    "archaicStem": "Upon acquiring a regional freight rival burdened by a legacy Active Directory forest of lax password hygiene and uncataloged service accounts, a publicly traded logistics enterprise faces urgent merger demands. <span class='fluff-zone'>Financial chroniclers applauded the deal's promised route synergies and fleet economies.</span> Integration captains press to establish a Day-1 bidirectional transitive forest trust so both firms may instantly share internal portals and file stores. <span class='fluff-zone'>Company heralds have already bound co-branded welcome folios for Monday's dawn.</span> Which preparatory IAM governance step must leadership <span class='qual-highlight'>NOT</span> postpone ere joining these disparate forests?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "NOT",
+          "POSTPONE"
+        ],
+        "result": "EXECUTE FIRST"
+      }
+    ],
+    "options": [
+      {
+        "text": "Enable the bidirectional forest trust immediately and schedule a post-merger Active Directory cleanup next quarter.",
+        "isCorrect": false,
+        "tag": "Contagion Trap — Opening an unrestricted transitive trust before assessing the acquired forest instantly exposes the parent enterprise to latent compromises or weak admin tiers."
+      },
+      {
+        "text": "Copy the acquired company's domain administrators into the parent Enterprise Admins group for faster support.",
+        "isCorrect": false,
+        "tag": "Privilege-Escalation Trap — Expanding Enterprise Admins across unvetted acquired personnel violates least privilege and dramatically increases takeover risk."
+      },
+      {
+        "text": "Audit authoritative identity sources, remediate privileged risks, and use scoped federation or selective authentication.",
+        "isCorrect": true,
+        "tag": "Correct — Assessing identity hygiene, cleaning up legacy privilege debt, and using scoped federation/selective authentication prevents Day-1 cross-forest contagion."
+      },
+      {
+        "text": "Decommission the acquired company's HR directory on Day 1 before mapping active contractor entitlements.",
+        "isCorrect": false,
+        "tag": "Blind-Cutover Trap — Destroying the acquired HR source of truth before inventorying identities creates mass orphaned accounts and operational lockouts."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Post-merger IAM integration must never bridge unequal trust domains via Day-1 unrestricted transitive trusts. Auditing identity hygiene, remediating privileged exposure, and using scoped federation or selective authentication protects the parent forest during phased migration."
+  },
+  {
+    "id": "cat-d5-18",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      1
+    ],
+    "difficulty": 3,
+    "lengthTier": "double",
+    "trapType": "Constraint Violation",
+    "fluff": "Branch managers also received an updated portal visual-refresh brochure along with quarterly teller service-level scorecards.",
+    "clue": "A regional credit union's remote teller portal requires both a twelve-character corporate passphrase and answers to two memorized personal challenge questions before granting login; regulatory examiners audit the portal against a strict statutory mandate requiring Multifactor Authentication (MFA) for all remote financial system access.",
+    "question": "Why does this remote teller login design fail true Multifactor Authentication requirements?",
+    "plainStem": "A regional credit union updates its remote teller portal to require both a twelve-character corporate passphrase and the answers to two memorized personal challenge questions before granting login, and regulatory examiners review the portal against a strict statutory mandate requiring Multifactor Authentication (MFA) for all remote financial system access. <span class='fluff-zone'>Branch managers also received an updated portal visual-refresh brochure along with quarterly teller service-level scorecards.</span> Which architectural flaw is the <span class='qual-highlight'>PRIMARY</span> reason this remote teller login design fails true Multifactor Authentication requirements?",
+    "legaleseStem": "Regulatory examiners evaluating a regional credit union's remote teller portal against a strict statutory Multifactor Authentication (MFA) mandate for remote financial-system access observe that login requires a twelve-character corporate passphrase followed by answers to two memorized personal challenge questions. <span class='fluff-zone'>Retail-banking supervisors concurrently circulated an updated portal color-theme guide and quarterly branch teller wait-time scorecards.</span> Which architectural flaw is <span class='qual-highlight'>PRIMARY</span> in disqualifying this two-step login workflow from statutory MFA compliance?",
+    "archaicStem": "Bound by statutory decree mandating true Multifactor Authentication for all remote financial access, regulatory examiners inspect a regional credit union's remote teller portal requiring a twelve-character corporate passphrase paired with answers to two memorized personal challenge questions. <span class='fluff-zone'>Branch stewards simultaneously distributed fresh portal styling leaflets alongside quarterly teller courtesy tallies.</span> Why must regulatory examiners deem this passphrase-plus-security-question design <span class='qual-highlight'>NOT</span> compliant with true multifactor assurance?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "NOT",
+          "COMPLIANT"
+        ],
+        "result": "SAME FACTOR CATEGORY (BOTH KNOWLEDGE)"
+      }
+    ],
+    "options": [
+      {
+        "text": "Both credentials belong to the knowledge category, delivering two-step single-factor verification rather than MFA.",
+        "isCorrect": true,
+        "tag": "Correct — True MFA requires at least two distinct factor categories (Knowledge, Possession, Inherence); passphrase + security questions are both Type 1 (something you know)."
+      },
+      {
+        "text": "Personal security questions qualify as biometric inherence factors and violate employee privacy regulations.",
+        "isCorrect": false,
+        "tag": "Category Error — Memorized answers are Type 1 knowledge factors, not Type 3 biometric inherence factors."
+      },
+      {
+        "text": "Statutory MFA mandates require all three authentication categories simultaneously on every remote login.",
+        "isCorrect": false,
+        "tag": "Overstatement Trap — Multifactor authentication requires two or more distinct factor categories, not necessarily all three."
+      },
+      {
+        "text": "Corporate passphrases cannot be combined with any second verification method inside web browser portals.",
+        "isCorrect": false,
+        "tag": "Factual Error — Passphrases are routinely paired with possession factors (hardware keys/smart cards) or inherence factors in web portals."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "True Multifactor Authentication demands independent credentials from at least two distinct categories: something you know (Type 1), something you have (Type 2), or something you are (Type 3). Stacking two knowledge prompts is only single-factor two-step verification."
+  },
+  {
+    "id": "cat-d5-19",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      3,
+      7
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Governance vs. Technical",
+    "fluff": "IT operations celebrated a 35% reduction in password-reset tickets and faster new-hire onboarding during its quarterly service review.",
+    "clue": "An enterprise consolidates authentication for fifty mission-critical SaaS platforms—spanning ERP, source code, email, and HR—behind a single centralized cloud Identity Provider using SAML 2.0 and OIDC; the Board Risk Committee asks what primary systemic risk this architectural consolidation creates.",
+    "question": "Which concentrated SSO governance risk requires the <span class='qual-highlight'>HIGHEST</span> architectural mitigation?",
+    "plainStem": "An enterprise consolidates authentication for fifty mission-critical SaaS platforms—spanning ERP, source code, email, and HR—behind a single centralized cloud Identity Provider using SAML 2.0 and OIDC. <span class='fluff-zone'>IT operations celebrated a 35% reduction in password-reset tickets and faster new-hire onboarding during its quarterly service review.</span> While onboarding and termination speed improve dramatically, the Board Risk Committee asks what primary systemic risk this architectural consolidation creates. Which concentrated SSO governance risk requires the <span class='qual-highlight'>HIGHEST</span> architectural mitigation?",
+    "legaleseStem": "Whereas consolidating authentication for fifty mission-critical SaaS platforms—spanning ERP, source code, email, and HR—behind a single centralized cloud Identity Provider via SAML 2.0 and OIDC accelerates enterprise offboarding, it concentrates enterprise trust in one control plane. <span class='fluff-zone'>Service-desk metrics concurrently boasted a 35% drop in password-reset volume and smoother first-day onboarding surveys.</span> The Board Risk Committee accordingly demands identification of the foremost systemic exposure introduced by this federation topology. Which concentrated systemic risk requires <span class='qual-highlight'>PRIMARY</span> governance and architectural mitigation?",
+    "archaicStem": "Fifty mission-critical SaaS platforms—spanning ERP, source code, email, and HR—now repose behind a solitary centralized cloud Identity Provider governed by SAML 2.0 and OIDC, markedly expediting staff onboarding and revocation. <span class='fluff-zone'>Help-desk chroniclers jubilantly reported a 35% decline in forgotten-password pleas during their quarterly review.</span> Yet the Board Risk Committee demands to know what overarching systemic peril such architectural centralization engenders. Which concentrated exposure must the Board Risk Committee <span class='qual-highlight'>NOT</span> underestimate?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "NOT",
+          "UNDERESTIMATE"
+        ],
+        "result": "SINGLE POINT OF COMPROMISE & FAILURE"
+      }
+    ],
+    "options": [
+      {
+        "text": "Employees must memorize fifty separate complex passwords across every federated SaaS business application.",
+        "isCorrect": false,
+        "tag": "Opposite Effect — Eliminating password sprawl across 50 apps is the primary benefit of SSO, not its risk."
+      },
+      {
+        "text": "The Identity Provider becomes a high-value single point of compromise and availability failure requiring hardened resilience.",
+        "isCorrect": true,
+        "tag": "Correct — Compromising or knocking out the central IdP impacts all 50 downstream apps at once, demanding phishing-resistant MFA, high availability, strict PAM, and independent break-glass accounts."
+      },
+      {
+        "text": "Centralized SAML and OIDC federation prohibits downstream SaaS apps from enforcing internal role-based authorization.",
+        "isCorrect": false,
+        "tag": "Factual Error — SAML attributes and OIDC claims actively feed granular RBAC/ABAC group and role assignments into downstream apps."
+      },
+      {
+        "text": "Federated Single Sign-On prevents security teams from revoking terminated employee access from one console.",
+        "isCorrect": false,
+        "tag": "Opposite Effect — Centralized offboarding is a major governance advantage of enterprise SSO."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Centralizing authentication behind a single Identity Provider improves lifecycle control and user experience, but concentrates security and availability risk into one tier—requiring phishing-resistant MFA, redundant failover, continuous monitoring, and independent break-glass recovery."
+  },
+  {
+    "id": "cat-d5-20",
+    "bank": "study",
+    "domainNum": 5,
+    "secondaryDomains": [
+      2,
+      3
+    ],
+    "difficulty": 4,
+    "lengthTier": "triple",
+    "trapType": "Constraint Violation",
+    "fluff": "Scheduled for a routine hardware warranty refresh next quarter.",
+    "clue": "A defense subcontractor stores export-controlled satellite telemetry inside a corporate file server governed by Discretionary Access Control (DAC), where auditors observe that engineers who create technical blueprints can freely grant read permissions to cleared or uncleared colleagues outside their project without central security approval.",
+    "question": "Which architectural access-control shift <span class='qual-highlight'>BEST</span> prevents users from arbitrarily re-sharing restricted files?",
+    "plainStem": "A defense subcontractor stores export-controlled satellite telemetry inside a standard corporate file server governed by Discretionary Access Control (DAC) <span class='fluff-zone'>—scheduled for a routine hardware warranty refresh next quarter—</span> where auditors observe that engineers who create technical blueprints can freely grant read permissions to cleared or uncleared colleagues outside their project without central security approval. Which architectural access-control shift <span class='qual-highlight'>BEST</span> prevents users from arbitrarily re-sharing restricted files?",
+    "legaleseStem": "Where export-controlled satellite telemetry resides on a defense subcontractor's corporate file server governed by Discretionary Access Control (DAC) <span class='fluff-zone'>—slated for a routine storage-controller warranty refresh next quarter—</span> compliance auditors document that blueprint creators may unilaterally confer read permissions upon cleared or uncleared colleagues outside their authorized program without central security adjudication. Which centrally enforced access-control paradigm is <span class='qual-highlight'>MOST</span> appropriate to eliminate arbitrary user re-sharing?",
+    "archaicStem": "Inasmuch as Discretionary Access Control on a defense subcontractor's file server housing export-controlled satellite telemetry <span class='fluff-zone'>—due for a routine hardware warranty renewal next quarter—</span> empowers individual blueprint authors to bestow read access unilaterally upon cleared or uncleared colleagues beyond their project without central security sanction, restricted technical records remain exposed. Which centrally enforced access-control paradigm is <span class='qual-highlight'>PRIMARY</span> to prevent arbitrary re-sharing of restricted blueprints?",
+    "logicCancellations": [
+      {
+        "tokens": [
+          "PRIMARY",
+          "PREVENT ARBITRARY RE-SHARING"
+        ],
+        "result": "MANDATORY ACCESS CONTROL (MAC)"
+      }
+    ],
+    "options": [
+      {
+        "text": "Retain Discretionary Access Control while asking project engineers to verify colleague clearances verbally.",
+        "isCorrect": false,
+        "tag": "Honor-System Trap — Verbal verification leaves unilateral file-sharing permissions completely intact and fails mandatory regulatory enforcement."
+      },
+      {
+        "text": "Migrate the restricted enclave to Mandatory Access Control enforcing system-level sensitivity and clearance labels.",
+        "isCorrect": true,
+        "tag": "Correct — MAC removes permission-granting discretion from individual file creators, enforcing non-bypassable central clearance and compartment labels at the system level."
+      },
+      {
+        "text": "Enable weekly email notifications alerting file creators whenever someone opens their shared blueprint folders.",
+        "isCorrect": false,
+        "tag": "Detective-Only Trap — Alerting after an uncleared user downloads export-controlled blueprints fails to prevent unauthorized disclosure."
+      },
+      {
+        "text": "Apply full-disk encryption to the file server storage array while preserving existing folder sharing permissions.",
+        "isCorrect": false,
+        "tag": "Wrong-Control Trap — Disk encryption protects physical drives at rest, not authorized users arbitrarily granting logical DAC read permissions."
+      }
+    ],
+    "answerKey": "auto-graded",
+    "conceptMechanism": "Discretionary Access Control (DAC) allows object owners to grant permissions to other users at will, making it unsuitable for strict classified or export-controlled enclaves. Mandatory Access Control (MAC) enforces central, non-bypassable clearance and classification labels that users cannot override."
+  }
+]

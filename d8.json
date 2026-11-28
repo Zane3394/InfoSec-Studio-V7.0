@@ -1,0 +1,1020 @@
+[
+  {
+    "id":  "cat-d8-01",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                1,
+                3
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Process Chronology",
+    "fluff":  "Last-minute launch delays have frustrated product marketing leaders and triggered tense executive post-mortems over slipped quarterly revenue projections.",
+    "clue":  "A commercial software enterprise repeatedly uncovers costly architectural authentication flaws during pre-release penetration tests two days before major customer launches because engineering relies exclusively on dynamic testing at the end of each release sprint with no formal security design activities during planning.",
+    "question":  "Which SDLC governance shift <span class='qual-highlight'>MOST</span> cost-effectively eliminates recurring architectural defects?",
+    "plainStem":  "A commercial software enterprise repeatedly uncovers costly architectural authentication flaws during pre-release penetration tests two days before major customer launches. <span class='fluff-zone'>Those last-minute delays have frustrated product marketing leaders and triggered tense executive post-mortems over slipped quarterly launch dates. </span>Engineering currently relies exclusively on dynamic testing at the end of each release sprint with no formal security design activities during planning. Which SDLC governance shift <span class='qual-highlight'>MOST</span> cost-effectively eliminates recurring architectural defects?",
+    "legaleseStem":  "Pre-release penetration assessments conducted forty-eight hours prior to production deployment repeatedly expose structural authentication defects across the enterprise's commercial software line. <span class='fluff-zone'>Resulting schedule slippages have strained commercial launch commitments and prompted recurring revenue-forecast revisions by product leadership. </span>Current development procedures mandate dynamic testing solely at sprint closeout while omitting formal security design controls during project initiation and planning. Under enterprise SDLC governance, which integration strategy is <span class='qual-highlight'>MOST</span> effective for eliminating such recurring architectural defects?",
+    "archaicStem":  "Structural authentication defects surface repeatedly in pre-release penetration trials conducted two days before commercial launch. <span class='fluff-zone'>Such eleventh-hour setbacks have vexed commercial directors and marred quarterly revenue forecasts across multiple release cycles. </span>Engineering practices presently hinge solely upon end-of-sprint dynamic testing, bereft of formal security design inquiry during initial planning. To stem the exponential remediation burden of late-discovered flaws, which SDLC discipline is <span class='qual-highlight'>PRIMARY</span>?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "SDLC DISCIPLINE"
+                         ],
+                    "result":  "SHIFT LEFT"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Embed security requirements, threat modeling, and architecture reviews into early planning and design phases.",
+              "isCorrect":  true,
+              "tag":  "Correct — Shifting security left into requirements, threat modeling, and architecture review prevents structural flaws when remediation costs least."
+            },
+            {
+              "text":  "Double external penetration-testing staffing during the final forty-eight hours before every quarterly release.",
+              "isCorrect":  false,
+              "tag":  "Late-Testing Trap — Doubling pentest staffing 48 hours before launch still uncovers deep architectural flaws too late to fix cheaply."
+            },
+            {
+              "text":  "Deploy a web application firewall in front of production APIs to mask coding errors.",
+              "isCorrect":  false,
+              "tag":  "Symptom-Masking Trap — A WAF filters some web traffic attacks, but cannot fix flawed authentication architecture inside the application."
+            },
+            {
+              "text":  "Freeze all new feature engineering permanently until legacy modules achieve zero static-scanner warnings.",
+              "isCorrect":  false,
+              "tag":  "Delivery-Freeze Trap — Permanently freezing features stalls business growth without fixing missing upfront security design processes."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Shifting security left embeds security requirements, threat modeling, and architecture review into early SDLC phases where remediation is cheapest. Late-stage testing and perimeter WAFs treat symptoms after flawed designs are already built."
+  },
+  {
+    "id":  "cat-d8-02",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                6,
+                7
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The disclosure breaks during an internal innovation hackathon while external security vendors flood inboxes with promotional threat briefs and internal chat channels buzz with speculation.",
+    "clue":  "An actively exploited remote vulnerability is disclosed in a widely used open-source serialization library, and leadership demands within two hours an exact list of which of 140 production microservices are affected; engineering squads currently track software packages manually in inconsistent wiki tables and lack automated build-time component inventories for direct and transitive dependencies.",
+    "question":  "Which software supply-chain capability <span class='qual-highlight'>BEST</span> delivers rapid, reliable impact visibility across pipelines?",
+    "plainStem":  "An actively exploited remote vulnerability is disclosed in a widely used open-source serialization library<span class='fluff-zone'> (breaking just as several platform teams kick off an internal innovation hackathon)</span>, and leadership demands within two hours an exact list of which of 140 production microservices are affected. Engineering squads currently track software packages manually in inconsistent wiki tables and lack automated build-time component inventories for direct and transitive dependencies. <span class='fluff-zone'>Meanwhile, external security vendors are flooding the team's inbox with promotional threat briefs while internal chat channels buzz with speculation. </span>Which software supply-chain capability <span class='qual-highlight'>BEST</span> delivers rapid, reliable impact visibility across pipelines?",
+    "legaleseStem":  "Following disclosure of an actively exploited remote vulnerability in a pervasive open-source serialization library<span class='fluff-zone'> (announced during an annual enterprise engineering off-site)</span>, executive management mandates a definitive impact inventory across 140 production microservices within a two-hour response window. Existing DevSecOps procedures rely on ad-hoc manual wiki documentation maintained inconsistently by individual squads without automated build-time dependency manifests covering transitive libraries. <span class='fluff-zone'>Concurrently, third-party advisory feeds and internal stakeholder channels generate substantial unverified commentary regarding industry-wide exposure. </span>To establish authoritative, rapid impact determination across distributed CI/CD pipelines, which DevSecOps control is <span class='qual-highlight'>PRIMARY</span>?",
+    "archaicStem":  "Upon urgent disclosure of an actively exploited remote flaw within a ubiquitous open-source serialization library<span class='fluff-zone'> (occurring amid an organization-wide technical symposium)</span>, leadership demands within two hours a precise accounting of every affected service among 140 production microservices. Squads presently record packages by hand within inconsistent wiki ledgers, lacking automated build-time inventories capable of tracing transitive dependencies. <span class='fluff-zone'>Outside bulletins clamor for executive attention even as internal correspondence overflows with conjecture. </span>For swift, trustworthy triage across automated pipelines, which supply-chain control is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DISPENSABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Prohibit developers from using any open-source libraries and rewrite all utility functions internally.",
+              "isCorrect":  false,
+              "tag":  "Impractical-Ban Trap — Banning all open-source libraries and rewriting utilities internally stalls delivery and introduces fresh custom bugs."
+            },
+            {
+              "text":  "Integrate automated Software Composition Analysis and signed SBOM generation into every CI/CD build.",
+              "isCorrect":  true,
+              "tag":  "Correct — Automated SCA and signed SBOM generation in CI/CD deliver continuous, accurate inventories of direct and transitive dependencies for rapid triage."
+            },
+            {
+              "text":  "Run annual manual source-code inspections across flagship customer repositories prior to compliance audits.",
+              "isCorrect":  false,
+              "tag":  "Too-Slow Trap — Annual manual code inspections cannot answer a two-hour zero-day impact inquiry across 140 microservices."
+            },
+            {
+              "text":  "Require development managers to email quarterly dependency spreadsheets to the security operations center.",
+              "isCorrect":  false,
+              "tag":  "Stale-Manual Trap — Quarterly manager spreadsheets rapidly drift out of date and miss nested transitive library dependencies."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Automated Software Composition Analysis paired with build-time Software Bills of Materials (SBOMs) provides continuous visibility into direct and transitive dependencies. This enables rapid vulnerability triage without stalling development."
+  },
+  {
+    "id":  "cat-d8-03",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                1,
+                2
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Constraint Violation",
+    "fluff":  "After a polished product roadshow and glowing industry press around a recent fintech innovation award, procurement is eager to sign quickly.",
+    "clue":  "A financial services firm is licensing a mission-critical proprietary cloud payroll calculation engine from a small private startup with uncertain long-term venture funding, and executive sponsors warn that sudden startup bankruptcy would sever legal and technical access to patch or maintain the application.",
+    "question":  "Which contractual software-acquisition safeguard <span class='qual-highlight'>BEST</span> mitigates vendor-viability risk?",
+    "plainStem":  "<span class='fluff-zone'>After a polished product roadshow and glowing industry press around a recent fintech innovation award, procurement is eager to sign quickly. </span>A financial services firm is licensing a mission-critical proprietary cloud payroll calculation engine from a small private startup with uncertain long-term venture funding. Executive sponsors warn that if the startup abruptly enters bankruptcy, the enterprise will lose legal and technical access to patch or maintain the application. Which contractual software-acquisition safeguard <span class='qual-highlight'>BEST</span> mitigates vendor-viability risk?",
+    "legaleseStem":  "<span class='fluff-zone'>Favorable executive impressions from vendor product demonstrations and recent trade-press accolades have accelerated procurement timelines. </span>A financial institution intends to license a mission-critical proprietary payroll calculation engine developed by a thinly capitalized private startup whose long-term venture solvency remains uncertain. Legal counsel advises that sudden vendor insolvency would extinguish the licensee's legal authority and technical capability to patch or sustain the platform. Which acquisition governance clause <span class='qual-highlight'>BEST</span> protects long-term operational continuity?",
+    "archaicStem":  "<span class='fluff-zone'>Flattering trade notices and spirited vendor demonstrations have stirred commercial enthusiasm across the purchasing committee. </span>A financial house seeks to license a vital proprietary payroll calculation engine crafted by a thinly funded private startup of doubtful financial endurance. Should abrupt vendor insolvency occur, the enterprise would forfeit both lawful title and technical means to patch or maintain the software. Against the peril of vendor insolvency, which contractual safeguard shall procurement deem <span class='qual-highlight'>PRIMARY</span>?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "VENDOR INSOLVENCY"
+                         ],
+                    "result":  "SOURCE-CODE ESCROW"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Add a standard financial penalty clause awarding service credits for unplanned monthly downtime.",
+              "isCorrect":  false,
+              "tag":  "Insolvency-Blind Trap — SLA downtime credits are worthless if a bankrupt startup ceases operating and cannot pay or maintain code."
+            },
+            {
+              "text":  "Increase annual penetration testing on the vendor's production APIs to verify secure coding hygiene.",
+              "isCorrect":  false,
+              "tag":  "Wrong-Risk Trap — Penetration testing evaluates current code security, not legal/technical access if the vendor goes bankrupt."
+            },
+            {
+              "text":  "Execute a software source-code escrow agreement with verified updates and clear insolvency release triggers.",
+              "isCorrect":  true,
+              "tag":  "Correct — Source-code escrow with verified periodic deposits and clear bankruptcy release triggers protects long-term maintainability if the startup fails."
+            },
+            {
+              "text":  "Require the startup's developers to complete annual security awareness training prior to renewal.",
+              "isCorrect":  false,
+              "tag":  "Wrong-Control Trap — Developer awareness training improves coding hygiene, not business continuity upon vendor insolvency."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Software escrow agreements deposit verified source code, build instructions, and dependencies with a neutral third party for release upon predefined triggers like bankruptcy. This protects long-term availability when relying on smaller proprietary vendors."
+  },
+  {
+    "id":  "cat-d8-04",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                5,
+                7
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The platform division recently migrated sprint-tracking boards to a new agile tool with record feature counts, and several long-tenured engineers complain that traditional change committees feel bureaucratic.",
+    "clue":  "Auditors of a continuous delivery pipeline deploying financial microservices to production find senior developers can write code, approve their own pull requests, and push directly to production hosts, while engineering leadership must preserve fast daily deployment velocity and eliminate single-actor malicious code insertion risk.",
+    "question":  "Which CI/CD governance control <span class='qual-highlight'>BEST</span> enforces separation of duties without reverting to manual release queues?",
+    "plainStem":  "During an audit of a continuous delivery pipeline deploying financial microservices to production, auditors discover that senior developers can write code, approve their own pull requests, and push changes directly to production hosts. <span class='fluff-zone'>The platform division recently migrated its sprint-tracking boards to a new agile tool and celebrated a record quarterly feature count. </span>Engineering leadership must maintain fast daily deployment velocity while eliminating single-actor malicious code insertion risk. <span class='fluff-zone'>Several long-tenured engineers complain that traditional change committees feel bureaucratic and stifle creative momentum. </span>Which CI/CD governance control <span class='qual-highlight'>BEST</span> enforces separation of duties without reverting to manual release queues?",
+    "legaleseStem":  "An internal assurance review of the financial microservices delivery pipeline establishes that senior engineers hold concurrent entitlements to author source code, self-approve pull requests, and deploy artifacts directly onto production hosts. <span class='fluff-zone'>Engineering operations simultaneously completed an unrelated migration of departmental project-tracking dashboards ahead of fiscal close. </span>Governance objectives mandate preserving daily automated release cadence while precluding unilateral malicious code promotion by any single actor. <span class='fluff-zone'>Senior staff have voiced informal concern that legacy release committees undermine developer morale across autonomous squads. </span>To uphold separation of duties within high-velocity pipelines, which DevSecOps safeguard is <span class='qual-highlight'>MOST</span> aligned with modern delivery principles?",
+    "archaicStem":  "Auditors inspecting a continuous delivery pipeline for financial microservices uncover that senior developers may author code, ratify their own pull requests, and push builds straight unto production hosts. <span class='fluff-zone'>Meanwhile, the software division takes pride in a newly adopted sprint ledger and an unbroken streak of quarterly feature milestones. </span>Leadership insists upon retaining rapid daily deployment tempo while foreclosing single-actor insertion of malicious code. <span class='fluff-zone'>Veteran programmers grumble that ceremonial review boards dampen engineering spirit. </span>Where self-approved commits and direct production pushes nullify separation of duties, which automated pipeline control is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DISPENSABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Require manual email sign-off from the CISO before any microservice build enters staging.",
+              "isCorrect":  false,
+              "tag":  "Bottleneck Trap — Routing every staging build through manual CISO email sign-off destroys daily velocity without enforcing automated code review."
+            },
+            {
+              "text":  "Disable automated unit tests during hotfix deployments to shorten change review windows.",
+              "isCorrect":  false,
+              "tag":  "Quality-Bypass Trap — Disabling automated tests during hotfixes increases both functional outages and security regression risk."
+            },
+            {
+              "text":  "Grant production server SSH access to all senior engineers so peers can spot-check files.",
+              "isCorrect":  false,
+              "tag":  "Direct-Access Trap — Granting SSH access to production hosts weakens separation of duties and invites unlogged manual tampering."
+            },
+            {
+              "text":  "Enforce branch protection, independent peer review, signed artifacts, and automated pipeline-only production deployments.",
+              "isCorrect":  true,
+              "tag":  "Correct — Branch protection, mandatory independent peer review, signed artifacts, and pipeline-only deployments preserve separation of duties at high speed."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "DevSecOps maintains separation of duties at high velocity through protected branches, mandatory independent peer review, signed artifacts, and automated pipeline-only deployments that eliminate direct human write access to production."
+  },
+  {
+    "id":  "cat-d8-05",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                3,
+                4
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The portal recently completed a visual accessibility refresh and dark-mode rollout that earned positive feedback from retail branch managers.",
+    "clue":  "A retail banking portal repeatedly suffers SQL injection findings across legacy customer search endpoints building relational database queries via string concatenation; developers previously added blocklist filters stripping quotes and SQL keywords, yet penetration testers bypassed those filters within minutes using alternate encodings.",
+    "question":  "Which secure coding control <span class='qual-highlight'>MOST</span> reliably eliminates SQL injection at the root?",
+    "plainStem":  "A retail banking portal repeatedly suffers SQL injection findings across legacy customer search endpoints that construct relational database queries through string concatenation. <span class='fluff-zone'>The portal recently completed a visual accessibility refresh and dark-mode rollout that earned positive feedback from retail branch managers. </span>Developers previously deployed blocklist filters stripping quotes and SQL keywords, yet penetration testers bypassed those filters within minutes using alternate encodings. Which secure coding control <span class='qual-highlight'>MOST</span> reliably eliminates SQL injection at the root?",
+    "legaleseStem":  "Recurring vulnerability assessments of a retail banking portal confirm persistent SQL injection exposure across legacy customer search endpoints assembling relational queries via direct string concatenation. <span class='fluff-zone'>Front-end design teams recently delivered an unrelated branding and layout modernization praised during customer satisfaction surveys. </span>Prior remediation attempts relying on blocklist filters to strip quotation marks and SQL keywords were defeated within minutes by penetration testers utilizing alternate character encodings. Which coding safeguard is <span class='qual-highlight'>PRIMARY</span> for remediating this defect at its root?",
+    "archaicStem":  "Whereas legacy search endpoints within a retail banking portal assemble relational database queries by raw string concatenation, SQL injection flaws persist unabated. <span class='fluff-zone'>An unrelated cosmetic overhaul of the storefront interface drew warm applause from regional managers last quarter. </span>Prior ad-hoc blocklist filters stripping quotation marks and SQL keywords yielded within minutes to alternate encodings during penetration trials. Because character filtering fails to separate untrusted input from executable database syntax, which coding discipline is <span class='qual-highlight'>LEAST</span> expendable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "EXPENDABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Use parameterized queries (prepared statements) with strict data-type binding and least-privilege database accounts.",
+              "isCorrect":  true,
+              "tag":  "Correct — Parameterized queries (prepared statements) strictly separate SQL syntax from user data so untrusted input can never execute as SQL."
+            },
+            {
+              "text":  "Expand the regular-expression blocklist to strip additional uppercase and lowercase SQL keywords.",
+              "isCorrect":  false,
+              "tag":  "Blocklist-Bypass Trap — Regex character blocklists are notoriously brittle and repeatedly bypassed using alternate encodings and SQL dialects."
+            },
+            {
+              "text":  "Obfuscate internal database table names across application configuration files to hinder attacker enumeration.",
+              "isCorrect":  false,
+              "tag":  "Obscurity Trap — Obfuscating table names fails once attackers query database metadata tables (`information_schema`) via SQL injection."
+            },
+            {
+              "text":  "Encrypt client-side search forms with TLS 1.3 so SQL payloads cannot be intercepted.",
+              "isCorrect":  false,
+              "tag":  "Wrong-Layer Trap — TLS encrypts packets in transit, but the server still decrypts and concatenates the malicious SQL string into the database query."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Parameterized queries (prepared statements) enforce strict separation between SQL code structure and user-supplied data parameters so untrusted input is never interpreted as executable database commands."
+  },
+  {
+    "id":  "cat-d8-06",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                5,
+                2
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "Following a recent surge in five-star mobile app-store ratings, marketing expanded paid customer-acquisition campaigns for the quarter.",
+    "clue":  "Security assessors reviewing a multi-tenant insurance mobile API discover any authenticated policyholder can retrieve other customers' claim documents by incrementing the numeric claim ID in the request URL; the API gateway validates signed JWT tokens on every request, yet backend microservices never verify caller record ownership or tenant scope.",
+    "question":  "Which application security fix <span class='qual-highlight'>MOST</span> directly remediates this authorization defect?",
+    "plainStem":  "Security assessors reviewing a multi-tenant insurance mobile API discover that any authenticated policyholder can retrieve other customers' claim documents simply by incrementing the numeric claim ID in the request URL. The API gateway already validates signed JWT authentication tokens on every call, yet backend microservices never verify whether the caller owns the requested record or belongs to its tenant. <span class='fluff-zone'>Following a recent surge in five-star mobile app-store ratings, marketing just expanded paid customer-acquisition campaigns for the quarter. </span>Which application security fix <span class='qual-highlight'>MOST</span> directly remediates this authorization defect?",
+    "legaleseStem":  "Technical examination of a multi-tenant insurance mobile API demonstrates that any authenticated policyholder can access peer customers' claim records by incrementing predictable numeric claim identifiers within request URLs. Although the ingress API gateway cryptographically verifies signed JWT authentication tokens on every inbound transaction, downstream microservices omit verification of caller record ownership and tenant boundary scope. <span class='fluff-zone'>Separately, recent favorable consumer app-store reviews have prompted commercial teams to accelerate regional customer onboarding initiatives. </span>To eliminate this horizontal privilege escalation defect across tenant records, which server-side safeguard is <span class='qual-highlight'>PRIMARY</span>?",
+    "archaicStem":  "Assessors inspecting a multi-tenant insurance API find that any duly authenticated policyholder may fetch another customer's claim dossier merely by advancing the sequential numeric claim identifier in the request address. Valid signed JWT login tokens pass inspection at the API gateway on every invocation, yet backend services never ascertain whether the petitioner owns the summoned record. <span class='fluff-zone'>Buoyed by glowing storefront ratings, marketing officers have meanwhile doubled promotional spending for the season. </span>Because valid login tokens alone fail to bar horizontal access across tenant records, which authorization control must engineers <span class='qual-highlight'>NOT</span> omit?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "OMIT"
+                         ],
+                    "result":  "MANDATORY"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Replace sequential numeric claim IDs with random UUIDs while omitting server-side ownership checks.",
+              "isCorrect":  false,
+              "tag":  "Obscurity-Only Trap — Random UUIDs hinder blind guessing, but any leaked or shared UUID still grants unauthorized horizontal access without ownership checks."
+            },
+            {
+              "text":  "Enforce server-side object-level authorization verifying caller ownership and tenant scope on every request.",
+              "isCorrect":  true,
+              "tag":  "Correct — Deterministic server-side object-level authorization (checking caller ownership and tenant scope) eliminates BOLA/IDOR at the root."
+            },
+            {
+              "text":  "Hide claim ID parameters inside HTTP POST request bodies instead of query strings.",
+              "isCorrect":  false,
+              "tag":  "Transport-Shuffling Trap — Moving claim IDs from URLs into HTTP POST bodies takes attackers two seconds to modify in an intercepting proxy."
+            },
+            {
+              "text":  "Shorten JWT token expiration lifetimes to five minutes without modifying backend handler logic.",
+              "isCorrect":  false,
+              "tag":  "Authentication-Only Trap — Shorter JWT lifetimes verify who logged in, not whether that user is authorized to read another policyholder's claim."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Broken Object Level Authorization (BOLA/IDOR) requires deterministic server-side ownership and tenant-scope verification on every data access request. Randomizing IDs or moving parameters adds obscurity rather than true authorization enforcement."
+  },
+  {
+    "id":  "cat-d8-07",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                2,
+                3
+              ],
+    "difficulty":  4,
+    "lengthTier":  "double",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The incident occurs shortly after the company launched a high-profile cashback loyalty campaign that boosted daily sign-ups.",
+    "clue":  "A digital wallet application suffers financial losses when attackers submit twenty simultaneous withdrawal requests within milliseconds, draining accounts far below a zero balance, because code review reveals the balance-check read and balance-deduction write execute as separate non-atomic operations without concurrency isolation.",
+    "question":  "Which database and coding control <span class='qual-highlight'>MOST</span> directly prevents this time-of-check to time-of-use (TOCTOU) race condition?",
+    "plainStem":  "A digital wallet application <span class='fluff-zone'>— shortly after launching a high-profile cashback loyalty campaign that boosted daily sign-ups — </span>suffers direct financial losses when attackers submit twenty simultaneous withdrawal requests within milliseconds, draining accounts far below a zero balance. Code review reveals that the balance-check read and balance-deduction write execute as separate non-atomic operations without concurrency isolation. Which database and coding control <span class='qual-highlight'>MOST</span> directly prevents this time-of-check to time-of-use (TOCTOU) race condition?",
+    "legaleseStem":  "Code inspection of a consumer digital wallet platform <span class='fluff-zone'>— undertaken shortly after a publicized cashback promotional drive expanded retail enrollments — </span>confirms that balance-verification reads and ledger-debit writes execute as separate non-atomic operations devoid of concurrency isolation. Consequently, adversaries issuing twenty concurrent withdrawal API calls within milliseconds exploit the inter-operation window to overdraw balances well below zero. Which transactional safeguard is <span class='qual-highlight'>PRIMARY</span> for remediating this race condition?",
+    "archaicStem":  "Forensic inspection of a digital wallet ledger <span class='fluff-zone'>— conducted amid celebratory press over a new cashback rewards rollout — </span>establishes that balance inquiry and balance deduction execute as severed, non-atomic steps lacking concurrency isolation. Parallel adversaries firing twenty simultaneous withdrawal calls within milliseconds thus exploit the fleeting interval to drain accounts far beneath zero. Against such non-atomic read-then-write sequences, which concurrency discipline does <span class='qual-highlight'>NOT</span> fail to uphold ledger integrity?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "FAIL TO UPHOLD"
+                         ],
+                    "result":  "DIRECTLY PREVENTS"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Enable transparent database encryption at rest across all customer account ledger tables.",
+              "isCorrect":  false,
+              "tag":  "Wrong-Control Trap — Database encryption at rest protects storage volumes, not concurrent read-then-write race conditions in active queries."
+            },
+            {
+              "text":  "Add a client-side JavaScript debounce timer disabling the withdrawal button for three seconds.",
+              "isCorrect":  false,
+              "tag":  "Client-Side Trap — Browser JavaScript timers are trivially bypassed by attackers firing twenty concurrent HTTP requests directly against the API."
+            },
+            {
+              "text":  "Enforce atomic ACID database transactions with appropriate row locking or serializable isolation levels.",
+              "isCorrect":  true,
+              "tag":  "Correct — Atomic ACID transactions with row locking or serializable isolation ensure balance checks and debits execute indivisibly, defeating TOCTOU races."
+            },
+            {
+              "text":  "Run an overnight reconciliation batch job flagging overdrawn wallet accounts for manual review.",
+              "isCorrect":  false,
+              "tag":  "Detective-Only Trap — Overnight batch reconciliation spots losses hours after attackers have already withdrawn and laundered the funds."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Time-of-check to time-of-use (TOCTOU) race conditions require atomic ACID transactions with proper locking or isolation levels so verification and state updates execute indivisibly. Client-side controls are trivially bypassed by direct parallel API requests."
+  },
+  {
+    "id":  "cat-d8-08",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                2,
+                3
+              ],
+    "difficulty":  4,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The agency recently consolidated three regional data centers to lower facility cooling expenses and standardize server-rack layouts.",
+    "clue":  "A defense intelligence database co-hosts classified project names alongside unclassified employee directory records in a multi-level relational schema, and analysts discover lower-clearance users can deduce the existence of covert projects by attempting to insert identical primary keys and observing duplicate-key constraint errors.",
+    "question":  "Which database security mechanism <span class='qual-highlight'>MOST</span> directly prevents this covert existence inference?",
+    "plainStem":  "A defense intelligence database co-hosts classified project names alongside unclassified employee directory records inside a single multi-level relational schema. <span class='fluff-zone'>The agency recently consolidated three regional data centers to lower facility cooling expenses and standardize server-rack layouts. </span>Security analysts discover that lower-clearance users can deduce the existence of covert projects by attempting to insert identical primary keys and observing duplicate-key constraint errors. Which database security mechanism <span class='qual-highlight'>MOST</span> directly prevents this covert existence inference?",
+    "legaleseStem":  "A defense intelligence repository co-locates classified operational project identifiers alongside unclassified personnel directory entries within a shared multi-level relational database schema. <span class='fluff-zone'>Infrastructure teams concurrently finalized a regional data-center consolidation initiative aimed at reducing physical power and cooling overhead. </span>Assurance testing establishes that lower-clearance subjects can infer the existence of restricted rows by submitting identical primary-key insert statements and observing uniqueness-constraint rejections. Which database control is <span class='qual-highlight'>PRIMARY</span> for eliminating this primary-key existence inference channel?",
+    "archaicStem":  "Within a defense intelligence schema, classified project titles dwell beside unclassified directory entries in a single multi-level relational store. <span class='fluff-zone'>Facility stewards recently merged three regional hosting halls to pare electrical and cooling outlays. </span>Analysts observe that lower-clearance subjects may divine the existence of concealed higher-tier projects merely by attempting inserts with matching primary keys and noting duplicate-key rejections. To defeat such covert inference across classification tiers, which relational safeguard is <span class='qual-highlight'>MOST</span> purpose-built?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "MOST",
+                           "PURPOSE-BUILT"
+                         ],
+                    "result":  "POLYINSTANTIATION"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Weekly incremental transaction-log backups stored inside an off-site archival facility.",
+              "isCorrect":  false,
+              "tag":  "Recovery-Only Trap — Transaction-log backups protect availability and recovery, not multi-level database inference channels."
+            },
+            {
+              "text":  "Database normalization splitting address columns into separate third-normal-form lookup tables.",
+              "isCorrect":  false,
+              "tag":  "Design-Only Trap — Third-normal-form normalization reduces data redundancy, not covert primary-key inference across classification tiers."
+            },
+            {
+              "text":  "Automated query-plan caching improving read latency across high-volume directory searches.",
+              "isCorrect":  false,
+              "tag":  "Performance-Only Trap — Query-plan caching speeds up reads without preventing duplicate-key error inference."
+            },
+            {
+              "text":  "Polyinstantiation allowing multiple rows with the same primary key differentiated by classification level.",
+              "isCorrect":  true,
+              "tag":  "Correct — Polyinstantiation permits multiple rows sharing a primary key across different classification levels so lower-clearance inserts never reveal classified rows."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Polyinstantiation prevents inference attacks in multi-level databases by allowing multiple distinct rows with the same primary key at different sensitivity levels, ensuring lower-clearance users receive non-sensitive values without learning higher-tier records exist."
+  },
+  {
+    "id":  "cat-d8-09",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                5,
+                7
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The scan ran while leadership compiled an annual developer-productivity benchmark, and several squad leads have spent meetings debating repository naming conventions and dashboard aesthetics.",
+    "clue":  "An enterprise repository scan reveals developers repeatedly commit database passwords and third-party cloud API keys into internal Git repositories where they persist indefinitely in commit history, while manual quarterly audits detect leaked secrets weeks after commits occur—long after automated scrapers or insiders could harvest them.",
+    "question":  "Which DevSecOps secrets-governance architecture <span class='qual-highlight'>BEST</span> prevents credential exposure across the code lifecycle?",
+    "plainStem":  "An enterprise repository scan <span class='fluff-zone'>— conducted while engineering leadership compiled an annual developer-productivity benchmark — </span>reveals that developers repeatedly commit database passwords and third-party cloud API keys into internal Git repositories, where those credentials persist indefinitely in commit history. Manual quarterly audits detect leaked secrets weeks after commits occur, long after automated scrapers or insiders could harvest them. <span class='fluff-zone'>Meanwhile, several squad leads have spent meetings debating repository naming conventions and dashboard aesthetics rather than credential architecture. </span>Which DevSecOps secrets-governance architecture <span class='qual-highlight'>BEST</span> prevents credential exposure across the code lifecycle?",
+    "legaleseStem":  "Automated source-repository forensics <span class='fluff-zone'>— executed alongside an unrelated annual developer-productivity benchmarking survey — </span>document recurring commits of static database passwords and third-party cloud API keys into internal Git version control, where credentials remain permanently retrievable in commit history. Existing quarterly manual audits uncover exposed secrets weeks post-commit, well beyond the window in which automated harvesters or malicious insiders can exploit them. <span class='fluff-zone'>Internal engineering forums have concurrently debated branch-naming standards and dashboard formatting preferences. </span>To eliminate hardcoded credential persistence across distributed teams, which DevSecOps control combination is <span class='qual-highlight'>MOST</span> effective?",
+    "archaicStem":  "Inspection of enterprise Git repositories <span class='fluff-zone'>— undertaken whilst leadership tallied annual coder-velocity metrics — </span>exposes repeated commits of static database passwords and third-party cloud API keys that linger indefinitely within version history. Periodic quarterly audits uncover such committed secrets weeks after the fact, long after automated scrapers or disloyal insiders might harvest them. <span class='fluff-zone'>At the same time, squad leads dwell upon cosmetic branch conventions and portal layouts. </span>To bar hardcoded secrets from entering version control across the software lifecycle, which preventive secrets discipline is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DISPENSABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Use centralized secrets vaults or short-lived workload identity paired with automated pre-commit and CI scanning.",
+              "isCorrect":  true,
+              "tag":  "Correct — Central secrets vaults and short-lived workload identities eliminate static keys, while pre-commit and CI scanning blocks accidental commits upstream."
+            },
+            {
+              "text":  "Instruct developers to delete leaked credential lines in follow-up commits without rotating keys.",
+              "isCorrect":  false,
+              "tag":  "Git-History Trap — Deleting a secret in a follow-up commit leaves the exposed credential permanently readable in prior Git history unless rotated and purged."
+            },
+            {
+              "text":  "Make all internal Git repositories private so committed static passwords remain inaccessible externally.",
+              "isCorrect":  false,
+              "tag":  "Perimeter-Myth Trap — Private internal repositories remain exposed to compromised developer laptops, malicious insiders, and CI/CD token leaks."
+            },
+            {
+              "text":  "Require engineering managers to inspect every pull request manually for hardcoded API strings.",
+              "isCorrect":  false,
+              "tag":  "Manual-Scale Trap — Relying on busy managers to spot hardcoded strings manually across every pull request fails at enterprise scale."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Effective secrets governance eliminates static credentials from source code via centralized vaults and short-lived workload identity, backed by automated pre-commit/CI secrets scanning and immediate automated rotation whenever a leak occurs."
+  },
+  {
+    "id":  "cat-d8-10",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                1,
+                6
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The sales organization has already printed glossy launch brochures and reserved a keynote booth at next month's enterprise analytics conference.",
+    "clue":  "Pre-release legal review of a commercial SaaS provider's flagship analytics product discovers a developer copied a GPL-licensed library directly into proprietary core modules, and Legal warns that shipping copyleft-contaminated proprietary code risks forcing public source-code disclosure or triggering costly intellectual property litigation.",
+    "question":  "Which open-source governance control <span class='qual-highlight'>BEST</span> prevents unauthorized license contamination during development?",
+    "plainStem":  "Pre-release legal review of a commercial SaaS provider's flagship analytics product discovers that a developer copied a GPL-licensed library directly into proprietary core modules. Legal warns that distributing copyleft-contaminated proprietary code risks forcing public source-code disclosure or triggering costly intellectual property litigation. <span class='fluff-zone'>The sales organization has already printed glossy launch brochures and reserved a keynote booth at next month's enterprise analytics conference. </span>Which open-source governance control <span class='qual-highlight'>BEST</span> prevents unauthorized license contamination during development?",
+    "legaleseStem":  "Pre-distribution legal counsel review of a commercial SaaS provider's proprietary analytics suite reveals that an engineer embedded a GPL-licensed copyleft library directly inside core commercial modules. Counsel advises that releasing copyleft-contaminated proprietary software exposes the vendor to mandatory source-code disclosure obligations or high-value intellectual property litigation. <span class='fluff-zone'>Commercial marketing teams have already finalized event sponsorships and promotional booth collateral for an upcoming industry trade show. </span>To preclude incompatible open-source licenses from entering proprietary builds prior to release, which SDLC governance control is <span class='qual-highlight'>MOST</span> effective?",
+    "archaicStem":  "Pre-release legal scrutiny of a commercial analytics platform reveals that a developer grafted a GPL-licensed library directly into proprietary core modules. Counsel cautions that distributing copyleft-tainted commercial code imperils intellectual property rights through compelled source disclosure or ruinous litigation. <span class='fluff-zone'>Commercial officers have already commissioned exhibition banners and keynote invitations for the autumn trade assembly. </span>For robust open-source license governance across software builds, which preventative safeguard is <span class='qual-highlight'>PRIMARY</span>?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "LICENSE GOVERNANCE"
+                         ],
+                    "result":  "APPROVED REGISTRY + AUTOMATED SCA POLICY GATES"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Strip copyright and license header comments from third-party libraries before compiling commercial binaries.",
+              "isCorrect":  false,
+              "tag":  "Illegal-Removal Trap — Stripping copyright and license headers violates copyright law and open-source licensing terms, multiplying legal liability."
+            },
+            {
+              "text":  "Maintain an approved open-source policy, vetted artifact repository, and automated SCA license gates in CI/CD.",
+              "isCorrect":  true,
+              "tag":  "Correct — Combining Legal-approved open-source policy, vetted internal registries, and automated CI/CD SCA license gates prevents copyleft contamination upstream."
+            },
+            {
+              "text":  "Allow developers to pull any public internet package freely and resolve legal disputes post-launch.",
+              "isCorrect":  false,
+              "tag":  "Post-Launch Trap — Fixing copyleft contamination after shipping commercial products risks injunctions, forced disclosure, or costly rewrites."
+            },
+            {
+              "text":  "Rely solely on annual verbal reminders during new-hire engineering orientation sessions.",
+              "isCorrect":  false,
+              "tag":  "Weak-Administrative Trap — Annual verbal reminders during onboarding fail to stop transitive copyleft dependencies pulled months later."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Open-source software governance combines an explicit license policy approved by Legal, vetted internal artifact registries, and automated Software Composition Analysis (SCA) policy gates in CI/CD to block incompatible licenses before merge."
+  },
+  {
+    "id":  "cat-d8-11",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                1,
+                6
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Process Chronology",
+    "fluff":  "The vendor's account executive has promised a temporary end-of-quarter ten-percent pricing discount if the agreement closes before Friday afternoon.",
+    "clue":  "A healthcare network plans to purchase a commercial off-the-shelf (COTS) patient-scheduling suite from an external vendor to replace an aging in-house system handling regulated patient workflows, and procurement wants to finalize the purchase order this week based solely on feature demos without evaluating vendor secure-SDLC maturity, patching SLAs, or vulnerability history.",
+    "question":  "Which software-acquisition governance step should security require <span class='qual-highlight'>BEFORE</span> contract execution?",
+    "plainStem":  "A healthcare network plans to purchase a commercial off-the-shelf (COTS) patient-scheduling suite from an external vendor to replace an aging in-house system handling regulated patient workflows. Procurement wants to finalize the purchase order this week based solely on feature demos, without evaluating the vendor's secure-SDLC maturity, patching SLAs, or vulnerability history. <span class='fluff-zone'>The vendor's account executive has promised a temporary end-of-quarter ten-percent pricing discount if the agreement closes before Friday afternoon. </span>Which software-acquisition governance step should security require <span class='qual-highlight'>BEFORE</span> contract execution?",
+    "legaleseStem":  "To replace a legacy in-house scheduling platform supporting regulated healthcare workflows, a hospital network proposes procuring a commercial off-the-shelf (COTS) patient-scheduling suite from an external software licensor. Procurement officers seek to execute the binding purchase order within days relying solely on functional product demonstrations while omitting review of vendor secure-SDLC maturity, contractual patching SLAs, and vulnerability disclosure history. <span class='fluff-zone'>Vendor sales representatives have conditioned a temporary quarter-end ten-percent commercial rebate on signature prior to Friday. </span>Prior to contract execution, which acquisition assurance step is <span class='qual-highlight'>FIRST</span> required?",
+    "archaicStem":  "Seeking to replace an aging patient-scheduling system governing regulated clinical workflows, a healthcare network intends to acquire a commercial off-the-shelf software suite from an outside vendor. Purchasing officers press to sign the binding order this very week upon feature demonstrations alone, unexamined as to vendor secure-SDLC maturity, patching SLAs, or past vulnerability record. <span class='fluff-zone'>The vendor's commercial envoy dangles a fleeting quarter-end ten-percent rebate contingent upon signature by Friday. </span>Before any binding acquisition compact is sealed, which due-diligence requirement must leadership <span class='qual-highlight'>NOT</span> postpone?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "POSTPONE"
+                         ],
+                    "result":  "EXECUTE FIRST"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Rely exclusively on the vendor's sales slide deck confirming industry-standard encryption practices.",
+              "isCorrect":  false,
+              "tag":  "Marketing-Only Trap — Vendor sales decks are unverified claims rather than independent security assurance or enforceable SLAs."
+            },
+            {
+              "text":  "Sign the standard vendor agreement immediately and run an external vulnerability scan next year.",
+              "isCorrect":  false,
+              "tag":  "Post-Signature Trap — Signing first forfeits contractual leverage to require timely vulnerability patching or third-party assurance."
+            },
+            {
+              "text":  "Complete vendor security due diligence, review SBOM/assurance reports, and embed patching SLAs in contract.",
+              "isCorrect":  true,
+              "tag":  "Correct — Performing vendor SDLC due diligence, reviewing SBOM/assurance attestations, and locking in patching SLAs before signing maximizes buyer leverage."
+            },
+            {
+              "text":  "Decompile the commercial application's proprietary binaries without vendor permission during trial evaluation.",
+              "isCorrect":  false,
+              "tag":  "Legal-Violation Trap — Reverse-engineering or decompiling proprietary vendor binaries without written permission breaches license agreements."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Secure software acquisition embeds security due diligence—evaluating vendor SDLC maturity, independent attestations, SBOMs, and contractual vulnerability-patching SLAs—before contract signature, when buyers hold maximum leverage."
+  },
+  {
+    "id":  "cat-d8-12",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                4
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The portal supports twelve interface languages and recently introduced emoji reaction badges to lift customer satisfaction scores.",
+    "clue":  "On a customer support portal permitting formatted troubleshooting comments, attackers inject malicious JavaScript payloads that persist in storage and execute inside support agents' browsers to hijack active admin sessions; developers previously added client-side JavaScript form checks, which attackers bypassed directly using intercepting HTTP proxies.",
+    "question":  "Which defensive coding control pair <span class='qual-highlight'>MOST</span> reliably eliminates stored cross-site scripting (XSS)?",
+    "plainStem":  "On a customer support portal that permits formatted troubleshooting comments, attackers inject malicious JavaScript payloads that persist in storage and execute inside support agents' browsers to hijack active admin sessions. <span class='fluff-zone'>The portal supports twelve interface languages and recently introduced emoji reaction badges to lift customer satisfaction scores. </span>Developers previously added client-side JavaScript form checks, which attackers trivially bypassed by submitting crafted requests directly through intercepting HTTP proxies. Which defensive coding control pair <span class='qual-highlight'>MOST</span> reliably eliminates stored cross-site scripting (XSS)?",
+    "legaleseStem":  "Security incident analysis of an interactive customer support portal confirms that untrusted user comments containing persistent JavaScript payloads execute within support agents' browser contexts, enabling hijacking of privileged administrative sessions. <span class='fluff-zone'>Product managers recently localized the portal across twelve languages and deployed cosmetic reaction icons to improve customer engagement metrics. </span>Existing client-side JavaScript form validation has proven ineffective because adversaries bypass browser controls directly via intercepting HTTP proxies. Which defensive coding control pair is <span class='qual-highlight'>PRIMARY</span> for eradicating this stored cross-site scripting exposure?",
+    "archaicStem":  "On a customer support portal permitting formatted troubleshooting comments, attackers inject persistent JavaScript payloads that execute inside support agents' browsers to seize active admin sessions. <span class='fluff-zone'>The storefront was recently localized into twelve tongues and adorned with emoji feedback icons to brighten user satisfaction polls. </span>Inasmuch as existing browser-side JavaScript checks are trivially bypassed via intercepting HTTP proxies, client-side validation fails utterly. To extinguish stored cross-site scripting at the root, which server-side and rendering safeguard pair is <span class='qual-highlight'>LEAST</span> expendable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "EXPENDABLE"
+                         ],
+                    "result":  "MOST ESSENTIAL"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Require support agents to clear browser history manually at the end of every shift.",
+              "isCorrect":  false,
+              "tag":  "Ineffective-Hygiene Trap — Clearing browser history does not prevent stored XSS payloads from stealing active admin session cookies upon page load."
+            },
+            {
+              "text":  "Expand client-side browser validation scripts to reject angle brackets before form submission.",
+              "isCorrect":  false,
+              "tag":  "Client-Side Trap — Browser validation is easily bypassed by intercepting proxies and fails to protect rendering contexts."
+            },
+            {
+              "text":  "Migrate the support portal database from SQL to NoSQL to eliminate script execution.",
+              "isCorrect":  false,
+              "tag":  "Database-Myth Trap — Switching from SQL to NoSQL changes storage syntax only; browsers still execute unencoded JavaScript returned from NoSQL."
+            },
+            {
+              "text":  "Enforce strict server-side allowlist validation, context-aware output encoding, Content Security Policy, and HttpOnly cookies.",
+              "isCorrect":  true,
+              "tag":  "Correct — Server-side allowlist validation and context-aware output encoding stop stored XSS at the root, layered with CSP and HttpOnly cookies."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Preventing stored XSS requires server-side allowlist input validation combined with context-aware output encoding at render time, reinforced by Content Security Policy (CSP) and HttpOnly session cookies as defense in depth."
+  },
+  {
+    "id":  "cat-d8-13",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                3
+              ],
+    "difficulty":  4,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "Concurrently, industrial designers are updating the appliance's brushed-aluminum chassis and front-panel LED indicators for next year's hardware refresh.",
+    "clue":  "An embedded network-appliance manufacturer faces recurring critical buffer-overflow and use-after-free advisories in legacy C/C++ packet-parsing modules exposed directly to untrusted internet traffic, and leadership demands an architectural roadmap addressing memory-corruption classes structurally rather than chasing individual patches indefinitely.",
+    "question":  "Which secure-engineering strategy <span class='qual-highlight'>MOST</span> structurally eliminates memory-corruption vulnerabilities over time?",
+    "plainStem":  "An embedded network-appliance manufacturer faces recurring critical buffer-overflow and use-after-free advisories in legacy C/C++ packet-parsing modules exposed directly to untrusted internet traffic. Executive engineering leadership demands an architectural roadmap that addresses memory-corruption vulnerability classes structurally rather than chasing individual reactive patches indefinitely. <span class='fluff-zone'>Concurrently, industrial designers are updating the appliance's brushed-aluminum chassis and front-panel LED indicators for next year's hardware refresh. </span>Which secure-engineering strategy <span class='qual-highlight'>MOST</span> structurally eliminates memory-corruption vulnerabilities over time?",
+    "legaleseStem":  "To stem recurring critical buffer-overflow and use-after-free vulnerability advisories affecting legacy C/C++ packet-parsing modules exposed to untrusted internet traffic, an embedded network-appliance manufacturer is formalizing a multi-year engineering roadmap. Governance directives prioritize structural elimination of entire memory-corruption vulnerability classes rather than indefinite reactive point patching. <span class='fluff-zone'>Hardware industrial-design groups are separately refining enclosure acoustics and front-panel status indicator aesthetics for the upcoming chassis release. </span>Which engineering roadmap is <span class='qual-highlight'>MOST</span> durable for achieving this structural security objective?",
+    "archaicStem":  "Chronic buffer-overflow and use-after-free advisories plague an embedded appliance maker's legacy C/C++ packet-parsing modules exposed directly to untrusted internet traffic, proving reactive point patching futile. Leadership seeks a lasting architectural shift that upholds memory safety across entire vulnerability classes rather than pursuing isolated fixes without end. <span class='fluff-zone'>Meanwhile, hardware stylists are redesigning the brushed-metal enclosure and bezel indicator lights for next year's model line. </span>To establish enduring memory safety across untrusted parsers, which structural engineering shift is <span class='qual-highlight'>PRIMARY</span>?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "MEMORY SAFETY"
+                         ],
+                    "result":  "MEMORY-SAFE LANGUAGES + COMPILER/OS MITIGATIONS"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Adopt memory-safe languages for exposed parsers alongside compiler bounds checks, ASLR, DEP, and fuzzing.",
+              "isCorrect":  true,
+              "tag":  "Correct — Migrating exposed parsers to memory-safe languages eliminates whole vulnerability classes, while compiler/OS hardening and fuzzing protect legacy modules."
+            },
+            {
+              "text":  "Strip debugging symbols from compiled C++ binaries to slow external reverse-engineering analysis.",
+              "isCorrect":  false,
+              "tag":  "Obscurity Trap — Stripping debug symbols slightly slows reverse engineering without fixing underlying unsafe buffer-handling code."
+            },
+            {
+              "text":  "Disable compiler warnings during nightly builds so legacy modules compile without developer delays.",
+              "isCorrect":  false,
+              "tag":  "Quality-Degradation Trap — Suppressing compiler warnings hides dangerous memory-safety bugs rather than resolving them."
+            },
+            {
+              "text":  "Increase external bug-bounty payouts without modifying underlying unsafe memory-allocation routines.",
+              "isCorrect":  false,
+              "tag":  "Reactive-Only Trap — Higher bug bounties encourage external reporting of individual bugs without structurally eliminating memory-unsafe parser classes."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Structurally eliminating memory-corruption classes combines adopting memory-safe languages (such as Rust or managed runtimes) for untrusted-input parsers with compiler/OS hardening (stack canaries, ASLR, DEP/NX) and continuous fuzzing for remaining legacy code."
+  },
+  {
+    "id":  "cat-d8-14",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                3,
+                1
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "The forty product teams operate across three time zones with distinct sprint-retrospective rituals.",
+    "clue":  "Only four application-security engineers oversee forty autonomous agile product teams, making manual review of every pull request impossible, while reviews repeatedly flag inconsistent custom authentication wrappers, misconfigured cryptography, and missing input validation written independently by each squad.",
+    "question":  "Which scalable application-security governance model <span class='qual-highlight'>BEST</span> raises baseline code security across all squads?",
+    "plainStem":  "With only four application-security engineers overseeing forty autonomous agile product teams<span class='fluff-zone'> (operating across three time zones with distinct sprint-retrospective rituals)</span>, manual review of every pull request is impossible. Across those forty squads, security reviews repeatedly flag inconsistent custom authentication wrappers, misconfigured cryptography, and missing input validation written independently by each team. Which scalable application-security governance model <span class='qual-highlight'>BEST</span> raises baseline code security across all squads?",
+    "legaleseStem":  "Constrained to a central staff of four application-security engineers governing forty autonomous agile product squads<span class='fluff-zone'> (distributed across three regional time zones with varied sprint-ceremony cadences)</span>, the enterprise cannot sustain manual pull-request inspection across every repository. Security assessments consistently document inconsistent custom authentication wrappers, misconfigured cryptographic primitives, and omitted input validation authored independently by individual squads. Which scaling strategy is <span class='qual-highlight'>MOST</span> effective for elevating baseline secure-coding posture organization-wide?",
+    "archaicStem":  "Charged with scaling AppSec across forty autonomous agile squads<span class='fluff-zone'> (scattered over three time zones with differing sprint customs)</span>, a central staff of merely four security engineers cannot inspect every pull request by hand. Reviews continually unearth disparate custom authentication wrappers, misconfigured cryptography, and absent input validation wrought independently by each squad. For scaling AppSec sustainably across all forty teams, which secure-engineering strategy is <span class='qual-highlight'>PRIMARY</span>?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "PRIMARY",
+                           "SCALING APPSEC"
+                         ],
+                    "result":  "PAVED-ROAD LIBRARIES & SECURITY CHAMPIONS"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Route every single pull request from all forty squads into a central security approval queue.",
+              "isCorrect":  false,
+              "tag":  "Bottleneck Trap — Funneling every pull request from 40 squads through 4 AppSec engineers creates crippling release queues and shadow bypasses."
+            },
+            {
+              "text":  "Provide vetted secure-by-default 'paved-road' libraries and frameworks backed by embedded Security Champions.",
+              "isCorrect":  true,
+              "tag":  "Correct — Vetted 'paved-road' libraries make secure authentication/crypto/validation the default easy path, while embedded Security Champions scale guidance across squads."
+            },
+            {
+              "text":  "Distribute a three-hundred-page static PDF coding manual annually without reusable code components.",
+              "isCorrect":  false,
+              "tag":  "Shelfware Trap — A 300-page annual PDF goes unread during agile sprints and fails to provide reusable secure components."
+            },
+            {
+              "text":  "Assign blame metrics publicly to squads that generate the highest monthly SAST warning counts.",
+              "isCorrect":  false,
+              "tag":  "Culture-Damage Trap — Publicly shaming squads over raw SAST counts incentivizes hiding findings or turning off scanners."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Scaling application security across agile organizations relies on reusable, secure-by-default 'paved-road' libraries (for auth, crypto, and validation) paired with embedded Security Champions—making the secure path the easiest path for developers."
+  },
+  {
+    "id":  "cat-d8-15",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                6,
+                7
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The security tooling vendor showcased its out-of-the-box strict ruleset during an executive compliance webinar, and product owners are juggling travel logistics for an upcoming quarterly roadmap workshop.",
+    "clue":  "An enterprise enables automated SAST and SCA scanning inside CI/CD pipelines configured to fail every build on any 'Low' or 'Informational' scanner warning; within two weeks, developers experience 70% false-positive build failures and begin bypassing security pipelines entirely to meet customer release deadlines.",
+    "question":  "Which DevSecOps pipeline-gate tuning <span class='qual-highlight'>BEST</span> preserves both high-impact security enforcement and delivery velocity?",
+    "plainStem":  "An enterprise enables automated SAST and SCA scanning inside CI/CD pipelines configured to fail every build on any \"Low\" or \"Informational\" scanner warning. <span class='fluff-zone'>The security tooling vendor had showcased that out-of-the-box strict ruleset during an executive webinar touting zero-tolerance compliance dashboards. </span>Within two weeks, developers experience 70% false-positive build failures and begin bypassing security pipelines entirely to meet customer release deadlines. <span class='fluff-zone'>Product owners are also juggling travel logistics for an upcoming quarterly roadmap workshop. </span>Which DevSecOps pipeline-gate tuning <span class='qual-highlight'>BEST</span> preserves both high-impact security enforcement and delivery velocity?",
+    "legaleseStem":  "Enterprise DevSecOps pipelines recently activated automated SAST and SCA build gates configured to terminate compilation upon any \"Low\" or \"Informational\" severity alert. <span class='fluff-zone'>Tooling representatives had previously highlighted this default strict profile during a commercial compliance demonstration. </span>Within fourteen days, a 70% false-positive failure rate has provoked widespread developer pipeline bypasses as teams scramble to uphold contractual release deadlines. <span class='fluff-zone'>Separately, product management is coordinating venue arrangements for next quarter's feature-planning retreat. </span>Which gate governance adjustment is <span class='qual-highlight'>MOST</span> effective for sustaining rigorous security enforcement without destroying delivery velocity?",
+    "archaicStem":  "Automated SAST and SCA gates within enterprise CI/CD pipelines were recently set to halt every build upon any \"Low\" or \"Informational\" warning. <span class='fluff-zone'>The scanner's vendor had extolled that rigid preset during a promotional briefing for compliance executives. </span>Within a fortnight, 70% false-positive build failures eroded engineering trust and drove squads to circumvent security pipelines outright to satisfy release commitments. <span class='fluff-zone'>Product stewards are simultaneously finalizing travel plans for a quarterly roadmap conclave. </span>To preserve both high-impact risk blocking and delivery tempo, which gating discipline is <span class='qual-highlight'>LEAST</span> counterproductive?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "COUNTERPRODUCTIVE"
+                         ],
+                    "result":  "MOST EFFECTIVE"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Remove all automated security scanning from CI/CD permanently and rely on annual external pentests.",
+              "isCorrect":  false,
+              "tag":  "Control-Abandonment Trap — Ripping automated scanning out of CI/CD reverts to slow annual pentesting and lets critical flaws reach production."
+            },
+            {
+              "text":  "Keep hard build breaks enabled for all informational warnings and penalize squads that miss deadlines.",
+              "isCorrect":  false,
+              "tag":  "Friction-Amplifier Trap — Breaking builds on low/informational noise guarantees continued developer workarounds and missed delivery goals."
+            },
+            {
+              "text":  "Enforce hard build breaks on high-confidence critical flaws while routing lower-severity findings to tracked backlogs.",
+              "isCorrect":  true,
+              "tag":  "Correct — Risk-tiered gating enforces hard breaks only on high-confidence critical flaws while routing lower-risk findings to prioritized backlogs, keeping trust and velocity high."
+            },
+            {
+              "text":  "Allow developers to disable CI/CD security gates silently without logging risk-owner exceptions.",
+              "isCorrect":  false,
+              "tag":  "Unmonitored-Bypass Trap — Letting developers silently disable security gates without risk-owner exceptions creates permanent compliance blind spots."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Effective DevSecOps gates use risk-tiered enforcement: blocking merges deterministically on high-confidence critical flaws (secrets, critical CVEs, verified injection) while tuning out false positives and feeding lower-risk findings into prioritized engineering backlogs."
+  },
+  {
+    "id":  "cat-d8-16",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                3,
+                7
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Double Negatives",
+    "fluff":  "The industry breach dominated financial news segments and analyst briefings all week, and the board separately requested a refreshed presentation template for broader IT modernization milestones.",
+    "clue":  "Following a software supply-chain compromise where adversaries injected backdoors directly inside a vendor's build servers, executive leadership asks how to assure internal release binary integrity; current build servers are long-lived shared virtual machines lacking cryptographic provenance linking compiled production artifacts back to reviewed source commits.",
+    "question":  "Which build-pipeline safeguard is <span class='qual-highlight'>LEAST</span> expendable for guaranteeing artifact integrity from commit to deployment?",
+    "plainStem":  "After a high-profile software supply-chain compromise<span class='fluff-zone'> (which dominated financial news segments and industry analyst calls all week)</span> in which adversaries injected backdoors directly inside a vendor's build servers, executive leadership asks how to assure the integrity of internal release binaries. Current build servers are long-lived shared virtual machines that lack cryptographic provenance linking compiled production artifacts back to reviewed source commits. <span class='fluff-zone'>Separately, the board requested a refreshed presentation template summarizing broader IT modernization milestones for its quarterly packet. </span>Which build-pipeline safeguard is <span class='qual-highlight'>LEAST</span> expendable for guaranteeing artifact integrity from commit to deployment?",
+    "legaleseStem":  "In response to an industry software supply-chain compromise<span class='fluff-zone'> (widely covered across financial broadcast media and analyst roundtables)</span> wherein adversaries implanted backdoors directly on vendor build infrastructure, executive governance requests assurance over internal release-binary integrity. Existing build infrastructure relies on persistent, shared virtual machines devoid of cryptographic provenance attestations tying compiled production artifacts to peer-reviewed source commits. <span class='fluff-zone'>Concurrently, corporate communications is updating executive slide-deck templates for next month's board briefing. </span>To prevent undetected tampering between reviewed commits and deployed production binaries, which build-integrity architecture is <span class='qual-highlight'>LEAST</span> expendable?",
+    "archaicStem":  "Prompted by an industry supply-chain breach<span class='fluff-zone'> (the talk of financial broadcasts and analyst circulars all week)</span> wherein adversaries planted backdoors directly within vendor build hosts, leadership demands assurance over internal release binaries. Present build hosts remain long-lived shared virtual machines lacking cryptographic provenance binding compiled production artifacts to reviewed source commits. <span class='fluff-zone'>In parallel, corporate secretaries are revising quarterly board presentation layouts. </span>Because persistent shared build hosts invite covert binary tampering post-review, which supply-chain integrity control must engineering <span class='qual-highlight'>NOT</span> omit?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "OMIT"
+                         ],
+                    "result":  "MANDATORY"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Restrict production deployment windows strictly to daytime hours without verifying build provenance.",
+              "isCorrect":  false,
+              "tag":  "Timing-Only Trap — Restricting deploy hours does not verify whether a compiled binary was tampered with on a compromised build server."
+            },
+            {
+              "text":  "Increase disk snapshot frequency on the existing shared build servers without signing output binaries.",
+              "isCorrect":  false,
+              "tag":  "Integrity-Miss Trap — Snapshotting persistent shared build VMs aids backup recovery, not preventing covert tampering between commit and binary."
+            },
+            {
+              "text":  "Require developers to zip compiled binaries manually and email checksums to operations leads.",
+              "isCorrect":  false,
+              "tag":  "Manual-Fragile Trap — Manually zipped binaries and emailed checksums lack cryptographic signing and break down in automated CI/CD pipelines."
+            },
+            {
+              "text":  "Use isolated ephemeral build runners, generate signed provenance attestations, and verify signatures at deployment.",
+              "isCorrect":  true,
+              "tag":  "Correct — Ephemeral isolated build runners prevent persistent build-server compromise, while signed provenance attestations verified at deploy prove artifact integrity."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Software supply-chain integrity (e.g., SLSA principles) relies on hardened, ephemeral build runners, cryptographically signed build provenance attestations linking binaries to reviewed commits, and admission/deployment signature verification."
+  },
+  {
+    "id":  "cat-d8-17",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                2,
+                5
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Constraint Violation",
+    "fluff":  "The platform group originally selected Kubernetes after a local cloud-native meetup and commissioned an internal mascot logo for the cluster.",
+    "clue":  "An enterprise hosts development, QA testing, and live production financial microservices inside the same shared cloud account and shared Kubernetes cluster, and a misconfigured debug script deployed by a junior intern in the development namespace accidentally exhausts shared cluster CPU and queries live production database credentials.",
+    "question":  "Which SDLC environment-governance control <span class='qual-highlight'>BEST</span> prevents non-production activity from impacting production?",
+    "plainStem":  "To simplify initial setup, an enterprise hosts development, QA testing, and live production financial microservices inside the same shared cloud account and shared Kubernetes cluster. <span class='fluff-zone'>The platform group originally selected Kubernetes after a local cloud-native meetup and even commissioned an internal mascot logo for the cluster. </span>A misconfigured debug script deployed by a junior intern in the development namespace accidentally exhausts shared cluster CPU and queries live production database credentials. Which SDLC environment-governance control <span class='qual-highlight'>BEST</span> prevents non-production activity from impacting production?",
+    "legaleseStem":  "Production financial microservices, QA testing workloads, and development namespaces currently co-reside within a single shared cloud account and Kubernetes cluster established to expedite initial provisioning. <span class='fluff-zone'>Platform engineers had adopted the orchestrator following a regional cloud-native conference and branded the environment with an internal team emblem. </span>A misconfigured diagnostic script launched by an intern within the development namespace has now starved shared cluster compute resources and accessed live production database credentials. To eliminate cross-tier availability impact and credential exposure, which separation control is <span class='qual-highlight'>PRIMARY</span>?",
+    "archaicStem":  "Notwithstanding strict separation guidance, an enterprise co-locates development, QA testing, and live production financial microservices within one shared cloud account and shared Kubernetes cluster to ease initial setup. <span class='fluff-zone'>Platform stewards had embraced the cluster architecture after a local cloud-native symposium and emblazoned its dashboard with a team mascot. </span>A junior intern's misconfigured debug script in the development namespace just starved shared CPU and queried live production database credentials. Where commingled sandboxes and production control planes invite accidental or malicious spillover, which environmental boundary is <span class='qual-highlight'>LEAST</span> optional?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "OPTIONAL"
+                         ],
+                    "result":  "MANDATORY SEPARATION"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Enforce strict logical and account-level separation across Dev, Test, Staging, and Production with distinct credentials.",
+              "isCorrect":  true,
+              "tag":  "Correct — Account- and network-level isolation across Dev, Test, Staging, and Production with distinct IAM and secrets eliminates cross-tier spillover."
+            },
+            {
+              "text":  "Prohibit junior interns from running debug scripts while keeping all tiers in one cluster.",
+              "isCorrect":  false,
+              "tag":  "Partial-Ban Trap — Restricting interns leaves every other developer script capable of impacting production CPU and reading live credentials."
+            },
+            {
+              "text":  "Add more CPU capacity to the shared cluster so development scripts no longer starve production.",
+              "isCorrect":  false,
+              "tag":  "Capacity-Only Trap — Adding cluster CPU eases resource contention temporarily without isolating production database secrets from dev namespaces."
+            },
+            {
+              "text":  "Require developers to append a '_dev' suffix to variable names inside the shared database.",
+              "isCorrect":  false,
+              "tag":  "Naming-Only Trap — Adding '_dev' variable prefixes inside a shared database provides zero logical access control or availability isolation."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Strict environment segregation isolates Development, Test, Staging, and Production across distinct cloud accounts/networks with separate IAM planes, secrets, and synthetic non-production data—preventing lower-tier errors or compromises from affecting live production."
+  },
+  {
+    "id":  "cat-d8-18",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                1,
+                2
+              ],
+    "difficulty":  3,
+    "lengthTier":  "double",
+    "trapType":  "Process Chronology",
+    "fluff":  "Following a nostalgic farewell lunch for the engineers who built the platform a decade ago, finance is eager to showcase quick cloud-spend savings in this month's budget newsletter.",
+    "clue":  "An enterprise is retiring a ten-year-old custom customer-billing web application still connected to active archive databases, external payment webhooks, and federated SSO integrations, while operations engineers propose simply powering off the web server VM tomorrow morning to cut cloud compute costs immediately.",
+    "question":  "Which SDLC disposal-phase governance workflow <span class='qual-highlight'>BEST</span> retires the application safely?",
+    "plainStem":  "<span class='fluff-zone'>Following a nostalgic farewell lunch for the engineers who built the platform a decade ago, finance is eager to showcase quick cloud-spend savings in this month's budget newsletter. </span>An enterprise is retiring a ten-year-old custom customer-billing web application that still connects to active archive databases, external payment webhooks, and federated SSO integrations. Operations engineers propose simply powering off the web server VM tomorrow morning to cut cloud compute costs immediately. Which SDLC disposal-phase governance workflow <span class='qual-highlight'>BEST</span> retires the application safely?",
+    "legaleseStem":  "<span class='fluff-zone'>Amid departmental celebrations marking a decade of legacy service and finance commentary highlighting monthly compute-budget efficiencies, retirement timelines have compressed. </span>The enterprise is executing the final disposal phase of the SDLC for a ten-year-old custom customer-billing web application maintaining active connections to archival databases, external payment webhooks, and federated SSO integrations. Operations personnel propose terminating the web server virtual machine immediately tomorrow morning to realize instant cloud cost reductions. Which decommissioning workflow is <span class='qual-highlight'>MOST</span> complete?",
+    "archaicStem":  "<span class='fluff-zone'>Fresh from a nostalgic farewell banquet honoring the platform's original builders, treasury clerks eagerly anticipate touting modest compute savings in this month's ledger brief. </span>An enterprise prepares to retire a ten-year-old custom billing application still tethered to active archive databases, external payment webhooks, and federated SSO trusts. Operations staff propose merely extinguishing the web server virtual machine at dawn to halt cloud charges immediately. Lest abrupt shutdown leave orphaned credentials, dangling endpoints, and unarchived statutory records behind, which disposal discipline must owners <span class='qual-highlight'>NOT</span> omit?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "NOT",
+                           "OMIT"
+                         ],
+                    "result":  "MANDATORY DECOMMISSIONING"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Power off the web server VM immediately and leave associated IAM roles and DNS records intact.",
+              "isCorrect":  false,
+              "tag":  "Orphaned-Risk Trap — Abruptly powering off the VM leaves active IAM roles, dangling DNS records (subdomain takeover risk), and unarchived regulated data."
+            },
+            {
+              "text":  "Execute a formal decommissioning plan covering data archival/sanitization, credential revocation, dependency cleanup, and sign-off.",
+              "isCorrect":  true,
+              "tag":  "Correct — Formal SDLC disposal archives legally required records, sanitizes residual data, revokes credentials/DNS/webhooks, and updates asset inventories."
+            },
+            {
+              "text":  "Leave the unpatched legacy web application running indefinitely in read-only mode for historical reference.",
+              "isCorrect":  false,
+              "tag":  "Zombie-System Trap — Leaving an unpatched legacy web app online indefinitely creates an unmonitored attack surface."
+            },
+            {
+              "text":  "Delete all historical billing database backups first before checking statutory financial retention rules.",
+              "isCorrect":  false,
+              "tag":  "Compliance-Violation Trap — Deleting historical billing backups before checking statutory retention and legal holds violates financial compliance laws."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "The SDLC disposal/decommissioning phase requires formal archival of legally retained records, verified sanitization of remaining data, revocation of service accounts/certificates/DNS entries (preventing subdomain takeover), and asset-inventory retirement."
+  },
+  {
+    "id":  "cat-d8-19",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                1,
+                6
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Governance vs. Technical",
+    "fluff":  "Internal engineering blogs are filled with enthusiastic prompt-engineering tips and hackathon demos, while industry competitors have published press releases declaring themselves 'AI-first' organizations.",
+    "clue":  "Software squads widely adopt generative AI coding assistants across customer-facing microservices, and security reviews uncover AI-suggested snippets introducing subtle injection flaws, hallucinated non-existent package names (slopsquatting risk), and proprietary source code pasted into public consumer AI tiers.",
+    "question":  "Which SDLC governance framework <span class='qual-highlight'>BEST</span> enables safe AI-assisted software development?",
+    "plainStem":  "Software squads widely adopt generative AI coding assistants to accelerate feature delivery across customer-facing microservices. <span class='fluff-zone'>Internal engineering blogs are filled with enthusiastic prompt-engineering tips and hackathon demos praising rapid boilerplate generation. </span>Security reviews uncover AI-suggested code snippets introducing subtle injection flaws, hallucinated non-existent package names creating slopsquatting exposure, and proprietary source code pasted into public consumer AI tiers. <span class='fluff-zone'>Meanwhile, several industry competitors have published high-profile press releases declaring themselves \"AI-first\" organizations. </span>Which SDLC governance framework <span class='qual-highlight'>BEST</span> enables safe AI-assisted software development?",
+    "legaleseStem":  "Engineering squads have broadly adopted generative AI coding assistants to expedite feature delivery across customer-facing microservices. <span class='fluff-zone'>Internal developer newsletters routinely showcase prompt-crafting techniques and rapid prototyping demonstrations from quarterly hackathons. </span>AppSec assurance reviews identify AI-generated snippets containing subtle injection defects, hallucinated non-existent dependency names creating slopsquatting risk, and proprietary algorithms submitted to public consumer AI endpoints. <span class='fluff-zone'>Concurrently, market competitors have publicized executive pledges positioning themselves as \"AI-first\" enterprises. </span>To reconcile engineering productivity with supply-chain integrity and intellectual-property protection, which SDLC control set is <span class='qual-highlight'>MOST</span> balanced?",
+    "archaicStem":  "Product squads have embraced generative AI coding assistants to hasten feature releases across customer-facing microservices. <span class='fluff-zone'>Internal guild circulars abound with lively prompt-crafting tips and hackathon exhibitions celebrating swift boilerplate output. </span>Security audits reveal AI-authored snippets harboring subtle injection flaws, hallucinated non-existent package names inviting slopsquatting, and proprietary source code pasted into public consumer AI portals. <span class='fluff-zone'>Rival enterprises have meanwhile issued lofty press declarations styling themselves \"AI-first\" houses. </span>To govern AI-assisted software creation without surrendering code integrity or trade secrets, which governance posture is <span class='qual-highlight'>LEAST</span> deficient?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DEFICIENT"
+                         ],
+                    "result":  "MOST EFFECTIVE"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Ban all IDE automation permanently across engineering without offering approved productivity alternatives.",
+              "isCorrect":  false,
+              "tag":  "Shadow-AI Trap — Blanket bans without approved alternatives push developers to paste proprietary code into unmanaged personal AI tools."
+            },
+            {
+              "text":  "Exempt AI-generated pull requests from SAST and peer review because models train on modern codebases.",
+              "isCorrect":  false,
+              "tag":  "Blind-Trust Trap — AI models routinely output vulnerable code and hallucinated packages; exempting AI PRs from SAST and review invites breaches."
+            },
+            {
+              "text":  "Deploy sanctioned enterprise AI tiers with zero-retention terms, mandatory peer review, SAST/SCA, and package verification.",
+              "isCorrect":  true,
+              "tag":  "Correct — Sanctioned enterprise AI tiers with zero-retention contracts protect IP, while mandatory peer review, SAST/SCA, and vetted registries catch insecure/hallucinated code."
+            },
+            {
+              "text":  "Allow developers to paste proprietary algorithms into free consumer chatbots if variable names are shortened.",
+              "isCorrect":  false,
+              "tag":  "Leakage Trap — Shortening variable names does not anonymize proprietary business algorithms pasted into public consumer chatbots."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Governing AI-assisted development requires sanctioned enterprise tools with contractual zero-data-retention guarantees, treating AI-generated code identically to untrusted code through mandatory human peer review, SAST/SCA scanning, and verified internal package registries."
+  },
+  {
+    "id":  "cat-d8-20",
+    "bank":  "study",
+    "domainNum":  8,
+    "secondaryDomains":  [
+                3,
+                6
+              ],
+    "difficulty":  4,
+    "lengthTier":  "triple",
+    "trapType":  "Double Negatives",
+    "fluff":  "The API launch is slated to debut alongside a high-visibility seasonal advertising campaign.",
+    "clue":  "An enterprise web engineering team is designing an authenticated API processing customer tax filings that must resist malformed input crashes and silent privilege escalation when downstream services time out, and during design review one developer proposes allowing requests to succeed with default elevated privileges whenever the authorization microservice times out so users never see an error screen.",
+    "question":  "Which secure coding and error-handling principle must architects <span class='qual-highlight'>NOT</span> violate during authorization failures?",
+    "plainStem":  "An enterprise web engineering team is designing an authenticated API processing customer tax filings <span class='fluff-zone'>— slated to debut alongside a high-visibility seasonal advertising campaign — </span>that must resist both malformed input crashes and silent privilege escalation when downstream services time out. During design review, a developer proposes allowing requests to succeed with default elevated privileges whenever the authorization microservice times out so users never encounter an error screen. Which secure coding and error-handling principle must architects <span class='qual-highlight'>NOT</span> violate during authorization failures?",
+    "legaleseStem":  "Architects reviewing an authenticated customer tax-filing API <span class='fluff-zone'>— scheduled for commercial promotion during peak seasonal television advertising — </span>evaluate exception-handling requirements designed to prevent malformed-input crashes and unauthorized privilege escalation during downstream outages. One engineering proposal recommends permitting API transactions to proceed under default elevated privileges whenever the authorization microservice experiences transient timeouts so end users avoid error dialogs. Which software resilience principle must architects <span class='qual-highlight'>NOT</span> breach?",
+    "archaicStem":  "During architectural review of an authenticated customer tax-filing API <span class='fluff-zone'>— timed to accompany a grand seasonal publicity push — </span>engineers weigh exception handling against malformed inputs and covert privilege escalation upon downstream timeouts. One developer urges permitting transactions to succeed under default elevated privileges whenever the authorization service times out, sparing callers an error notice yet inviting trivial denial-of-service bypasses. Governing exception handling during authorization failures, which secure-coding principle is <span class='qual-highlight'>LEAST</span> dispensable?",
+    "logicCancellations":  [
+                  {
+                    "tokens":  [
+                           "LEAST",
+                           "DISPENSABLE"
+                         ],
+                    "result":  "FAIL-CLOSED (FAIL-SECURE)"
+                  }
+                ],
+    "options":  [
+            {
+              "text":  "Fail-open authorization granting temporary default access during microservice timeouts to preserve user experience.",
+              "isCorrect":  false,
+              "tag":  "Fail-Open Catastrophe — Granting default elevated access on authorization timeouts lets any attacker trigger a timeout (DoS) to bypass authentication completely."
+            },
+            {
+              "text":  "Disabling exception logging on authorization timeouts to prevent SIEM storage spikes during outages.",
+              "isCorrect":  false,
+              "tag":  "Forensic-Blindness Trap — Disabling exception logging during timeouts hides active DoS-bypass attempts and hinders outage troubleshooting."
+            },
+            {
+              "text":  "Returning full backend stack traces and SQL queries to the browser so users can report bugs.",
+              "isCorrect":  false,
+              "tag":  "Information-Leakage Trap — Exposing full stack traces and SQL queries to browsers gives attackers an exact blueprint of internal code and schemas."
+            },
+            {
+              "text":  "Fail-secure (fail-closed) authorization denying access on error while returning generic messages and logging details.",
+              "isCorrect":  true,
+              "tag":  "Correct — Fail-secure (fail-closed) denies access when authorization fails or times out, showing generic user errors while logging rich diagnostics server-side."
+            }
+          ],
+    "answerKey":  "auto-graded",
+    "conceptMechanism":  "Security-critical software logic must fail securely (fail-closed), denying access whenever authentication or authorization checks fail or time out. Returning generic user-facing errors while recording detailed server-side logs prevents information leakage without sacrificing diagnostics."
+  }
+]
