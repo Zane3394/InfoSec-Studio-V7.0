@@ -1,6 +1,6 @@
-# InfoSec Studio v7.0
+# InfoSec Studio V7.0
 
-**Live Interactive Demo:** https://zane3394.github.io/Infosec-Studio/
+**Live Interactive Demo:** https://zane3394.github.io/InfoSec-Studio-V7.0/
 
 > **An independent, zero-CDN security management study studio and blueprint-weighted Computerized Adaptive Testing (CAT) practice simulator.**
 
