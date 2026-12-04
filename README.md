@@ -12,6 +12,27 @@
 
 ---
 
+---
+
+## Visual Preview
+
+### 1. Calm Linguistic Dissection Study Studio
+*3-tier linguistic fog (`Plain` / `Legalese` / `Archaic`), `Cross Out Fluff`, `Clause Map`, `Polarity`, highlighted inverted qualifiers (`LEAST`), 160-item navigator, and Readiness Radar.*
+
+![InfoSec Studio v7.0 Calm Linguistic Dissection Study Studio](./docs/preview-study-studio.png)
+
+### 2. Timed Forward-Only CAT Exam Simulator
+*Authentic testing-center delivery weighted to the 8-domain security management blueprint with 3-hour countdown, Highlight, Strikethrough, Noteboard, Calculator, and High Contrast.*
+
+![InfoSec Studio v7.0 Timed Forward-Only CAT Exam Simulator](./docs/preview-cat-simulator.png)
+
+### 3. Illustrated Welcome Hub & Companion Sanctuary
+*Zero-CDN offline sanctuary featuring interactive rooftop companions and direct launch into Guided Study Mode or Timed CBT/CAT Simulation.*
+
+![InfoSec Studio v7.0 Welcome Hub](./docs/preview-welcome-hub.png)
+
+---
+
 ## Why I Built This
 
 Most security certification drills test rote technical trivia—yet senior security management assessments test **executive risk judgment** under dense legal phrasing, double negatives, strict process chronology, and competing business constraints.
